@@ -14,17 +14,34 @@ Stages: **sourced** (files in the Drive folder) → **extracted** (package in
 speaker + Advisory Board sign-off, recorded in the manifest) → **published**
 (copied into `webcdi/`, PR merged, on staging) → **live**.
 
-| Instrument | Stage | Next step | Notes |
-|---|---|---|---|
-| English (New Zealand) short form | extracted, validated | publish into `webcdi/` and test end to end | US L2A + 6 NZ substitutions; reuses L2A itemIDs; 16–30 mo |
-| Turkish WG/WS (TİGE-I/II) | sourced | extract (PDF) | clean text layer; Wordbank has both (418/711 words) |
-| Swedish WG/WS/CDI-III | sourced | extract (PDF) | clean text layer; Wordbank has WG/WS (385/710 vs forms' 382/711); CC BY-NC-ND |
-| Serbian WG/WS, Ekavian + Ijekavian | sourced | extract (PDF) | clean Latin text; not in Wordbank; dialects differ in some items |
-| English (Australian) | sourced | assess | long form as an xlsx item table + short form in a paper supplement; Wordbank has the WS long form |
-| Hindi WS | blocked | wait for a Word version | PDF uses a pre-Unicode font; Virginia has asked the developers |
-| Arabic, Cantonese (WS), Mandarin | not ready | — | still collecting forms (see the Drive folder names) |
+| Instrument | Stage | Next step | Notes | Decision questions |
+|---|---|---|---|---|
+| English (New Zealand) short form | extracted, validated | **human review** publish into `webcdi/` and test end to end | US L2A + 6 NZ substitutions; reuses L2A itemIDs; 16–30 mo | 1. Export column names: keep `word_1`…`word_100`, or reuse the US L2A code names (`baa_baa`…) so the two forms' downloads line up? **latter**<br>2. Background questionnaire: the US one asks for zip codes and US race categories. Use the "no demographics" variant, or build an NZ version? (asked 2026-10-12, unanswered) **for now just set the demographics to be for the place, not international/interoperable (bigger feature saved for later); for demographic questions, if a non-eng question gets same info as one in eng, just use the eng version and translate it and let them complain** <br>3. Confirm the 16–30 mo age range, and record who granted permission (MB8 tracker: approved 2026-07-13) and the citation. |
+| Turkish WG/WS (TİGE-I/II) | sourced | extract (PDF) | clean text layer; Wordbank has both (418/711 words) | 1. Who granted permission, and what citation?<br>2. Interface: translate Web-CDI into Turkish (~400 strings), or use English?<br>3. Background questionnaire: Turkish version, or "no demographics"?<br>4. Age range for each form? |
+| Swedish WG/WS/CDI-III | sourced | extract (PDF) | clean text layer; Wordbank has WG/WS (385/710 vs forms' 382/711); **CC BY-NC-ND: this is ok because we're not changing** | 1. Permission in writing: the 2026-10-09 decision says it covers web adaptation, but who granted it, and when? Do typo fixes count as derivatives under "ND"? Citation?<br>2. All three forms, including CDI-III?<br>3. Item counts: which are right, the forms' 382/711 or Wordbank's 385/710? Align itemIDs with Wordbank?<br>4. Interface: Swedish translation, or English?<br>5. Background questionnaire, age ranges, and whether to load Swedish norms as benchmarks. |
+| Serbian WG/WS, Ekavian + Ijekavian | sourced | extract (PDF) | clean Latin text; not in Wordbank; dialects differ in some items | 1. Permission from the authors (Anđelković, Ševa, Savić, Tutnjević) to host both dialect versions? Citation?<br>2. Publish Ekavian and Ijekavian as separate instruments?<br>3. Interface: Serbian translation, or English?<br>4. Background questionnaire. |
+| English (Australian) | sourced | assess | long form as an xlsx item table + short form in a paper supplement (Word file with item tables, so no PDF extraction needed) + Kalashnikova et al. 2016 article; Wordbank has the WS long form | 1. Long form, short form, or both?<br>2. Permission and citation (Kalashnikova et al. 2016)?<br>3. Background questionnaire: Australian version, or "no demographics"? |
+| Bulgarian WG/WS + short form | sourced | add to plan (#cdi-team) | adaptation 2012, v2.1; clean Cyrillic text layer (WG 10 pp, WS 10 pp, short form 3 pp, a Words & Sentences form); plus 2 pp of additional background questions in Bulgarian and English; no permission recorded | 1. Is Bulgarian part of this campaign?<br>2. Which forms: WG, WS, short form?<br>3. Permission and citation?<br>4. Use the additional background questions?<br>5. Interface: Bulgarian translation, or English? |
+| Cantonese WG/WS | sourced | needs a text source | WG: Traditional Chinese, but the font doesn't map, so the text can't be extracted; WS: scanned book pages, no text layer; both marked "版權所有 © Copyright reserved"; ask for Word files or plan OCR with a double check | 1. Permission, given "Copyright reserved"? Citation?<br>2. Can we get the original Word files, or OCR with Cherrie (Cantonese reader) resolving disagreements?<br>3. A second Cantonese reader for the sign-off sample?<br>4. Interface: Cantonese translation, or English? |
+| Mandarin (Putonghua) WG/WS | sourced | needs a text source | Simplified Chinese; scanned book pages, no text layer; marked "版权所有 © Copyright reserved"; ask for Word files or plan OCR with a double check | 1. Permission, given "Copyright reserved"? Citation?<br>2. Original Word files, or OCR? Who reviews?<br>3. Simplified only, or a Traditional version too?<br>4. Interface: Mandarin translation, or English? |
+| Wolof short forms A/B | sourced | answer the decision questions (#cdi-team) | in-house adaptation (Marchman, Weber, Diop, 2012–13); Word docs; A: 105 words, 20–30 mo; B: 110 words, 20–44 mo; designed for examiner-read administration with yes/no/don't know; 3 Form A items fit the Rasch model poorly (Weber et al. 2018, J Child Lang); no permission recorded | 1. Start working on it? Do MB8 or the Advisory Board need it?<br>2. Form A, B, or both?<br>3. Both forms are designed to be read aloud by an examiner. Adapt them for parents to fill in, or support examiner entry? Keep "I don't know"?<br>4. Do co-developers Ann Weber and Yatma Diop agree? |
+| Hindi WS | blocked | wait for a Word version | PDF uses a pre-Unicode font; Virginia has asked the developers | — (waiting on the developers) |
+| Arabic | not ready | get form details from Mike | Drive folder "Arabic-need form info from MF" is empty | 1. Which forms, and where are they? |
+| Other NZ lists (Te Reo Māori, Cantonese, Mandarin simplified/traditional, Samoan, Tongan) | dropped | — | xlsx files still in the Drive folder; see the 2026-10-12 decision | — |
+
+Table checked against the Drive folder (local copy in `forms/`) on 2026-12-03.
 
 ## Decisions
+- **2026-12-03 (Virginia, Mike, Cherrie):**
+  - priority list: serbian
+  - All the forms gave us permission and we're not changing content so don't have to worry about license (but ask in slack if we're making some kind of change)
+  - wolof is ok don't have to change it to be parent-fillable/verbally administered; demographics: for now just set the demographics to be for the place, not international/interoperable (bigger feature saved for later)
+  - for demographic questions, if a non-eng question gets same info as one in eng, just use the eng version and translate it and let them complain, take out zipcode and ethnicity for non-US forms, use local currency for income question
+  - instrument names are opaque and flat hierarchy → just change the instruments page UI to be hierarchical (american eng > eng-short, eng-long), add some kind of short description?
+  - nz-eng same level as american-eng, aus-eng, etc (dialect = lang)
+  - drop all non-ready-to-gos
+  - bulgarian ok (use superset of the eng and bulgarian demographics form, with eng version as primary)
+  - virginia making mockup of hierarchy of languages and their more informative labels
 
 - **2026-10-09 (Virginia, Mike):** Serbian forms are final; ignore "pilot".
   Turkish: adapt as standalone parent-report WG/WS and drop the stopping
@@ -51,12 +68,9 @@ speaker + Advisory Board sign-off, recorded in the manifest) → **published**
 
 ## Open questions
 
-- **NZ English background questionnaire:** the US one asks for zip codes and
-  US race categories. Use the existing "no demographics" variant, or build an
-  NZ version? (Raised in #cdi-team 2026-10-12, unanswered.)
-- **NZ English export column names:** items are currently named `word_1`…
-  `word_100`; reusing the US L2A code names (`baa_baa`…) would make the two
-  forms' downloads line up. Decide before publishing.
+Questions about a single instrument are in the table's "Decision questions"
+column; questions that cut across instruments are here.
+
 - **Live typos awaiting a native speaker:** Korean WS 떄려→때려, 뺴앗아→빼앗아;
   Hebrew WS קלמטינה→קלמנטינה, עיין→עין; Quebec French WS "pinnote"→"pinotte".
   The calibration also found English-gloss errors in Dutch WS and a misspelled
