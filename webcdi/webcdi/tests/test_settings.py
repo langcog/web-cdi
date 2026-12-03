@@ -5,7 +5,8 @@ from django.conf import settings
 from django.test import SimpleTestCase, override_settings, tag
 from django.utils.log import AdminEmailHandler, configure_logging
 
-from webcdi.settings import JSON_LOGGING, _parse_env_admins, _parse_env_list
+from webcdi.settings import (JSON_LOGGING, _csrf_trusted_origins,
+                             _parse_env_admins, _parse_env_list)
 from webcdi.utils import is_true
 
 
@@ -53,6 +54,16 @@ class EnvParsingTest(SimpleTestCase):
         self.assertEqual(
             _parse_env_admins('[("Local Admin", "a@b.com")]'),
             [("Local Admin", "a@b.com")],
+        )
+
+    def test_csrf_trusted_origins(self):
+        self.assertEqual(_csrf_trusted_origins(False, None), [])
+        self.assertEqual(
+            _csrf_trusted_origins(False, "webcdi.org"), ["https://webcdi.org."]
+        )
+        self.assertEqual(
+            _csrf_trusted_origins("[https://a.org]", "webcdi.org"),
+            ["https://a.org", "https://webcdi.org."],
         )
 
     def test_is_true_truthy_strings(self):
