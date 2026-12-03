@@ -33,6 +33,7 @@ Table checked against the Drive folder (local copy in `forms/`) on 2026-12-03.
 
 ## Decisions
 - **2026-12-03 (Virginia, Mike, Cherrie):**
+  - priority list: serbian
   - All the forms gave us permission and we're not changing content so don't have to worry about license (but ask in slack if we're making some kind of change)
   - wolof is ok don't have to change it to be parent-fillable/verbally administered; demographics: for now just set the demographics to be for the place, not international/interoperable (bigger feature saved for later)
   - for demographic questions, if a non-eng question gets same info as one in eng, just use the eng version and translate it and let them complain, take out zipcode and ethnicity for non-US forms, use local currency for income question
