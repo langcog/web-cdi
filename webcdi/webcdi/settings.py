@@ -33,6 +33,19 @@ def _parse_env_list(value):
     return ast.literal_eval(value)
 
 
+def _csrf_trusted_origins(trusted_origins, primary_host):
+    """Origins allowed to post forms, besides the request's own host.
+
+    https://webcdi.org./ (trailing dot) is the same site, but the load balancer
+    drops the dot from the host while browsers keep it in Origin, so without
+    this every form posted from that address is refused (#824).
+    """
+    origins = _parse_env_list(trusted_origins) if trusted_origins else []
+    if primary_host:
+        origins = origins + [f"https://{primary_host}."]
+    return origins
+
+
 def _parse_env_admins(value):
     """Parse the ADMINS env var: a list of (name, email) tuples.
 
@@ -519,8 +532,7 @@ if is_true(os.environ.get("HTTPS_ONLY", False)):
     SECURE_HSTS_SECONDS = int(os.environ.get("HSTS_SECONDS", 3600))
 
 TRUSTED_ORIGINS = os.environ.get("TRUSTED_ORIGINS", False)
-if TRUSTED_ORIGINS:
-    CSRF_TRUSTED_ORIGINS = _parse_env_list(TRUSTED_ORIGINS)
+CSRF_TRUSTED_ORIGINS = _csrf_trusted_origins(TRUSTED_ORIGINS, PRIMARY_HOST)
 
 CAT_LANG_DICT = {
     "en": "EN",

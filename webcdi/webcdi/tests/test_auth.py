@@ -1,7 +1,9 @@
 from django.contrib.auth.models import User
 from django.core import mail
-from django.test import Client, TestCase, tag
+from django.test import Client, TestCase, override_settings, tag
 from django.urls import reverse
+
+from webcdi.settings import _csrf_trusted_origins
 
 
 @tag("auth")
@@ -98,6 +100,40 @@ class AuthFlowsTest(TestCase):
         response = self.client.get(reverse("admin:password_change"))
         self.assertEqual(response.status_code, 200)
         self.assertContains(response, "id_old_password")
+
+    def login_from(self, origin, trusted_origins):
+        """Post the login form as a browser at `origin` would. The load
+        balancer drops a trailing dot from the host, but not from Origin."""
+        with override_settings(
+            ALLOWED_HOSTS=["webcdi.org"], CSRF_TRUSTED_ORIGINS=trusted_origins
+        ):
+            client = Client(enforce_csrf_checks=True)
+            page = client.get(reverse("login"), secure=True, HTTP_HOST="webcdi.org")
+            return client.post(
+                reverse("login"),
+                {
+                    "username": "auth_tester",
+                    "password": "a-strong-password",
+                    "csrfmiddlewaretoken": page.context["csrf_token"],
+                },
+                secure=True,
+                HTTP_HOST="webcdi.org",
+                HTTP_ORIGIN=origin,
+            )
+
+    def test_login_works_at_the_address_with_a_trailing_dot(self):
+        # #824: https://webcdi.org./ opens the site, but every login was refused
+        trusted = _csrf_trusted_origins(False, "webcdi.org")
+        for origin in ["https://webcdi.org", "https://webcdi.org."]:
+            with self.subTest(origin=origin):
+                self.assertEqual(self.login_from(origin, trusted).status_code, 302)
+
+    def test_login_from_another_site_is_still_refused(self):
+        trusted = _csrf_trusted_origins(False, "webcdi.org")
+        for origin in ["https://example.com", "https://webcdi.org.example.com",
+                       "http://webcdi.org.", "null"]:
+            with self.subTest(origin=origin):
+                self.assertEqual(self.login_from(origin, trusted).status_code, 403)
 
     def test_csrf_failure_shows_friendly_page(self):
         # e.g. a login page left open too long, or cookies blocked
