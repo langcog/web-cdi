@@ -18,11 +18,18 @@ speaker + Advisory Board sign-off, recorded in the manifest) → **published**
 |---|---|---|---|
 | English (New Zealand) short form | extracted, validated | publish into `webcdi/` and test end to end | US L2A + 6 NZ substitutions; reuses L2A itemIDs; 16–30 mo |
 | Turkish WG/WS (TİGE-I/II) | sourced | extract (PDF) | clean text layer; Wordbank has both (418/711 words) |
-| Swedish WG/WS/CDI-III | sourced | extract (PDF) | clean text layer; Wordbank has WG/WS (385/710 vs forms' 382/711); CC BY-NC-ND |
+| Swedish WG/WS/CDI-III | sourced | extract (PDF); **decisions needed** | clean text layer; Wordbank has WG/WS (385/710 vs forms' 382/711); **CC BY-NC-ND** |
 | Serbian WG/WS, Ekavian + Ijekavian | sourced | extract (PDF) | clean Latin text; not in Wordbank; dialects differ in some items |
-| English (Australian) | sourced | assess | long form as an xlsx item table + short form in a paper supplement; Wordbank has the WS long form |
+| English (Australian) | sourced | assess | long form as an xlsx item table + short form in a paper supplement (Word file with item tables, so no PDF extraction needed) + Kalashnikova et al. 2016 article; Wordbank has the WS long form |
+| Bulgarian WG/WS + short form | sourced | add to plan (#cdi-team) | adaptation 2012, v2.1; clean Cyrillic text layer (WG 10 pp, WS 10 pp, short form 3 pp, a Words & Sentences form); plus 2 pp of additional background questions in Bulgarian and English; no permission recorded |
+| Cantonese WG/WS | sourced | needs a text source | WG: Traditional Chinese, but the font doesn't map, so the text can't be extracted; WS: scanned book pages, no text layer; both marked "版權所有 © Copyright reserved"; ask for Word files or plan OCR with a double check |
+| Mandarin (Putonghua) WG/WS | sourced | needs a text source | Simplified Chinese; scanned book pages, no text layer; marked "版权所有 © Copyright reserved"; ask for Word files or plan OCR with a double check |
+| Wolof short forms A/B | sourced | decisions needed | in-house adaptation (Marchman, Weber, Diop, 2012–13); Word docs; A: 105 words, 20–30 mo; B: 110 words, 20–44 mo; designed for examiner-read administration with yes/no/don't know; 3 Form A items fit the Rasch model poorly (Weber et al. 2018, J Child Lang); no permission recorded; **Decisions: 1. start working on it? MB8/advisory board need it? 2. Form A, B or both? 3. Both forms are designed for examiner read aloud. Do we need to manually change these forms to be designed for parent fill?**|
 | Hindi WS | blocked | wait for a Word version | PDF uses a pre-Unicode font; Virginia has asked the developers |
-| Arabic, Cantonese (WS), Mandarin | not ready | — | still collecting forms (see the Drive folder names) |
+| Arabic | not ready | get form details from Mike | Drive folder "Arabic-need form info from MF" is empty |
+| Other NZ lists (Te Reo Māori, Cantonese, Mandarin simplified/traditional, Samoan, Tongan) | dropped | — | xlsx files still in the Drive folder; see the 2026-10-12 decision |
+
+Table checked against the Drive folder (local copy in `forms/`) on 2026-12-03.
 
 ## Decisions
 
