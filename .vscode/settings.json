@@ -1,4 +1,5 @@
 {
     "python.pythonPath": "env/bin/python",
-    "makefile.configureOnOpen": true
+    "makefile.configureOnOpen": true,
+    "python.terminal.useEnvFile": true
 }
