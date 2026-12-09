@@ -29,6 +29,31 @@ class JsonLoggingTest(SimpleTestCase):
 
 
 @tag("settings")
+class DisallowedHostLoggingTest(SimpleTestCase):
+    """Requests for an unknown host (scanners hitting the load balancer's IP)
+    get a 400 but must not log at ERROR: each one fired the "errors logged"
+    alert (2026-12-07)."""
+
+    def tearDown(self):
+        configure_logging(settings.LOGGING_CONFIG, settings.LOGGING)
+
+    def test_unknown_host_is_refused_without_an_error_log(self):
+        configure_logging(settings.LOGGING_CONFIG, JSON_LOGGING)
+        logger = logging.getLogger("django.security.DisallowedHost")
+        self.assertFalse(logger.isEnabledFor(logging.ERROR))
+        with override_settings(ALLOWED_HOSTS=["webcdi.org"]):
+            self.assertEqual(
+                self.client.get("/", HTTP_HOST="136.110.158.67").status_code, 400
+            )
+
+    def test_other_security_errors_still_log(self):
+        configure_logging(settings.LOGGING_CONFIG, JSON_LOGGING)
+        self.assertTrue(
+            logging.getLogger("django.security.csrf").isEnabledFor(logging.WARNING)
+        )
+
+
+@tag("settings")
 class EnvParsingTest(SimpleTestCase):
     """The settings env-var parsers and DEBUG coercion are load-bearing for
     deploy; the refactor that introduced them was verified by a manual dump
