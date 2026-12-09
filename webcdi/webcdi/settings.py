@@ -429,6 +429,9 @@ JSON_LOGGING = {
         "debug": {"level": "DEBUG"},
         "weasyprint": {"level": "WARNING"},
         "fontTools": {"level": "WARNING"},
+        # requests for another host (scanners using the load balancer's IP)
+        # still get a 400 in the request log, but are not errors worth an alert
+        "django.security.DisallowedHost": {"level": "CRITICAL"},
     },
 }
 if os.environ.get("LOG_FORMAT") == "json":

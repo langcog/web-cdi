@@ -3,6 +3,7 @@ from .test_management_commands import *  # noqa
 from .test_urls import *  # noqa
 from .test_views import *  # noqa
 from .tests_api import *  # noqa
-from .test_settings import (EnvParsingTest, JsonLoggingTest,  # noqa
+from .test_settings import (DisallowedHostLoggingTest,  # noqa
+                            EnvParsingTest, JsonLoggingTest,
                             SpanishIncomeLabelsTest)
 from .test_auth import AuthFlowsTest, LoginWithEmailTest  # noqa
