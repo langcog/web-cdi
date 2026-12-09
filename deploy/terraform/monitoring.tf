@@ -103,6 +103,9 @@ resource "google_monitoring_alert_policy" "errors" {
       period = "3600s"
     }
     auto_close = "1800s"
+    # Without this, Monitoring opened incidents for this log-based policy but
+    # never emailed them (Dec 2026); metric-based policies were unaffected.
+    notification_prompts = ["OPENED"]
   }
   notification_channels = local.channels
 }
