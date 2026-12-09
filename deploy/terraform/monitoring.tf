@@ -6,6 +6,12 @@ variable "alert_email" {
   default = "webcdi-contact@stanford.edu"
 }
 
+variable "extra_alert_emails" {
+  description = "More addresses for the alerts. Personal addresses stay out of the repo: pass them in a gitignored *.local.tfvars."
+  type        = list(string)
+  default     = []
+}
+
 resource "google_monitoring_notification_channel" "email" {
   display_name = "Web-CDI alerts (${var.environment})"
   type         = "email"
@@ -15,9 +21,22 @@ resource "google_monitoring_notification_channel" "email" {
   depends_on = [google_project_service.apis]
 }
 
+resource "google_monitoring_notification_channel" "extra_email" {
+  for_each     = toset(var.extra_alert_emails)
+  display_name = "Web-CDI alerts (${var.environment}): ${each.value}"
+  type         = "email"
+  labels = {
+    email_address = each.value
+  }
+  depends_on = [google_project_service.apis]
+}
+
 locals {
-  channels = [google_monitoring_notification_channel.email.id]
-  host     = local.lb ? var.domains[0] : trimprefix(google_cloud_run_v2_service.web.uri, "https://")
+  channels = concat(
+    [google_monitoring_notification_channel.email.id],
+    [for c in google_monitoring_notification_channel.extra_email : c.id],
+  )
+  host = local.lb ? var.domains[0] : trimprefix(google_cloud_run_v2_service.web.uri, "https://")
 }
 
 # Site up? /health/ checks the database too.
