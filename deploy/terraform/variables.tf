@@ -72,6 +72,12 @@ variable "github_repository" {
   default     = "langcog/web-cdi"
 }
 
+variable "test_site" {
+  description = "Show a \"test site, made-up data\" banner on every page and ask search engines not to index the site. For staging once it holds only synthetic data (seed_synthetic_data)."
+  type        = bool
+  default     = false
+}
+
 variable "public" {
   description = "Serve the site publicly. Set false while staging holds a copy of real data (#687); then only private_invokers can reach it (via `gcloud run services proxy`)."
   type        = bool

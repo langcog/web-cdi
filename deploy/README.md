@@ -58,6 +58,7 @@ Optional:
 | `DB_CONN_MAX_AGE` | 0 | seconds to reuse DB connections (e.g. 60) |
 | `WEB_CONCURRENCY`, `GUNICORN_THREADS`, `GUNICORN_TIMEOUT` | 2, 4, 300 | gunicorn |
 | `PRIMARY_HOST`, `TRUSTED_ORIGINS`, `GOOGLE_ANALYTICS_ID`, `TIME_ZONE` | | see `.env.example` |
+| `TEST_SITE` | false | "test site, made-up data" banner on every page and `X-Robots-Tag: noindex`; staging only (`test_site` in Terraform) |
 
 `/health/` checks the database, cache and storage; use it for startup and
 liveness probes.
@@ -152,6 +153,32 @@ First-time data: run the `migrate` job, then `load-instruments`
 (`gcloud run jobs execute <name> --wait`). One-off commands run as job
 executions with overridden args, e.g.
 `gcloud run jobs execute webcdi-staging-migrate --args="^~^shell~-c~<python>"`.
+
+## Staging: the public test site
+
+Staging holds only **synthetic data** made by `seed_synthetic_data` (random
+researchers, groups and responses for every instrument, scored), so it can be
+public with the test-site banner. Two accounts: `staging-admin` (superuser,
+for activating testers' accounts in `/wcadmin/`, since staging doesn't send
+email) and `demo-researcher` (owns the demo groups). Their passwords are
+passed as environment variables to the seeding run only, and kept by the team,
+never in the repo.
+
+To reset staging to fresh synthetic data (wipes everything on staging):
+
+```bash
+J=webcdi-staging-migrate
+python3 cutover/day-of/runjob.py $J -- shell -c "from django.conf import settings; from django.db import connection; assert settings.DJANGO_SERVER_TYPE == 'STAGING'; connection.cursor().execute('DROP SCHEMA public CASCADE; CREATE SCHEMA public'); print('CHECK reset')"
+gcloud run jobs execute $J --project hs-langcog-webcdi --region us-west1 --wait
+gcloud run jobs execute webcdi-staging-load-instruments --project hs-langcog-webcdi --region us-west1 --wait
+gcloud run jobs execute $J --project hs-langcog-webcdi --region us-west1 --wait --task-timeout=1h \
+  --args=seed_synthetic_data \
+  --update-env-vars="SYNTHETIC_ADMIN_PASSWORD=$(cat admin-pw),SYNTHETIC_RESEARCHER_PASSWORD=$(cat researcher-pw)"
+```
+
+The overridden environment applies to that execution only. `seed_synthetic_data`
+refuses to run on a database that already has groups, so it can't mix made-up
+rows into real data.
 
 Production cutover (done 2026-11-19): [`cutover/README.md`](cutover/README.md).
 Follow-ups: #810. AWS decommissioning: #689, from about 2026-12-19.

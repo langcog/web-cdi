@@ -24,6 +24,7 @@ locals {
     SERVER_EMAIL               = "noreply@webcdi.org"
     BROOKES_EMAIL              = var.enable_email_jobs ? "AWagner@brookespublishing.com" : "webcdi-contact@stanford.edu"
     DJANGO_SERVER_TYPE         = upper(var.environment)
+    TEST_SITE                  = var.test_site ? "true" : "false"
     },
     # behind the load balancer: redirect www and any other host to the first domain
     local.lb ? { PRIMARY_HOST = var.domains[0] } : {}
