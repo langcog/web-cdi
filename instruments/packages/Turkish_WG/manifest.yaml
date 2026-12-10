@@ -1,0 +1,37 @@
+instrument:
+  language: Turkish
+  form: WG
+  verbose_name: Turkish (TİGE-I) Words and Gestures
+  family: Turkish Long
+  min_age: 8
+  max_age: 16
+  script: latin
+sources:
+- path: Web-CDI Updates 2026/Ready to go/Turkish/TİGE 1 FORMU - 14 SAYFA.pdf
+  drive_id: TODO
+  role: form (PDF with text layer)
+  sha256: 57780827d25506cbca16e43e494332c343297cda55f32991c7164d47979f2320
+provenance: Türkçe İletişim Gelişimi Envanteri, TİGE-I (Sözcükler ve Jestler, 8-16
+  ay); Aksu-Koç, Acarlar, Küntay, Maviş, Sofu, Topbaş, Turan, Aktürk-Arı. Extracted
+  from the PDF's text layer by tools/extract_tige.py.
+permissions: 'Covered: 2026-12-03 decision (Virginia, Mike, Cherrie) says all forms
+  gave permission as long as content is not changed.'
+citation: TODO
+norms: null
+decisions:
+- Adapted as a standalone parent-report form (2026-10-09). The age range 8-16 months
+  is the one printed on the form.
+- Answers keep the form's options. Yes/no questions use the app's "no; yes" set, so
+  they display as Hayır / Evet, the reverse of the printed order (Evet / Hayır).
+- Section F (Yerine kullanma) is one yes/no item plus a free-text box for examples;
+  the 17 dotted lines become one text box. "Diğer eklemeler" (p. 13) is one text box.
+- 'Item names (export column headers): words are the Turkish word in ASCII (ç→c, ğ→g,
+  ı→i, ö→o, ş→s, ü→u); other items are <section>_NN. Not final until reviewed: names
+  cannot change once data is collected.'
+todo:
+- Gloss and uni_lemma from Wordbank (needs a Redivis sign-in for wordbankr)
+- second, independent reading of the page images (pipeline step 3) and its comparison
+- interface language and background questionnaire (STATUS.md)
+- put in a better permissions message in the manifest.yaml (e.g. who granted, when, how etc.)
+status: extracted
+review: []

@@ -107,7 +107,13 @@ if __name__ == "__main__":
     ap.add_argument("--script", choices=SCRIPTS)
     ap.add_argument("--all-existing", action="store_true")
     args = ap.parse_args()
-    targets = list(existing()) if args.all_existing else [(args.path, args.script, None)]
+    if args.all_existing:
+        targets = list(existing())
+    else:
+        # a package's meta.json sits next to its items.csv
+        sibling = Path(args.path).with_name("meta.json")
+        meta = json.loads(sibling.read_text()) if sibling.exists() else None
+        targets = [(args.path, args.script, meta)]
     n_err = 0
     for csv_file, script, meta in targets:
         errors, warnings = check(WEBCDI / csv_file if args.all_existing else csv_file, script, meta)
