@@ -1,0 +1,783 @@
+page,status,itemID,items_csv,image_reading,similarity,model
+13,differs,item_729,"C. ÇOCUĞUNUZ SÖZCÜKLERE EK TAKMAYA BAŞLADI MI? ÖRNEĞİN; “bu-nu/bu-na”, “düş-tü/düş-üyor” gibi:","ÖRNEĞİN; “bu-nu/bu-na”, “düş-tü/düş-üyor” gibi:",0.67,gemini-3.8-flash
+13,differs,item_728,"B. ÇOCUĞUNUZ BİRDEN FAZLA SÖZCÜĞÜ AYNI CÜMLE İÇİNDE KULLANMAYA BAŞLADI MI? ÖRNEĞİN; “anne otur”, “baba gel”, “top at”, “su ver” gibi:","ÖRNEĞİN; “anne otur”, “baba gel”, “top at”, “su ver” gibi:",0.61,gemini-3.8-flash
+16,missing,item_754,Hiçbirini demiyor,,,gemini-3.8-flash
+16,missing,item_755,Hiçbirini demiyor,,,gemini-3.8-flash
+16,missing,item_756,Hiçbirini demiyor,,,gemini-3.8-flash
+16,missing,item_757,Hiçbirini demiyor,,,gemini-3.8-flash
+16,missing,item_758,Hiçbirini demiyor,,,gemini-3.8-flash
+2,agree,item_1,Cee,Cee,1.0,gemini-3.8-flash
+2,agree,item_2,Cıss,Cıss,1.0,gemini-3.8-flash
+2,agree,item_3,Çufçuf,Çufçuf,1.0,gemini-3.8-flash
+2,agree,item_4,Düt,Düt,1.0,gemini-3.8-flash
+2,agree,item_5,Ham,Ham,1.0,gemini-3.8-flash
+2,agree,item_6,Havhav,Havhav,1.0,gemini-3.8-flash
+2,agree,item_7,Hop/Hoppa,Hop/Hoppa,1.0,gemini-3.8-flash
+2,agree,item_8,Mee,Mee,1.0,gemini-3.8-flash
+2,agree,item_9,Pisi-pisi,Pisi-pisi,1.0,gemini-3.8-flash
+2,agree,item_10,Şişt,Şişt,1.0,gemini-3.8-flash
+2,agree,item_11,Uf,Uf,1.0,gemini-3.8-flash
+2,agree,item_12,Vak vak,Vak vak,1.0,gemini-3.8-flash
+2,agree,item_13,Vınn,Vınn,1.0,gemini-3.8-flash
+2,agree,item_14,Arı,Arı,1.0,gemini-3.8-flash
+2,agree,item_15,Aslan,Aslan,1.0,gemini-3.8-flash
+2,agree,item_16,At,At,1.0,gemini-3.8-flash
+2,agree,item_17,Ayı,Ayı,1.0,gemini-3.8-flash
+2,agree,item_18,Balık,Balık,1.0,gemini-3.8-flash
+2,agree,item_19,Baykuş,Baykuş,1.0,gemini-3.8-flash
+2,agree,item_20,Böcek,Böcek,1.0,gemini-3.8-flash
+2,agree,item_21,Deve,Deve,1.0,gemini-3.8-flash
+2,agree,item_22,Domuz,Domuz,1.0,gemini-3.8-flash
+2,agree,item_23,Eşek,Eşek,1.0,gemini-3.8-flash
+2,agree,item_24,Fare,Fare,1.0,gemini-3.8-flash
+2,agree,item_25,Fil,Fil,1.0,gemini-3.8-flash
+2,agree,item_26,Geyik,Geyik,1.0,gemini-3.8-flash
+2,agree,item_27,Hayvan,Hayvan,1.0,gemini-3.8-flash
+2,agree,item_28,Horoz,Horoz,1.0,gemini-3.8-flash
+2,agree,item_29,İnek,İnek,1.0,gemini-3.8-flash
+2,agree,item_30,Kaplan,Kaplan,1.0,gemini-3.8-flash
+2,agree,item_31,Karga,Karga,1.0,gemini-3.8-flash
+2,agree,item_32,Karınca,Karınca,1.0,gemini-3.8-flash
+2,agree,item_33,Kartal,Kartal,1.0,gemini-3.8-flash
+2,agree,item_34,Keçi,Keçi,1.0,gemini-3.8-flash
+2,agree,item_35,Kedi,Kedi,1.0,gemini-3.8-flash
+2,agree,item_36,Koyun,Koyun,1.0,gemini-3.8-flash
+2,agree,item_37,Köpek,Köpek,1.0,gemini-3.8-flash
+2,agree,item_38,Kurbağa,Kurbağa,1.0,gemini-3.8-flash
+2,agree,item_39,Kuş,Kuş,1.0,gemini-3.8-flash
+2,agree,item_40,Kurt,Kurt,1.0,gemini-3.8-flash
+2,agree,item_41,Leylek,Leylek,1.0,gemini-3.8-flash
+2,agree,item_42,Maymun,Maymun,1.0,gemini-3.8-flash
+2,agree,item_43,Ördek,Ördek,1.0,gemini-3.8-flash
+2,agree,item_44,Örümcek,Örümcek,1.0,gemini-3.8-flash
+2,agree,item_45,Papağan,Papağan,1.0,gemini-3.8-flash
+2,agree,item_46,Sincap,Sincap,1.0,gemini-3.8-flash
+2,agree,item_47,Sinek,Sinek,1.0,gemini-3.8-flash
+2,agree,item_48,Tavşan,Tavşan,1.0,gemini-3.8-flash
+2,agree,item_49,Tavuk,Tavuk,1.0,gemini-3.8-flash
+2,agree,item_50,Timsah,Timsah,1.0,gemini-3.8-flash
+2,agree,item_51,Yavru,Yavru,1.0,gemini-3.8-flash
+2,agree,item_52,Zebra,Zebra,1.0,gemini-3.8-flash
+2,agree,item_53,Zürafa,Zürafa,1.0,gemini-3.8-flash
+2,agree,item_54,Kuzu,Kuzu,1.0,gemini-3.8-flash
+2,agree,item_55,Ambulans,Ambulans,1.0,gemini-3.8-flash
+2,agree,item_56,Araba,Araba,1.0,gemini-3.8-flash
+2,agree,item_57,Bisiklet,Bisiklet,1.0,gemini-3.8-flash
+2,agree,item_58,Gemi/Vapur,Gemi/Vapur,1.0,gemini-3.8-flash
+2,agree,item_59,Helikopter,Helikopter,1.0,gemini-3.8-flash
+2,agree,item_60,İtfaiye,İtfaiye,1.0,gemini-3.8-flash
+2,agree,item_61,Kamyon,Kamyon,1.0,gemini-3.8-flash
+2,agree,item_62,Kayık,Kayık,1.0,gemini-3.8-flash
+2,agree,item_63,Motosiklet,Motosiklet,1.0,gemini-3.8-flash
+2,agree,item_64,Otobüs,Otobüs,1.0,gemini-3.8-flash
+2,agree,item_65,Traktör,Traktör,1.0,gemini-3.8-flash
+2,agree,item_66,Tren,Tren,1.0,gemini-3.8-flash
+2,agree,item_67,Uçak,Uçak,1.0,gemini-3.8-flash
+2,agree,item_68,Yelkenli,Yelkenli,1.0,gemini-3.8-flash
+3,agree,item_69,Balon,Balon,1.0,gemini-3.8-flash
+3,agree,item_70,Bebek,Bebek,1.0,gemini-3.8-flash
+3,agree,item_71,Blok,Blok,1.0,gemini-3.8-flash
+3,agree,item_72,Boya,Boya,1.0,gemini-3.8-flash
+3,agree,item_73,Davul,Davul,1.0,gemini-3.8-flash
+3,agree,item_74,Defter,Defter,1.0,gemini-3.8-flash
+3,agree,item_75,Düdük,Düdük,1.0,gemini-3.8-flash
+3,agree,item_76,Kalem,Kalem,1.0,gemini-3.8-flash
+3,agree,item_77,Kitap,Kitap,1.0,gemini-3.8-flash
+3,agree,item_78,Kova,Kova,1.0,gemini-3.8-flash
+3,agree,item_79,Kukla,Kukla,1.0,gemini-3.8-flash
+3,agree,item_80,Kürek,Kürek,1.0,gemini-3.8-flash
+3,agree,item_81,Lego,Lego,1.0,gemini-3.8-flash
+3,agree,item_82,Masal,Masal,1.0,gemini-3.8-flash
+3,agree,item_83,Oyuncak,Oyuncak,1.0,gemini-3.8-flash
+3,agree,item_84,Pazıl/Yap-boz,Pazıl/Yap-boz,1.0,gemini-3.8-flash
+3,agree,item_85,Robot,Robot,1.0,gemini-3.8-flash
+3,agree,item_86,Top,Top,1.0,gemini-3.8-flash
+3,agree,item_87,Tüfek,Tüfek,1.0,gemini-3.8-flash
+3,agree,item_88,Uçurtma,Uçurtma,1.0,gemini-3.8-flash
+3,agree,item_89,Armut,Armut,1.0,gemini-3.8-flash
+3,agree,item_90,Ayran,Ayran,1.0,gemini-3.8-flash
+3,agree,item_91,Bal,Bal,1.0,gemini-3.8-flash
+3,agree,item_92,Balık,Balık,1.0,gemini-3.8-flash
+3,agree,item_93,Bisküvi,Bisküvi,1.0,gemini-3.8-flash
+3,agree,item_94,Börek,Börek,1.0,gemini-3.8-flash
+3,agree,item_95,Cips,Cips,1.0,gemini-3.8-flash
+3,agree,item_96,Çay,Çay,1.0,gemini-3.8-flash
+3,agree,item_97,Çikolata,Çikolata,1.0,gemini-3.8-flash
+3,agree,item_98,Çilek,Çilek,1.0,gemini-3.8-flash
+3,agree,item_99,Çorba,Çorba,1.0,gemini-3.8-flash
+3,agree,item_100,Dolma,Dolma,1.0,gemini-3.8-flash
+3,agree,item_101,Domates,Domates,1.0,gemini-3.8-flash
+3,agree,item_102,Dondurma,Dondurma,1.0,gemini-3.8-flash
+3,agree,item_103,Ekmek,Ekmek,1.0,gemini-3.8-flash
+3,agree,item_104,Elma,Elma,1.0,gemini-3.8-flash
+3,agree,item_105,Et,Et,1.0,gemini-3.8-flash
+3,agree,item_106,Fasulye,Fasulye,1.0,gemini-3.8-flash
+3,agree,item_107,Fıstık,Fıstık,1.0,gemini-3.8-flash
+3,agree,item_108,Gazoz,Gazoz,1.0,gemini-3.8-flash
+3,agree,item_109,Ispanak,Ispanak,1.0,gemini-3.8-flash
+3,agree,item_110,Kahve,Kahve,1.0,gemini-3.8-flash
+3,agree,item_111,Karpuz,Karpuz,1.0,gemini-3.8-flash
+3,agree,item_112,Kayısı,Kayısı,1.0,gemini-3.8-flash
+3,agree,item_113,Kek,Kek,1.0,gemini-3.8-flash
+3,agree,item_114,Ketçap,Ketçap,1.0,gemini-3.8-flash
+3,agree,item_115,Kiraz,Kiraz,1.0,gemini-3.8-flash
+3,agree,item_116,Kola,Kola,1.0,gemini-3.8-flash
+3,agree,item_117,Köfte,Köfte,1.0,gemini-3.8-flash
+3,agree,item_118,Kurabiye,Kurabiye,1.0,gemini-3.8-flash
+3,agree,item_119,Limon,Limon,1.0,gemini-3.8-flash
+3,agree,item_120,Lokum,Lokum,1.0,gemini-3.8-flash
+3,agree,item_121,Makarna,Makarna,1.0,gemini-3.8-flash
+3,agree,item_122,Mandalina,Mandalina,1.0,gemini-3.8-flash
+3,agree,item_123,Meyve,Meyve,1.0,gemini-3.8-flash
+3,agree,item_124,Mısır,Mısır,1.0,gemini-3.8-flash
+3,agree,item_125,Muhallebi,Muhallebi,1.0,gemini-3.8-flash
+3,agree,item_126,Muz,Muz,1.0,gemini-3.8-flash
+3,agree,item_127,Nar,Nar,1.0,gemini-3.8-flash
+3,agree,item_128,Nohut,Nohut,1.0,gemini-3.8-flash
+3,agree,item_129,Pasta,Pasta,1.0,gemini-3.8-flash
+3,agree,item_130,Patates,Patates,1.0,gemini-3.8-flash
+3,agree,item_131,Peynir,Peynir,1.0,gemini-3.8-flash
+3,agree,item_132,Pilav,Pilav,1.0,gemini-3.8-flash
+3,agree,item_133,Pizza,Pizza,1.0,gemini-3.8-flash
+3,agree,item_134,Poğaça,Poğaça,1.0,gemini-3.8-flash
+3,agree,item_135,Portakal,Portakal,1.0,gemini-3.8-flash
+3,agree,item_136,Reçel,Reçel,1.0,gemini-3.8-flash
+3,agree,item_137,Sakız/Çiklet,Sakız/Çiklet,1.0,gemini-3.8-flash
+3,agree,item_138,Salam,Salam,1.0,gemini-3.8-flash
+3,agree,item_139,Salatalık,Salatalık,1.0,gemini-3.8-flash
+3,agree,item_140,Simit,Simit,1.0,gemini-3.8-flash
+3,agree,item_141,Soğan,Soğan,1.0,gemini-3.8-flash
+3,agree,item_142,Sosis,Sosis,1.0,gemini-3.8-flash
+3,agree,item_143,Su,Su,1.0,gemini-3.8-flash
+3,agree,item_144,Sucuk,Sucuk,1.0,gemini-3.8-flash
+3,agree,item_145,Süt,Süt,1.0,gemini-3.8-flash
+3,agree,item_146,Şeker,Şeker,1.0,gemini-3.8-flash
+3,agree,item_147,Tarhana,Tarhana,1.0,gemini-3.8-flash
+3,agree,item_148,Tost,Tost,1.0,gemini-3.8-flash
+3,agree,item_149,Tuz,Tuz,1.0,gemini-3.8-flash
+3,agree,item_150,Üzüm,Üzüm,1.0,gemini-3.8-flash
+3,agree,item_151,Yemek,Yemek,1.0,gemini-3.8-flash
+3,agree,item_152,Yoğurt,Yoğurt,1.0,gemini-3.8-flash
+3,agree,item_153,Yumurta,Yumurta,1.0,gemini-3.8-flash
+3,agree,item_154,Zeytin,Zeytin,1.0,gemini-3.8-flash
+4,agree,item_155,Ayakkabı/Pabuç,Ayakkabı/Pabuç,1.0,gemini-3.8-flash
+4,agree,item_156,Bez (çocuk bezi),Bez (çocuk bezi),1.0,gemini-3.8-flash
+4,agree,item_157,Bilezik,Bilezik,1.0,gemini-3.8-flash
+4,agree,item_158,Bluz,Bluz,1.0,gemini-3.8-flash
+4,agree,item_159,Bot,Bot,1.0,gemini-3.8-flash
+4,agree,item_160,Ceket,Ceket,1.0,gemini-3.8-flash
+4,agree,item_161,Cep,Cep,1.0,gemini-3.8-flash
+4,agree,item_162,Çizme,Çizme,1.0,gemini-3.8-flash
+4,agree,item_163,Çorap,Çorap,1.0,gemini-3.8-flash
+4,agree,item_164,Don/Külot,Don/Külot,1.0,gemini-3.8-flash
+4,agree,item_165,Elbise,Elbise,1.0,gemini-3.8-flash
+4,agree,item_166,Eldiven,Eldiven,1.0,gemini-3.8-flash
+4,agree,item_167,Eşofman,Eşofman,1.0,gemini-3.8-flash
+4,agree,item_168,Etek,Etek,1.0,gemini-3.8-flash
+4,agree,item_169,Fanila/Atlet,Fanila/Atlet,1.0,gemini-3.8-flash
+4,agree,item_170,Gecelik,Gecelik,1.0,gemini-3.8-flash
+4,agree,item_171,Gözlük,Gözlük,1.0,gemini-3.8-flash
+4,agree,item_172,Kazak,Kazak,1.0,gemini-3.8-flash
+4,agree,item_173,Kemer,Kemer,1.0,gemini-3.8-flash
+4,agree,item_174,Küpe,Küpe,1.0,gemini-3.8-flash
+4,agree,item_175,Mont,Mont,1.0,gemini-3.8-flash
+4,agree,item_176,Önlük,Önlük,1.0,gemini-3.8-flash
+4,agree,item_177,Palto,Palto,1.0,gemini-3.8-flash
+4,agree,item_178,Pantolon,Pantolon,1.0,gemini-3.8-flash
+4,agree,item_179,Pijama,Pijama,1.0,gemini-3.8-flash
+4,agree,item_180,Şapka,Şapka,1.0,gemini-3.8-flash
+4,agree,item_181,Şort,Şort,1.0,gemini-3.8-flash
+4,agree,item_182,Taç,Taç,1.0,gemini-3.8-flash
+4,agree,item_183,Tayt,Tayt,1.0,gemini-3.8-flash
+4,agree,item_184,Terlik,Terlik,1.0,gemini-3.8-flash
+4,agree,item_185,Tişört,Tişört,1.0,gemini-3.8-flash
+4,agree,item_186,Toka,Toka,1.0,gemini-3.8-flash
+4,agree,item_187,Ağız,Ağız,1.0,gemini-3.8-flash
+4,agree,item_188,Ayak,Ayak,1.0,gemini-3.8-flash
+4,agree,item_189,Bacak,Bacak,1.0,gemini-3.8-flash
+4,agree,item_190,Baş/Kafa,Baş/Kafa,1.0,gemini-3.8-flash
+4,agree,item_191,Bıyık,Bıyık,1.0,gemini-3.8-flash
+4,agree,item_192,Boğaz,Boğaz,1.0,gemini-3.8-flash
+4,agree,item_193,Boyun,Boyun,1.0,gemini-3.8-flash
+4,agree,item_194,Burun,Burun,1.0,gemini-3.8-flash
+4,agree,item_195,Çene,Çene,1.0,gemini-3.8-flash
+4,agree,item_196,Dil,Dil,1.0,gemini-3.8-flash
+4,agree,item_197,Diş,Diş,1.0,gemini-3.8-flash
+4,agree,item_198,Diz,Diz,1.0,gemini-3.8-flash
+4,agree,item_199,El,El,1.0,gemini-3.8-flash
+4,agree,item_200,Göbek,Göbek,1.0,gemini-3.8-flash
+4,agree,item_201,Göz,Göz,1.0,gemini-3.8-flash
+4,agree,item_202,Kalp,Kalp,1.0,gemini-3.8-flash
+4,agree,item_203,Karın,Karın,1.0,gemini-3.8-flash
+4,agree,item_204,Kirpik,Kirpik,1.0,gemini-3.8-flash
+4,agree,item_205,Kol,Kol,1.0,gemini-3.8-flash
+4,agree,item_206,Kulak,Kulak,1.0,gemini-3.8-flash
+4,agree,item_207,Parmak,Parmak,1.0,gemini-3.8-flash
+4,agree,item_208,Popo,Popo,1.0,gemini-3.8-flash
+4,agree,item_209,Saç,Saç,1.0,gemini-3.8-flash
+4,agree,item_210,Tırnak,Tırnak,1.0,gemini-3.8-flash
+4,agree,item_211,Vücut,Vücut,1.0,gemini-3.8-flash
+4,agree,item_212,Yanak,Yanak,1.0,gemini-3.8-flash
+4,agree,item_213,Yüz/Surat,Yüz/Surat,1.0,gemini-3.8-flash
+4,agree,item_214,Anahtar,Anahtar,1.0,gemini-3.8-flash
+4,agree,item_215,Ayna,Ayna,1.0,gemini-3.8-flash
+4,agree,item_216,Bant (plaster),Bant (plaster),1.0,gemini-3.8-flash
+4,agree,item_217,Bardak,Bardak,1.0,gemini-3.8-flash
+4,agree,item_218,Battaniye,Battaniye,1.0,gemini-3.8-flash
+4,agree,item_219,Bıçak,Bıçak,1.0,gemini-3.8-flash
+4,agree,item_220,Biberon,Biberon,1.0,gemini-3.8-flash
+4,agree,item_221,Çanta,Çanta,1.0,gemini-3.8-flash
+4,agree,item_222,Çatal,Çatal,1.0,gemini-3.8-flash
+4,agree,item_223,Çaydanlık,Çaydanlık,1.0,gemini-3.8-flash
+4,agree,item_224,Çekiç,Çekiç,1.0,gemini-3.8-flash
+4,agree,item_225,Çöp,Çöp,1.0,gemini-3.8-flash
+4,agree,item_226,Emzik,Emzik,1.0,gemini-3.8-flash
+4,agree,item_227,Havlu,Havlu,1.0,gemini-3.8-flash
+4,agree,item_228,İlaç,İlaç,1.0,gemini-3.8-flash
+4,agree,item_229,Kağıt,Kağıt,1.0,gemini-3.8-flash
+4,agree,item_230,Kaşık,Kaşık,1.0,gemini-3.8-flash
+4,agree,item_231,Kumanda,Kumanda,1.0,gemini-3.8-flash
+4,agree,item_232,Lamba/Işık,Lamba/Işık,1.0,gemini-3.8-flash
+4,agree,item_233,Mendil,Mendil,1.0,gemini-3.8-flash
+4,agree,item_234,Pamuk,Pamuk,1.0,gemini-3.8-flash
+4,agree,item_235,Peçete,Peçete,1.0,gemini-3.8-flash
+4,agree,item_236,Perde,Perde,1.0,gemini-3.8-flash
+4,agree,item_237,Radyo,Radyo,1.0,gemini-3.8-flash
+4,agree,item_238,Resim,Resim,1.0,gemini-3.8-flash
+4,agree,item_239,Saat,Saat,1.0,gemini-3.8-flash
+4,agree,item_240,Sabun,Sabun,1.0,gemini-3.8-flash
+4,agree,item_241,Süpürge,Süpürge,1.0,gemini-3.8-flash
+4,agree,item_242,Şemsiye,Şemsiye,1.0,gemini-3.8-flash
+4,agree,item_243,Tabak,Tabak,1.0,gemini-3.8-flash
+4,agree,item_244,Tarak,Tarak,1.0,gemini-3.8-flash
+4,agree,item_245,Telefon,Telefon,1.0,gemini-3.8-flash
+4,agree,item_246,Ütü,Ütü,1.0,gemini-3.8-flash
+5,agree,item_247,Balkon,Balkon,1.0,gemini-3.8-flash
+5,agree,item_248,Banyo,Banyo,1.0,gemini-3.8-flash
+5,agree,item_249,Bilgisayar,Bilgisayar,1.0,gemini-3.8-flash
+5,agree,item_250,Buzdolabı,Buzdolabı,1.0,gemini-3.8-flash
+5,agree,item_251,Dolap,Dolap,1.0,gemini-3.8-flash
+5,agree,item_252,Duş,Duş,1.0,gemini-3.8-flash
+5,agree,item_253,Fırın,Fırın,1.0,gemini-3.8-flash
+5,agree,item_254,Halı,Halı,1.0,gemini-3.8-flash
+5,agree,item_255,Kalorifer,Kalorifer,1.0,gemini-3.8-flash
+5,agree,item_256,Kapı,Kapı,1.0,gemini-3.8-flash
+5,agree,item_257,Koltuk,Koltuk,1.0,gemini-3.8-flash
+5,agree,item_258,Lazımlık/Oturak,Lazımlık/Oturak,1.0,gemini-3.8-flash
+5,agree,item_259,Masa,Masa,1.0,gemini-3.8-flash
+5,agree,item_260,Merdiven,Merdiven,1.0,gemini-3.8-flash
+5,agree,item_261,Mutfak,Mutfak,1.0,gemini-3.8-flash
+5,agree,item_262,Ocak,Ocak,1.0,gemini-3.8-flash
+5,agree,item_263,Oda,Oda,1.0,gemini-3.8-flash
+5,agree,item_264,Pencere,Pencere,1.0,gemini-3.8-flash
+5,agree,item_265,Salon,Salon,1.0,gemini-3.8-flash
+5,agree,item_266,Sandalye/İskemle,Sandalye/İskemle,1.0,gemini-3.8-flash
+5,agree,item_267,Sehpa,Sehpa,1.0,gemini-3.8-flash
+5,agree,item_268,Televizyon/TV,Televizyon/TV,1.0,gemini-3.8-flash
+5,agree,item_269,Tuvalet,Tuvalet,1.0,gemini-3.8-flash
+5,agree,item_270,Yatak,Yatak,1.0,gemini-3.8-flash
+5,agree,item_271,Yastık,Yastık,1.0,gemini-3.8-flash
+5,agree,item_272,Yorgan,Yorgan,1.0,gemini-3.8-flash
+5,agree,item_273,Zil,Zil,1.0,gemini-3.8-flash
+5,agree,item_274,Ay/Aydede,Ay/Aydede,1.0,gemini-3.8-flash
+5,agree,item_275,Ağaç,Ağaç,1.0,gemini-3.8-flash
+5,agree,item_276,Ateş,Ateş,1.0,gemini-3.8-flash
+5,agree,item_277,Bahçe,Bahçe,1.0,gemini-3.8-flash
+5,agree,item_278,Bulut,Bulut,1.0,gemini-3.8-flash
+5,agree,item_279,Bayrak,Bayrak,1.0,gemini-3.8-flash
+5,agree,item_280,Çamur,Çamur,1.0,gemini-3.8-flash
+5,agree,item_281,Çiçek,Çiçek,1.0,gemini-3.8-flash
+5,agree,item_282,Çimen,Çimen,1.0,gemini-3.8-flash
+5,agree,item_283,Dağ,Dağ,1.0,gemini-3.8-flash
+5,agree,item_284,Dal,Dal,1.0,gemini-3.8-flash
+5,agree,item_285,Duman,Duman,1.0,gemini-3.8-flash
+5,agree,item_286,Duvar,Duvar,1.0,gemini-3.8-flash
+5,agree,item_287,Dünya,Dünya,1.0,gemini-3.8-flash
+5,agree,item_288,Fotoğraf,Fotoğraf,1.0,gemini-3.8-flash
+5,agree,item_289,Garaj,Garaj,1.0,gemini-3.8-flash
+5,agree,item_290,Göl,Göl,1.0,gemini-3.8-flash
+5,agree,item_291,Güneş,Güneş,1.0,gemini-3.8-flash
+5,agree,item_292,Kar,Kar,1.0,gemini-3.8-flash
+5,agree,item_293,Kaydırak,Kaydırak,1.0,gemini-3.8-flash
+5,agree,item_294,Kaza,Kaza,1.0,gemini-3.8-flash
+5,agree,item_295,Kozalak,Kozalak,1.0,gemini-3.8-flash
+5,agree,item_296,Köprü,Köprü,1.0,gemini-3.8-flash
+5,agree,item_297,Kum,Kum,1.0,gemini-3.8-flash
+5,agree,item_298,Odun,Odun,1.0,gemini-3.8-flash
+5,agree,item_299,Ot,Ot,1.0,gemini-3.8-flash
+5,agree,item_300,Salıncak,Salıncak,1.0,gemini-3.8-flash
+5,agree,item_301,Sokak,Sokak,1.0,gemini-3.8-flash
+5,agree,item_302,Taş,Taş,1.0,gemini-3.8-flash
+5,agree,item_303,Tekerlek,Tekerlek,1.0,gemini-3.8-flash
+5,agree,item_304,Toprak,Toprak,1.0,gemini-3.8-flash
+5,agree,item_305,Toz,Toz,1.0,gemini-3.8-flash
+5,agree,item_306,Trafik,Trafik,1.0,gemini-3.8-flash
+5,agree,item_307,Yağmur,Yağmur,1.0,gemini-3.8-flash
+5,agree,item_308,Yangın,Yangın,1.0,gemini-3.8-flash
+5,agree,item_309,Yaprak,Yaprak,1.0,gemini-3.8-flash
+5,agree,item_310,Yol,Yol,1.0,gemini-3.8-flash
+5,agree,item_311,Atta,Atta,1.0,gemini-3.8-flash
+5,agree,item_312,Bakkal,Bakkal,1.0,gemini-3.8-flash
+5,agree,item_313,Cami,Cami,1.0,gemini-3.8-flash
+5,agree,item_314,Çarşı,Çarşı,1.0,gemini-3.8-flash
+5,agree,item_315,Dışarı,Dışarı,1.0,gemini-3.8-flash
+5,agree,item_316,Deniz,Deniz,1.0,gemini-3.8-flash
+5,agree,item_317,Düğün,Düğün,1.0,gemini-3.8-flash
+5,agree,item_318,Dükkan,Dükkan,1.0,gemini-3.8-flash
+5,agree,item_319,Ev,Ev,1.0,gemini-3.8-flash
+5,agree,item_320,Hastane,Hastane,1.0,gemini-3.8-flash
+5,agree,item_321,İş,İş,1.0,gemini-3.8-flash
+5,agree,item_322,Komşu,Komşu,1.0,gemini-3.8-flash
+5,agree,item_323,Köy,Köy,1.0,gemini-3.8-flash
+5,agree,item_324,Kreş/Yuva,Kreş/Yuva,1.0,gemini-3.8-flash
+5,agree,item_325,Maç,Maç,1.0,gemini-3.8-flash
+5,agree,item_326,Market,Market,1.0,gemini-3.8-flash
+5,agree,item_327,Okul,Okul,1.0,gemini-3.8-flash
+5,agree,item_328,Orman,Orman,1.0,gemini-3.8-flash
+5,agree,item_329,Park,Park,1.0,gemini-3.8-flash
+5,agree,item_330,Pazar,Pazar,1.0,gemini-3.8-flash
+5,agree,item_331,Piknik,Piknik,1.0,gemini-3.8-flash
+5,agree,item_332,Plaj,Plaj,1.0,gemini-3.8-flash
+5,agree,item_333,Sinema,Sinema,1.0,gemini-3.8-flash
+5,agree,item_334,Sirk,Sirk,1.0,gemini-3.8-flash
+5,agree,item_335,Tiyatro,Tiyatro,1.0,gemini-3.8-flash
+6,agree,item_336,Abi,Abi,1.0,gemini-3.8-flash
+6,agree,item_337,Abla,Abla,1.0,gemini-3.8-flash
+6,agree,item_338,Adam,Adam,1.0,gemini-3.8-flash
+6,agree,item_339,Amca,Amca,1.0,gemini-3.8-flash
+6,agree,item_340,Anne,Anne,1.0,gemini-3.8-flash
+6,agree,item_341,Anneanne,Anneanne,1.0,gemini-3.8-flash
+6,agree,item_342,Arkadaş,Arkadaş,1.0,gemini-3.8-flash
+6,agree,item_343,Asker,Asker,1.0,gemini-3.8-flash
+6,agree,item_344,Baba,Baba,1.0,gemini-3.8-flash
+6,agree,item_345,Babaanne,Babaanne,1.0,gemini-3.8-flash
+6,agree,item_346,Bebek,Bebek,1.0,gemini-3.8-flash
+6,agree,item_347,Berber/Kuaför,Berber/Kuaför,1.0,gemini-3.8-flash
+6,agree,item_348,Çocuk,Çocuk,1.0,gemini-3.8-flash
+6,agree,item_349,Dede,Dede,1.0,gemini-3.8-flash
+6,agree,item_350,Doktor,Doktor,1.0,gemini-3.8-flash
+6,agree,item_351,Erkek,Erkek,1.0,gemini-3.8-flash
+6,agree,item_352,Gelin,Gelin,1.0,gemini-3.8-flash
+6,agree,item_353,Hala,Hala,1.0,gemini-3.8-flash
+6,agree,item_354,Kadın,Kadın,1.0,gemini-3.8-flash
+6,agree,item_355,Kardeş,Kardeş,1.0,gemini-3.8-flash
+6,agree,item_356,Kendi ismi,Kendi ismi,1.0,gemini-3.8-flash
+6,agree,item_357,Kız,Kız,1.0,gemini-3.8-flash
+6,agree,item_358,Kral,Kral,1.0,gemini-3.8-flash
+6,agree,item_359,Nine,Nine,1.0,gemini-3.8-flash
+6,agree,item_360,Oğlan,Oğlan,1.0,gemini-3.8-flash
+6,agree,item_361,Öğretmen,Öğretmen,1.0,gemini-3.8-flash
+6,agree,item_362,Palyaço,Palyaço,1.0,gemini-3.8-flash
+6,agree,item_363,Polis,Polis,1.0,gemini-3.8-flash
+6,agree,item_364,Prenses,Prenses,1.0,gemini-3.8-flash
+6,agree,item_365,Tamirci,Tamirci,1.0,gemini-3.8-flash
+6,agree,item_366,Teyze,Teyze,1.0,gemini-3.8-flash
+6,agree,item_367,Yenge,Yenge,1.0,gemini-3.8-flash
+6,agree,item_368,Aferin,Aferin,1.0,gemini-3.8-flash
+6,agree,item_369,Alkış,Alkış,1.0,gemini-3.8-flash
+6,agree,item_370,Alo,Alo,1.0,gemini-3.8-flash
+6,agree,item_371,Ayıp,Ayıp,1.0,gemini-3.8-flash
+6,agree,item_372,Banyo,Banyo,1.0,gemini-3.8-flash
+6,agree,item_373,Bay-bay,Bay-bay,1.0,gemini-3.8-flash
+6,agree,item_374,Çiş,Çiş,1.0,gemini-3.8-flash
+6,agree,item_375,Dikkat,Dikkat,1.0,gemini-3.8-flash
+6,agree,item_376,Doğumgünü,Doğumgünü,1.0,gemini-3.8-flash
+6,agree,item_377,Efendim,Efendim,1.0,gemini-3.8-flash
+6,agree,item_378,Evcilik,Evcilik,1.0,gemini-3.8-flash
+6,agree,item_379,Evet,Evet,1.0,gemini-3.8-flash
+6,agree,item_380,Güle-güle,Güle-güle,1.0,gemini-3.8-flash
+6,agree,item_381,Günaydın,Günaydın,1.0,gemini-3.8-flash
+6,agree,item_382,Hadi,Hadi,1.0,gemini-3.8-flash
+6,agree,item_383,Hayır,Hayır,1.0,gemini-3.8-flash
+6,agree,item_384,Hoşgeldiniz,Hoşgeldiniz,1.0,gemini-3.8-flash
+6,agree,item_385,İyi geceler,İyi geceler,1.0,gemini-3.8-flash
+6,agree,item_386,Kahvaltı,Kahvaltı,1.0,gemini-3.8-flash
+6,agree,item_387,Kaka,Kaka,1.0,gemini-3.8-flash
+6,agree,item_388,Kucak,Kucak,1.0,gemini-3.8-flash
+6,agree,item_389,Lütfen,Lütfen,1.0,gemini-3.8-flash
+6,agree,item_390,Mama,Mama,1.0,gemini-3.8-flash
+6,agree,item_391,Merhaba,Merhaba,1.0,gemini-3.8-flash
+6,agree,item_392,Müzik,Müzik,1.0,gemini-3.8-flash
+6,agree,item_393,Ninni,Ninni,1.0,gemini-3.8-flash
+6,agree,item_394,Saklambaç,Saklambaç,1.0,gemini-3.8-flash
+6,agree,item_395,Sürpriz,Sürpriz,1.0,gemini-3.8-flash
+6,agree,item_396,Şaka,Şaka,1.0,gemini-3.8-flash
+6,agree,item_397,Şarkı,Şarkı,1.0,gemini-3.8-flash
+6,agree,item_398,Tabii,Tabii,1.0,gemini-3.8-flash
+6,agree,item_399,Takla,Takla,1.0,gemini-3.8-flash
+6,agree,item_400,Tamam,Tamam,1.0,gemini-3.8-flash
+6,agree,item_401,Teşekkür/Mersi/Sağol,Teşekkür/Mersi/Sağol,1.0,gemini-3.8-flash
+6,agree,item_402,Uyku,Uyku,1.0,gemini-3.8-flash
+6,agree,item_403,Var,Var,1.0,gemini-3.8-flash
+6,agree,item_404,Yarış,Yarış,1.0,gemini-3.8-flash
+6,agree,item_405,Yazık,Yazık,1.0,gemini-3.8-flash
+6,agree,item_406,Yeter,Yeter,1.0,gemini-3.8-flash
+6,agree,item_407,Yok,Yok,1.0,gemini-3.8-flash
+7,agree,item_408,Acı (canı),Acı (canı),1.0,gemini-3.8-flash
+7,agree,item_409,Acık,Acık,1.0,gemini-3.8-flash
+7,agree,item_410,Aç,Aç,1.0,gemini-3.8-flash
+7,agree,item_411,Açıl,Açıl,1.0,gemini-3.8-flash
+7,agree,item_412,Ağla,Ağla,1.0,gemini-3.8-flash
+7,agree,item_413,Al,Al,1.0,gemini-3.8-flash
+7,agree,item_414,Anla,Anla,1.0,gemini-3.8-flash
+7,agree,item_415,Anlat,Anlat,1.0,gemini-3.8-flash
+7,agree,item_416,Ara,Ara,1.0,gemini-3.8-flash
+7,agree,item_417,Atla,Atla,1.0,gemini-3.8-flash
+7,agree,item_418,At,At,1.0,gemini-3.8-flash
+7,agree,item_419,Bağır,Bağır,1.0,gemini-3.8-flash
+7,agree,item_420,Bağla,Bağla,1.0,gemini-3.8-flash
+7,agree,item_421,Bak,Bak,1.0,gemini-3.8-flash
+7,agree,item_422,Bas,Bas,1.0,gemini-3.8-flash
+7,agree,item_423,Başla,Başla,1.0,gemini-3.8-flash
+7,agree,item_424,Beğen,Beğen,1.0,gemini-3.8-flash
+7,agree,item_425,Bekle,Bekle,1.0,gemini-3.8-flash
+7,agree,item_426,Benze,Benze,1.0,gemini-3.8-flash
+7,agree,item_427,Bırak,Bırak,1.0,gemini-3.8-flash
+7,agree,item_428,Bil,Bil,1.0,gemini-3.8-flash
+7,agree,item_429,Bin,Bin,1.0,gemini-3.8-flash
+7,agree,item_430,Bit,Bit,1.0,gemini-3.8-flash
+7,agree,item_431,Bitir,Bitir,1.0,gemini-3.8-flash
+7,agree,item_432,Boya,Boya,1.0,gemini-3.8-flash
+7,agree,item_433,Boz,Boz,1.0,gemini-3.8-flash
+7,agree,item_434,Bul,Bul,1.0,gemini-3.8-flash
+7,agree,item_435,Büyü,Büyü,1.0,gemini-3.8-flash
+7,agree,item_436,Çağır,Çağır,1.0,gemini-3.8-flash
+7,agree,item_437,Çalış,Çalış,1.0,gemini-3.8-flash
+7,agree,item_438,Çek,Çek,1.0,gemini-3.8-flash
+7,agree,item_439,Çevir,Çevir,1.0,gemini-3.8-flash
+7,agree,item_440,Çıkar,Çıkar,1.0,gemini-3.8-flash
+7,agree,item_441,Çiz,Çiz,1.0,gemini-3.8-flash
+7,agree,item_442,Dağıt,Dağıt,1.0,gemini-3.8-flash
+7,agree,item_443,Dinle,Dinle,1.0,gemini-3.8-flash
+7,agree,item_444,Dokun,Dokun,1.0,gemini-3.8-flash
+7,agree,item_445,Doy,Doy,1.0,gemini-3.8-flash
+7,agree,item_446,Dön,Dön,1.0,gemini-3.8-flash
+7,agree,item_447,Döv,Döv,1.0,gemini-3.8-flash
+7,agree,item_448,Dur,Dur,1.0,gemini-3.8-flash
+7,agree,item_449,Duy,Duy,1.0,gemini-3.8-flash
+7,agree,item_450,Dök,Dök,1.0,gemini-3.8-flash
+7,agree,item_451,Düş,Düş,1.0,gemini-3.8-flash
+7,agree,item_452,Düzelt,Düzelt,1.0,gemini-3.8-flash
+7,agree,item_453,Elle,Elle,1.0,gemini-3.8-flash
+7,agree,item_454,El salla,El salla,1.0,gemini-3.8-flash
+7,agree,item_455,Ez,Ez,1.0,gemini-3.8-flash
+7,agree,item_456,Gel,Gel,1.0,gemini-3.8-flash
+7,agree,item_457,Getir,Getir,1.0,gemini-3.8-flash
+7,agree,item_458,Gez,Gez,1.0,gemini-3.8-flash
+7,agree,item_459,Gıdıkla,Gıdıkla,1.0,gemini-3.8-flash
+7,agree,item_460,Gir,Gir,1.0,gemini-3.8-flash
+7,agree,item_461,Git,Git,1.0,gemini-3.8-flash
+7,agree,item_462,Giy,Giy,1.0,gemini-3.8-flash
+7,agree,item_463,Giydir,Giydir,1.0,gemini-3.8-flash
+7,agree,item_464,Gör,Gör,1.0,gemini-3.8-flash
+7,agree,item_465,Göster,Göster,1.0,gemini-3.8-flash
+7,agree,item_466,Götür,Götür,1.0,gemini-3.8-flash
+7,agree,item_467,Gül,Gül,1.0,gemini-3.8-flash
+7,agree,item_468,Hastalan,Hastalan,1.0,gemini-3.8-flash
+7,agree,item_469,Hatırla,Hatırla,1.0,gemini-3.8-flash
+7,agree,item_470,Isır,Isır,1.0,gemini-3.8-flash
+7,agree,item_471,Islan,Islan,1.0,gemini-3.8-flash
+7,agree,item_472,İç,İç,1.0,gemini-3.8-flash
+7,agree,item_473,İn,İn,1.0,gemini-3.8-flash
+7,agree,item_474,İste,İste,1.0,gemini-3.8-flash
+7,agree,item_475,İt,İt,1.0,gemini-3.8-flash
+7,agree,item_476,Kaç,Kaç,1.0,gemini-3.8-flash
+7,agree,item_477,Kal,Kal,1.0,gemini-3.8-flash
+7,agree,item_478,Kaldır,Kaldır,1.0,gemini-3.8-flash
+7,agree,item_479,Kalk,Kalk,1.0,gemini-3.8-flash
+7,agree,item_480,Kana,Kana,1.0,gemini-3.8-flash
+7,agree,item_481,Kapan,Kapan,1.0,gemini-3.8-flash
+7,agree,item_482,Kapat,Kapat,1.0,gemini-3.8-flash
+7,agree,item_483,Karıştır,Karıştır,1.0,gemini-3.8-flash
+7,agree,item_484,Kay,Kay,1.0,gemini-3.8-flash
+7,agree,item_485,Kes,Kes,1.0,gemini-3.8-flash
+7,agree,item_486,Kır,Kır,1.0,gemini-3.8-flash
+7,agree,item_487,Kırıl,Kırıl,1.0,gemini-3.8-flash
+7,agree,item_488,Kirlet,Kirlet,1.0,gemini-3.8-flash
+7,agree,item_489,Kokla,Kokla,1.0,gemini-3.8-flash
+7,agree,item_490,Kon,Kon,1.0,gemini-3.8-flash
+7,agree,item_491,Konuş,Konuş,1.0,gemini-3.8-flash
+7,agree,item_492,Kop,Kop,1.0,gemini-3.8-flash
+7,agree,item_493,Kopar,Kopar,1.0,gemini-3.8-flash
+7,agree,item_494,Kork,Kork,1.0,gemini-3.8-flash
+7,agree,item_495,Koş,Koş,1.0,gemini-3.8-flash
+7,agree,item_496,Koy,Koy,1.0,gemini-3.8-flash
+7,agree,item_497,Kurtar,Kurtar,1.0,gemini-3.8-flash
+8,agree,item_498,Küs,Küs,1.0,gemini-3.8-flash
+8,agree,item_499,Oku,Oku,1.0,gemini-3.8-flash
+8,agree,item_500,Ol,Ol,1.0,gemini-3.8-flash
+8,agree,item_501,Otur,Otur,1.0,gemini-3.8-flash
+8,agree,item_502,Oyna,Oyna,1.0,gemini-3.8-flash
+8,agree,item_503,Öğret,Öğret,1.0,gemini-3.8-flash
+8,agree,item_504,Öl,Öl,1.0,gemini-3.8-flash
+8,agree,item_505,Öp,Öp,1.0,gemini-3.8-flash
+8,agree,item_506,Ört,Ört,1.0,gemini-3.8-flash
+8,agree,item_507,Özle,Özle,1.0,gemini-3.8-flash
+8,agree,item_508,Patla,Patla,1.0,gemini-3.8-flash
+8,agree,item_509,Pişir,Pişir,1.0,gemini-3.8-flash
+8,agree,item_510,Sakla,Sakla,1.0,gemini-3.8-flash
+8,agree,item_511,Salla,Salla,1.0,gemini-3.8-flash
+8,agree,item_512,Sallan,Sallan,1.0,gemini-3.8-flash
+8,agree,item_513,Sarıl,Sarıl,1.0,gemini-3.8-flash
+8,agree,item_514,Say,Say,1.0,gemini-3.8-flash
+8,agree,item_515,Sev,Sev,1.0,gemini-3.8-flash
+8,agree,item_516,Seyret,Seyret,1.0,gemini-3.8-flash
+8,agree,item_517,Sık,Sık,1.0,gemini-3.8-flash
+8,agree,item_518,Sıkış,Sıkış,1.0,gemini-3.8-flash
+8,agree,item_519,Sil,Sil,1.0,gemini-3.8-flash
+8,agree,item_520,Sok,Sok,1.0,gemini-3.8-flash
+8,agree,item_521,Sor,Sor,1.0,gemini-3.8-flash
+8,agree,item_522,Söyle,Söyle,1.0,gemini-3.8-flash
+8,agree,item_523,Sus,Sus,1.0,gemini-3.8-flash
+8,agree,item_524,Susa,Susa,1.0,gemini-3.8-flash
+8,agree,item_525,Süpür,Süpür,1.0,gemini-3.8-flash
+8,agree,item_526,Şişir,Şişir,1.0,gemini-3.8-flash
+8,agree,item_527,Tak,Tak,1.0,gemini-3.8-flash
+8,agree,item_528,Tara,Tara,1.0,gemini-3.8-flash
+8,agree,item_529,Taşı,Taşı,1.0,gemini-3.8-flash
+8,agree,item_530,Topla,Topla,1.0,gemini-3.8-flash
+8,agree,item_531,Tut,Tut,1.0,gemini-3.8-flash
+8,agree,item_532,Uç,Uç,1.0,gemini-3.8-flash
+8,agree,item_533,Unut,Unut,1.0,gemini-3.8-flash
+8,agree,item_534,Uyan,Uyan,1.0,gemini-3.8-flash
+8,agree,item_535,Üzül,Üzül,1.0,gemini-3.8-flash
+8,agree,item_536,Ver,Ver,1.0,gemini-3.8-flash
+8,agree,item_537,Vur,Vur,1.0,gemini-3.8-flash
+8,agree,item_538,Yak,Yak,1.0,gemini-3.8-flash
+8,agree,item_539,Yan,Yan,1.0,gemini-3.8-flash
+8,agree,item_540,Yap,Yap,1.0,gemini-3.8-flash
+8,agree,item_541,Yapış,Yapış,1.0,gemini-3.8-flash
+8,agree,item_542,Yat,Yat,1.0,gemini-3.8-flash
+8,agree,item_543,Yaz,Yaz,1.0,gemini-3.8-flash
+8,agree,item_544,Ye,Ye,1.0,gemini-3.8-flash
+8,agree,item_545,Yedir,Yedir,1.0,gemini-3.8-flash
+8,agree,item_546,Yık,Yık,1.0,gemini-3.8-flash
+8,agree,item_547,Yıkıl,Yıkıl,1.0,gemini-3.8-flash
+8,agree,item_548,Yıka,Yıka,1.0,gemini-3.8-flash
+8,agree,item_549,Yıkan,Yıkan,1.0,gemini-3.8-flash
+8,agree,item_550,Yırt,Yırt,1.0,gemini-3.8-flash
+8,agree,item_551,Yorul,Yorul,1.0,gemini-3.8-flash
+8,agree,item_552,Yut,Yut,1.0,gemini-3.8-flash
+8,agree,item_553,Yürü,Yürü,1.0,gemini-3.8-flash
+8,agree,item_554,Acı,Acı,1.0,gemini-3.8-flash
+8,agree,item_555,Açık,Açık,1.0,gemini-3.8-flash
+8,agree,item_556,Ağır,Ağır,1.0,gemini-3.8-flash
+8,agree,item_557,Az,Az,1.0,gemini-3.8-flash
+8,agree,item_558,Beyaz,Beyaz,1.0,gemini-3.8-flash
+8,agree,item_559,Boş,Boş,1.0,gemini-3.8-flash
+8,agree,item_560,Büyük,Büyük,1.0,gemini-3.8-flash
+8,agree,item_561,Cadı,Cadı,1.0,gemini-3.8-flash
+8,agree,item_562,Canavar,Canavar,1.0,gemini-3.8-flash
+8,agree,item_563,Cici,Cici,1.0,gemini-3.8-flash
+8,agree,item_564,Cüce,Cüce,1.0,gemini-3.8-flash
+8,agree,item_565,Çirkin,Çirkin,1.0,gemini-3.8-flash
+8,agree,item_566,Delik,Delik,1.0,gemini-3.8-flash
+8,agree,item_567,Dolu,Dolu,1.0,gemini-3.8-flash
+8,agree,item_568,Ekşi,Ekşi,1.0,gemini-3.8-flash
+8,agree,item_569,Eski,Eski,1.0,gemini-3.8-flash
+8,agree,item_570,Güzel,Güzel,1.0,gemini-3.8-flash
+8,agree,item_571,Hasta,Hasta,1.0,gemini-3.8-flash
+8,agree,item_572,Hazır,Hazır,1.0,gemini-3.8-flash
+8,agree,item_573,Hızlı,Hızlı,1.0,gemini-3.8-flash
+8,agree,item_574,Islak,Islak,1.0,gemini-3.8-flash
+8,agree,item_575,İğrenç,İğrenç,1.0,gemini-3.8-flash
+8,agree,item_576,İki,İki,1.0,gemini-3.8-flash
+8,agree,item_577,İyi,İyi,1.0,gemini-3.8-flash
+8,agree,item_578,Kahverengi,Kahverengi,1.0,gemini-3.8-flash
+8,agree,item_579,Kapalı,Kapalı,1.0,gemini-3.8-flash
+8,agree,item_580,Karanlık,Karanlık,1.0,gemini-3.8-flash
+8,agree,item_581,Katı,Katı,1.0,gemini-3.8-flash
+8,agree,item_582,Kırık,Kırık,1.0,gemini-3.8-flash
+8,agree,item_583,Kırmızı,Kırmızı,1.0,gemini-3.8-flash
+8,agree,item_584,Kısa,Kısa,1.0,gemini-3.8-flash
+8,agree,item_585,Kirli,Kirli,1.0,gemini-3.8-flash
+8,agree,item_586,Kocaman,Kocaman,1.0,gemini-3.8-flash
+8,agree,item_587,Komik,Komik,1.0,gemini-3.8-flash
+8,agree,item_588,Koyu,Koyu,1.0,gemini-3.8-flash
+8,agree,item_589,Kötü,Kötü,1.0,gemini-3.8-flash
+8,agree,item_590,Kuru,Kuru,1.0,gemini-3.8-flash
+8,agree,item_591,Küçük,Küçük,1.0,gemini-3.8-flash
+8,agree,item_592,Mor,Mor,1.0,gemini-3.8-flash
+8,agree,item_593,Pis,Pis,1.0,gemini-3.8-flash
+8,agree,item_594,Sarı,Sarı,1.0,gemini-3.8-flash
+8,agree,item_595,Sert,Sert,1.0,gemini-3.8-flash
+8,agree,item_596,Sessiz,Sessiz,1.0,gemini-3.8-flash
+8,agree,item_597,Sıcak,Sıcak,1.0,gemini-3.8-flash
+8,agree,item_598,Siyah,Siyah,1.0,gemini-3.8-flash
+8,agree,item_599,Soğuk,Soğuk,1.0,gemini-3.8-flash
+8,agree,item_600,Şirin,Şirin,1.0,gemini-3.8-flash
+8,agree,item_601,Tatlı,Tatlı,1.0,gemini-3.8-flash
+8,agree,item_602,Temiz,Temiz,1.0,gemini-3.8-flash
+8,agree,item_603,Ters,Ters,1.0,gemini-3.8-flash
+8,agree,item_604,Turuncu,Turuncu,1.0,gemini-3.8-flash
+8,agree,item_605,Uzun,Uzun,1.0,gemini-3.8-flash
+8,agree,item_606,Yapışkan,Yapışkan,1.0,gemini-3.8-flash
+8,agree,item_607,Yavaş,Yavaş,1.0,gemini-3.8-flash
+8,agree,item_608,Yeşil,Yeşil,1.0,gemini-3.8-flash
+8,agree,item_609,Yumuşak,Yumuşak,1.0,gemini-3.8-flash
+8,agree,item_610,Yüksek,Yüksek,1.0,gemini-3.8-flash
+8,agree,item_611,Zor,Zor,1.0,gemini-3.8-flash
+8,agree,item_612,Yaramaz,Yaramaz,1.0,gemini-3.8-flash
+8,agree,item_613,Yaş,Yaş,1.0,gemini-3.8-flash
+8,agree,item_614,Yeni,Yeni,1.0,gemini-3.8-flash
+9,agree,item_615,Akşam,Akşam,1.0,gemini-3.8-flash
+9,agree,item_616,Bazen,Bazen,1.0,gemini-3.8-flash
+9,agree,item_617,Bugün,Bugün,1.0,gemini-3.8-flash
+9,agree,item_618,Dün,Dün,1.0,gemini-3.8-flash
+9,agree,item_619,Gece,Gece,1.0,gemini-3.8-flash
+9,agree,item_620,Hemen,Hemen,1.0,gemini-3.8-flash
+9,agree,item_621,Ondan sonra,Ondan sonra,1.0,gemini-3.8-flash
+9,agree,item_622,Öğlen,Öğlen,1.0,gemini-3.8-flash
+9,agree,item_623,Önce,Önce,1.0,gemini-3.8-flash
+9,agree,item_624,Sabah,Sabah,1.0,gemini-3.8-flash
+9,agree,item_625,Sonra,Sonra,1.0,gemini-3.8-flash
+9,agree,item_626,Şimdi,Şimdi,1.0,gemini-3.8-flash
+9,agree,item_627,Yarın,Yarın,1.0,gemini-3.8-flash
+9,agree,item_628,Bana,Bana,1.0,gemini-3.8-flash
+9,agree,item_629,Ben,Ben,1.0,gemini-3.8-flash
+9,agree,item_630,Benim,Benim,1.0,gemini-3.8-flash
+9,agree,item_631,Bu,Bu,1.0,gemini-3.8-flash
+9,agree,item_632,Biz,Biz,1.0,gemini-3.8-flash
+9,agree,item_633,Bizim,Bizim,1.0,gemini-3.8-flash
+9,agree,item_634,Sen,Sen,1.0,gemini-3.8-flash
+9,agree,item_635,Senin,Senin,1.0,gemini-3.8-flash
+9,agree,item_636,Siz,Siz,1.0,gemini-3.8-flash
+9,agree,item_637,Sizin,Sizin,1.0,gemini-3.8-flash
+9,agree,item_638,Şu,Şu,1.0,gemini-3.8-flash
+9,agree,item_639,Kendi,Kendi,1.0,gemini-3.8-flash
+9,agree,item_640,Kendim,Kendim,1.0,gemini-3.8-flash
+9,agree,item_641,O,O,1.0,gemini-3.8-flash
+9,agree,item_642,Ona,Ona,1.0,gemini-3.8-flash
+9,agree,item_643,Onlar,Onlar,1.0,gemini-3.8-flash
+9,agree,item_644,Onun,Onun,1.0,gemini-3.8-flash
+9,agree,item_645,Kimse,Kimse,1.0,gemini-3.8-flash
+9,agree,item_646,Sana,Sana,1.0,gemini-3.8-flash
+9,agree,item_647,Biri,Biri,1.0,gemini-3.8-flash
+9,agree,item_648,Şey,Şey,1.0,gemini-3.8-flash
+9,agree,item_649,Hangi,Hangi,1.0,gemini-3.8-flash
+9,agree,item_650,Kaç tane,Kaç tane,1.0,gemini-3.8-flash
+9,agree,item_651,Kim,Kim,1.0,gemini-3.8-flash
+9,agree,item_652,Nasıl,Nasıl,1.0,gemini-3.8-flash
+9,agree,item_653,Ne,Ne,1.0,gemini-3.8-flash
+9,agree,item_654,Ne zaman,Ne zaman,1.0,gemini-3.8-flash
+9,agree,item_655,Neden,Neden,1.0,gemini-3.8-flash
+9,agree,item_656,Ne kadar,Ne kadar,1.0,gemini-3.8-flash
+9,agree,item_657,Nereye,Nereye,1.0,gemini-3.8-flash
+9,agree,item_658,Nerede,Nerede,1.0,gemini-3.8-flash
+9,agree,item_659,Nereden,Nereden,1.0,gemini-3.8-flash
+9,agree,item_660,Niye,Niye,1.0,gemini-3.8-flash
+9,agree,item_661,Altında,Altında,1.0,gemini-3.8-flash
+9,agree,item_662,Arasında,Arasında,1.0,gemini-3.8-flash
+9,agree,item_663,Arkasında,Arkasında,1.0,gemini-3.8-flash
+9,agree,item_664,Aşağıda,Aşağıda,1.0,gemini-3.8-flash
+9,agree,item_665,Burada,Burada,1.0,gemini-3.8-flash
+9,agree,item_666,Dışarıda,Dışarıda,1.0,gemini-3.8-flash
+9,agree,item_667,Dışında,Dışında,1.0,gemini-3.8-flash
+9,agree,item_668,Geride,Geride,1.0,gemini-3.8-flash
+9,agree,item_669,İçeride,İçeride,1.0,gemini-3.8-flash
+9,agree,item_670,İçinde,İçinde,1.0,gemini-3.8-flash
+9,agree,item_671,İleride,İleride,1.0,gemini-3.8-flash
+9,agree,item_672,Karşıda,Karşıda,1.0,gemini-3.8-flash
+9,agree,item_673,Orada,Orada,1.0,gemini-3.8-flash
+9,agree,item_674,Ortada,Ortada,1.0,gemini-3.8-flash
+9,agree,item_675,Önünde,Önünde,1.0,gemini-3.8-flash
+9,agree,item_676,Şurada,Şurada,1.0,gemini-3.8-flash
+9,agree,item_677,Uzak,Uzak,1.0,gemini-3.8-flash
+9,agree,item_678,Üstünde/Üzerinde,Üstünde/Üzerinde,1.0,gemini-3.8-flash
+9,agree,item_679,Yakın,Yakın,1.0,gemini-3.8-flash
+9,agree,item_680,Yanında,Yanında,1.0,gemini-3.8-flash
+9,agree,item_681,Yukarıda,Yukarıda,1.0,gemini-3.8-flash
+10,agree,item_682,Aynı,Aynı,1.0,gemini-3.8-flash
+10,agree,item_683,Başka,Başka,1.0,gemini-3.8-flash
+10,agree,item_684,Belki,Belki,1.0,gemini-3.8-flash
+10,agree,item_685,Bile,Bile,1.0,gemini-3.8-flash
+10,agree,item_686,Biraz,Biraz,1.0,gemini-3.8-flash
+10,agree,item_687,Böyle,Böyle,1.0,gemini-3.8-flash
+10,agree,item_688,Çok,Çok,1.0,gemini-3.8-flash
+10,agree,item_689,Daha,Daha,1.0,gemini-3.8-flash
+10,agree,item_690,En,En,1.0,gemini-3.8-flash
+10,agree,item_691,Galiba,Galiba,1.0,gemini-3.8-flash
+10,agree,item_692,Gibi,Gibi,1.0,gemini-3.8-flash
+10,agree,item_693,Her,Her,1.0,gemini-3.8-flash
+10,agree,item_694,Hep,Hep,1.0,gemini-3.8-flash
+10,agree,item_695,Hepsi,Hepsi,1.0,gemini-3.8-flash
+10,agree,item_696,Hiç,Hiç,1.0,gemini-3.8-flash
+10,agree,item_697,Hiçbiri,Hiçbiri,1.0,gemini-3.8-flash
+10,agree,item_698,İşte,İşte,1.0,gemini-3.8-flash
+10,agree,item_699,Öbürü,Öbürü,1.0,gemini-3.8-flash
+10,agree,item_700,Öteki,Öteki,1.0,gemini-3.8-flash
+10,agree,item_701,Tam,Tam,1.0,gemini-3.8-flash
+10,agree,item_702,Tek,Tek,1.0,gemini-3.8-flash
+10,agree,item_703,Yine/Gene,Yine/Gene,1.0,gemini-3.8-flash
+10,agree,item_704,Zaten,Zaten,1.0,gemini-3.8-flash
+10,agree,item_705,Ama,Ama,1.0,gemini-3.8-flash
+10,agree,item_706,Çünkü,Çünkü,1.0,gemini-3.8-flash
+10,agree,item_707,De/da,De/da,1.0,gemini-3.8-flash
+10,agree,item_708,Diye,Diye,1.0,gemini-3.8-flash
+10,agree,item_709,O zaman,O zaman,1.0,gemini-3.8-flash
+10,agree,item_710,Sonra,Sonra,1.0,gemini-3.8-flash
+10,agree,item_711,Ve,Ve,1.0,gemini-3.8-flash
+11,agree,item_712,"Çocuğunuz geçmiş olaylar hakkında konuşuyor mu? Örneğin, geçen hafta parka gitmiş olan bir çocuk daha sonra “salıncak”, “kaydım”, “kum” gibi sözcükler söyleyebilir. Çocuğunuz bunu yapıyor mu?","Çocuğunuz geçmiş olaylar hakkında konuşuyor mu? Örneğin, geçen hafta parka gitmiş olan bir çocuk daha sonra “salıncak”, “kaydım”, “kum” gibi sözcükler söyleyebilir. Çocuğunuz bunu yapıyor mu?",1.0,gemini-3.8-flash
+11,agree,item_713,"Çocuğunuz hiç yakın gelecekte yapılacak bir şey hakkında konuşuyor mu? Örneğin, bir yolculuğa çıkmak üzere evden ayrılırken “araba”, “çuf çuf” demek ya da parka giderken “sallan” demek gibi?","Çocuğunuz hiç yakın gelecekte yapılacak bir şey hakkında konuşuyor mu? Örneğin, bir yolculuğa çıkmak üzere evden ayrılırken “araba”, “çuf çuf” demek ya da parka giderken “sallan” demek gibi?",1.0,gemini-3.8-flash
+11,agree,item_714,"Çocuğunuz hiç o anda orada bulunmayan bir şey, örneğin kaybolmuş bir oyuncak, evde olmayan bir kişi hakkında konuşuyor mu?","Çocuğunuz hiç o anda orada bulunmayan bir şey, örneğin kaybolmuş bir oyuncak, evde olmayan bir kişi hakkında konuşuyor mu?",1.0,gemini-3.8-flash
+11,agree,item_715,"Çocuğunuz, siz o anda odada bulunmayan bir şeyi sorduğunuzda anlıyor mu? Örneğin, “ayın nerede”, “terliklerin nerede” dediğinizde bunu almaya odasına gidiyor mu?","Çocuğunuz, siz o anda odada bulunmayan bir şeyi sorduğunuzda anlıyor mu? Örneğin, “ayın nerede”, “terliklerin nerede” dediğinizde bunu almaya odasına gidiyor mu?",1.0,gemini-3.8-flash
+11,agree,item_716,"Çocuğunuz bir eşyayı eline alıp veya gösterip o eşyanın o anda orada bulunmayan sahibinin ismini söylüyor mu? Örneğin, anne odada yokken annenin terliğine işaret edip “anne” demek gibi?","Çocuğunuz bir eşyayı eline alıp veya gösterip o eşyanın o anda orada bulunmayan sahibinin ismini söylüyor mu? Örneğin, anne odada yokken annenin terliğine işaret edip “anne” demek gibi?",1.0,gemini-3.8-flash
+12,agree,item_717,"Şu anda olmakta olan bir olay hakkında konuşurken “bakıyor, koşuyor, ağlıyor” örneklerinde olduğu gibi fiillerin sonuna “-iyor” takısı ekleriz. Çocuğunuz bunu yapmaya başladı mı?","Şu anda olmakta olan bir olay hakkında konuşurken “bakıyor, koşuyor, ağlıyor” örneklerinde olduğu gibi fiillerin sonuna “-iyor” takısı ekleriz. Çocuğunuz bunu yapmaya başladı mı?",1.0,gemini-3.8-flash
+12,agree,item_718,"Henüz tamamlanmış veya geçmişte olmuş olaylar hakkında konuşurken “öptü, açtı, itti” örneklerinde olduğu gibi fiillerin sonuna “-di” takısı ekleriz. Çocuğunuz bunu yapmaya başladı mı?","Henüz tamamlanmış veya geçmişte olmuş olaylar hakkında konuşurken “öptü, açtı, itti” örneklerinde olduğu gibi fiillerin sonuna “-di” takısı ekleriz. Çocuğunuz bunu yapmaya başladı mı?",1.0,gemini-3.8-flash
+12,agree,item_719,"Geçmişte tamamlanmış ancak olurken görmediğimiz olaylar hakkında konuşurken “açmış, kırılmış, bozulmuş” örneklerinde olduğu gibi fiillerin sonuna “-miş” takısı ekleriz. Çocuğunuz bunu yapmaya başladı mı?","Geçmişte tamamlanmış ancak olurken görmediğimiz olaylar hakkında konuşurken “açmış, kırılmış, bozulmuş” örneklerinde olduğu gibi fiillerin sonuna “-miş” takısı ekleriz. Çocuğunuz bunu yapmaya başladı mı?",1.0,gemini-3.8-flash
+12,agree,item_720,"Genelde hep olan veya yapılması uygun görülen durumlar hakkında konuştuğumuzda “sever, içer, uyur” örneklerinde olduğu gibi fiillerin sonuna “-er” takısı ekleriz. Çocuğunuz bunu yapmaya başladı mı?","Genelde hep olan veya yapılması uygun görülen durumlar hakkında konuştuğumuzda “sever, içer, uyur” örneklerinde olduğu gibi fiillerin sonuna “-er” takısı ekleriz. Çocuğunuz bunu yapmaya başladı mı?",1.0,gemini-3.8-flash
+12,agree,item_721,"Gelecekte yapmayı planladığımız durumlar hakkında konuşurken “gideceğiz, alacağız, oynayacağız örneklerinde olduğu gibi fiillerin sonuna “-ecek” takısı ekleriz. Çocuğunuz bunu yapmaya başladı mı?","Gelecekte yapmayı planladığımız durumlar hakkında konuşurken “gideceğiz, alacağız, oynayacağız örneklerinde olduğu gibi fiillerin sonuna “-ecek” takısı ekleriz. Çocuğunuz bunu yapmaya başladı mı?",1.0,gemini-3.8-flash
+12,agree,item_722,"Çocuğunuz, “baba geldi mi, ayı orda mı” örneklerinde olduğu gibi soru sorarken “-mi” soru ekini kullanmaya başladı mı?","Çocuğunuz, “baba geldi mi, ayı orda mı” örneklerinde olduğu gibi soru sorarken “-mi” soru ekini kullanmaya başladı mı?",1.0,gemini-3.8-flash
+12,agree,item_723,"Çocuğunuz, “süt istemem, et yemem” örneklerinde olduğu gibi olumsuzluk ifade etmek için “-me” ekini kullanmaya başladı mı?","Çocuğunuz, “süt istemem, et yemem” örneklerinde olduğu gibi olumsuzluk ifade etmek için “-me” ekini kullanmaya başladı mı?",1.0,gemini-3.8-flash
+13,agree,item_724,"Sahip olduğumuz bir şey hakkında konuştuğumuzda kimin olduğunu belirtmek için “anahtarım”, “topum” ve “bebeğim” örneklerinde olduğu gibi sözcüklere “-im” takısını ekleriz. Çocuğunuz bunu yapmaya başladı mı?","Sahip olduğumuz bir şey hakkında konuştuğumuzda kimin olduğunu belirtmek için “anahtarım”, “topum” ve “bebeğim” örneklerinde olduğu gibi sözcüklere “-im” takısını ekleriz. Çocuğunuz bunu yapmaya başladı mı?",1.0,gemini-3.8-flash
+13,agree,item_725,"Çocuğunuz bir şeyi birisine vermekten bahsederken (örneğin, yediği elmasından “babaya”, “anneye” vermek istediğini belirtmek için) “-e”, “-a” takısını kullanmaya başladı mı?","Çocuğunuz bir şeyi birisine vermekten bahsederken (örneğin, yediği elmasından “babaya”, “anneye” vermek istediğini belirtmek için) “-e”, “-a” takısını kullanmaya başladı mı?",1.0,gemini-3.8-flash
+13,agree,item_726,"Çocuğunuz bir şeyin nerede olduğunu söylerken (örneğin, oyuncak ayısının “yatakta” ya da kalemin “masada” olduğunu belirtmek için) “-da” ekini kullanmaya başladı mı?","Çocuğunuz bir şeyin nerede olduğunu söylerken (örneğin, oyuncak ayısının “yatakta” ya da kalemin “masada” olduğunu belirtmek için) “-da” ekini kullanmaya başladı mı?",1.0,gemini-3.8-flash
+13,agree,item_727,Çocuğunuz bir şeyi ona vermenizi istediği zaman (örneğin birlikte oynadığınız bir nesneyi “bebeği” “kalemi” istemek için) “-i” takısını kullanmaya başladı mı?,Çocuğunuz bir şeyi ona vermenizi istediği zaman (örneğin birlikte oynadığınız bir nesneyi “bebeği” “kalemi” istemek için) “-i” takısını kullanmaya başladı mı?,1.0,gemini-3.8-flash
+14,agree,item_733,baba-dan masa-dan ev-den araba-dan,baba-dan masa-dan ev-den araba-dan,1.0,gemini-3.8-flash
+14,agree,item_734,baba-yla masa-yla ev-le araba-yla,baba-yla masa-yla ev-le araba-yla,1.0,gemini-3.8-flash
+14,agree,item_735,baba-nın masa-nın ev-in araba-nın,baba-nın masa-nın ev-in araba-nın,1.0,gemini-3.8-flash
+14,agree,item_736,baba-lar masa-lar ev-ler araba-lar,baba-lar masa-lar ev-ler araba-lar,1.0,gemini-3.8-flash
+14,agree,item_737,gel-sene aç-sana ver-sene,gel-sene aç-sana ver-sene,1.0,gemini-3.8-flash
+14,agree,item_738,gel-elim aç-alım ver-elim,gel-elim aç-alım ver-elim,1.0,gemini-3.8-flash
+14,agree,item_739,gel-sin aç-sın ver-sin,gel-sin aç-sın ver-sin,1.0,gemini-3.8-flash
+14,agree,item_740,gel-miş-ti aç-mış-tı ver-miş-ti,gel-miş-ti aç-mış-tı ver-miş-ti,1.0,gemini-3.8-flash
+14,agree,item_741,gel-iyor-muş aç-ıyor-muş ver-iyor-muş,gel-iyor-muş aç-ıyor-muş ver-iyor-muş,1.0,gemini-3.8-flash
+14,agree,item_742,gel-se aç-sa ver-se,gel-se aç-sa ver-se,1.0,gemini-3.8-flash
+14,agree,item_743,gel-ebil-ir aç-abil-ir ver-ebil-ir,gel-ebil-ir aç-abil-ir ver-ebil-ir,1.0,gemini-3.8-flash
+14,agree,item_744,gel-meli aç-malı ver-meli,gel-meli aç-malı ver-meli,1.0,gemini-3.8-flash
+14,agree,item_745,gel-me-di aç-ma-dı ver-me-di,gel-me-di aç-ma-dı ver-me-di,1.0,gemini-3.8-flash
+14,agree,item_746,gel-e-me-di aç-a-ma-dı ver-e-me-di,gel-e-me-di aç-a-ma-dı ver-e-me-di,1.0,gemini-3.8-flash
+15,agree,item_747,iç-il-ir aç-ıl-ır yap-ıl-ır,iç-il-ir aç-ıl-ır yap-ıl-ır,1.0,gemini-3.8-flash
+15,agree,item_748,iç-il-mez aç-ıl-maz yap-ıl-maz,iç-il-mez aç-ıl-maz yap-ıl-maz,1.0,gemini-3.8-flash
+15,agree,item_749,iç-ir aç-tır yap-tır,iç-ir aç-tır yap-tır,1.0,gemini-3.8-flash
+15,agree,item_750,Annesini ararken aşağıdakilerden hangisini söyler?,Annesini ararken aşağıdakilerden hangisini söyler?,1.0,gemini-3.8-flash
+15,agree,item_750,Anne,Anne,1.0,gemini-3.8-flash
+15,agree,item_750,Anne nerde?,Anne nerde?,1.0,gemini-3.8-flash
+15,agree,item_750,Hiçbirini demiyor,Hiçbirini demiyor,1.0,gemini-3.8-flash
+15,agree,item_751,Bir yere gitmek istediği zaman aşağıdakilerden hangisini söyler?,Bir yere gitmek istediği zaman aşağıdakilerden hangisini söyler?,1.0,gemini-3.8-flash
+15,agree,item_751,Eve gidelim/Parka gidelim/Attaya gidelim,Eve gidelim/Parka gidelim/Attaya gidelim,1.0,gemini-3.8-flash
+15,agree,item_751,Eve gitmek istiyorum/Parka gitmek istiyorum/Attaya gitmek istiyorum,Eve gitmek istiyorum/Parka gitmek istiyorum/Attaya gitmek istiyorum,1.0,gemini-3.8-flash
+15,agree,item_751,Hiçbirini demiyor,Hiçbirini demiyor,1.0,gemini-3.8-flash
+15,agree,item_752,İki şeyi bir arada istediğinde (örneğin hem süt hem bisküvi istediğinde) aşağıdakilerden hangisini söyler?,İki şeyi bir arada istediğinde (örneğin hem süt hem bisküvi istediğinde) aşağıdakilerden hangisini söyler?,1.0,gemini-3.8-flash
+15,agree,item_752,"Bisküvi istiyorum, süt istiyorum/Bebek istiyorum, top istiyorum","Bisküvi istiyorum, süt istiyorum/Bebek istiyorum, top istiyorum",1.0,gemini-3.8-flash
+15,agree,item_752,Bisküvi ve süt istiyorum/Bebek ve top istiyorum.,Bisküvi ve süt istiyorum/Bebek ve top istiyorum.,1.0,gemini-3.8-flash
+15,agree,item_752,Hiçbirini demiyor,Hiçbirini demiyor,1.0,gemini-3.8-flash
+15,agree,item_753,Bir şeyin sebep ve sonucunu (örneğin düştüğü için ağladığını) belirtmek için aşağıdakilerden hangisini söyler?,Bir şeyin sebep ve sonucunu (örneğin düştüğü için ağladığını) belirtmek için aşağıdakilerden hangisini söyler?,1.0,gemini-3.8-flash
+15,agree,item_753,"Düştüm, ağladım/Bastım, çaldı","Düştüm, ağladım/Bastım, çaldı",1.0,gemini-3.8-flash
+15,agree,item_753,Düşünce ağladım/Basınca çaldı,Düşünce ağladım/Basınca çaldı,1.0,gemini-3.8-flash
+15,agree,item_753,Hiçbirini demiyor,Hiçbirini demiyor,1.0,gemini-3.8-flash
+16,agree,item_754,Bir şeyi ne amaçla yaptığını anlatmak için aşağıdakilerden hangisini söyler?,Bir şeyi ne amaçla yaptığını anlatmak için aşağıdakilerden hangisini söyler?,1.0,gemini-3.8-flash
+16,agree,item_754,"Aldık, sevinsin/Öptüm, ağlamasın","Aldık, sevinsin/Öptüm, ağlamasın",1.0,gemini-3.8-flash
+16,agree,item_754,Sevinsin diye aldık/Ağlamasın diye öptüm,Sevinsin diye aldık/Ağlamasın diye öptüm,1.0,gemini-3.8-flash
+16,agree,item_755,Ne yapacağını anlatırken aşağıdakilerden hangisini söyler?,Ne yapacağını anlatırken aşağıdakilerden hangisini söyler?,1.0,gemini-3.8-flash
+16,agree,item_755,"Yemek yiycem, uyuycam/Oynuycam, yatıcam","Yemek yiycem, uyuycam/Oynuycam, yatıcam",1.0,gemini-3.8-flash
+16,agree,item_755,Yemekten sonra uyuycam/Oynadıktan sonra yatıcam,Yemekten sonra uyuycam/Oynadıktan sonra yatıcam,1.0,gemini-3.8-flash
+16,agree,item_756,Olaylar arasındaki ilişkiyi anlatırken aşağıdakilerden hangisini söyler?,Olaylar arasındaki ilişkiyi anlatırken aşağıdakilerden hangisini söyler?,1.0,gemini-3.8-flash
+16,agree,item_756,"Koştum, düştüm/Oynadım, kırdım","Koştum, düştüm/Oynadım, kırdım",1.0,gemini-3.8-flash
+16,agree,item_756,Koşarken düştüm/Oynarken kırdım,Koşarken düştüm/Oynarken kırdım,1.0,gemini-3.8-flash
+16,agree,item_757,Olaylar arasındaki ilişkiyi anlatırken aşağıdakilerden hangisini söyler?,Olaylar arasındaki ilişkiyi anlatırken aşağıdakilerden hangisini söyler?,1.0,gemini-3.8-flash
+16,agree,item_757,"Topumu alıyım, geliyim/Açayım bakıyım","Topumu alıyım, geliyim/Açayım bakıyım",1.0,gemini-3.8-flash
+16,agree,item_757,Topumu alıp geliyim/Açıp bakıyım,Topumu alıp geliyim/Açıp bakıyım,1.0,gemini-3.8-flash
+16,agree,item_758,Kendi yapmadığı bir olayı anlatırken aşağıdakilerden hangisini söyler?,Kendi yapmadığı bir olayı anlatırken aşağıdakilerden hangisini söyler?,1.0,gemini-3.8-flash
+16,agree,item_758,Kırdı/Açtı,Kırdı/Açtı,1.0,gemini-3.8-flash
+16,agree,item_758,Kırıldı/Açıldı,Kırıldı/Açıldı,1.0,gemini-3.8-flash
