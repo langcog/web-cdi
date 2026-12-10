@@ -277,7 +277,11 @@ MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
     "webcdi.middleware.AdminLocaleMiddleware",
+    "webcdi.middleware.TestSiteMiddleware",
 ]
+
+# Public test site (staging with synthetic data): banner on every page, no indexing
+TEST_SITE = is_true(os.environ.get("TEST_SITE", False))
 
 # Log in with username or email (#722). ModelBackend stays listed so sessions
 # created before the change remain valid; it only matches exact usernames,

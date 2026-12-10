@@ -5,5 +5,5 @@ from .test_views import *  # noqa
 from .tests_api import *  # noqa
 from .test_settings import (DisallowedHostLoggingTest,  # noqa
                             EnvParsingTest, JsonLoggingTest,
-                            SpanishIncomeLabelsTest)
+                            SpanishIncomeLabelsTest, TestSiteBannerTest)
 from .test_auth import AuthFlowsTest, LoginWithEmailTest  # noqa

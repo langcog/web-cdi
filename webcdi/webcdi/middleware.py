@@ -56,3 +56,37 @@ class PrimaryHostRedirectMiddleware:
         url = "%s://%s%s" % (target_schema, self.primary_host, request.get_full_path())
 
         return HttpResponsePermanentRedirect(url)
+
+
+TEST_SITE_BANNER = (
+    '<div id="test-site-banner" role="note" style="background:#b00020;color:#fff;'
+    'text-align:center;padding:6px 12px;font:600 15px/1.4 sans-serif;">'
+    "TEST SITE: all data here is made up and may be wiped at any time. "
+    "Do not enter real participant information."
+    "</div>"
+)
+
+
+class TestSiteMiddleware:
+    """On the test site (settings.TEST_SITE), put a banner at the top of every
+    page and ask search engines not to index it."""
+
+    def __init__(self, get_response):
+        if not getattr(settings, "TEST_SITE", False):
+            raise MiddlewareNotUsed
+        self.get_response = get_response
+
+    def __call__(self, request):
+        response = self.get_response(request)
+        response["X-Robots-Tag"] = "noindex, nofollow"
+        if (
+            not response.streaming
+            and response.get("Content-Type", "").startswith("text/html")
+            and b"<body" in response.content
+        ):
+            head, _, rest = response.content.partition(b"<body")
+            tag_end = rest.find(b">") + 1
+            response.content = (
+                head + b"<body" + rest[:tag_end] + TEST_SITE_BANNER.encode() + rest[tag_end:]
+            )
+        return response
