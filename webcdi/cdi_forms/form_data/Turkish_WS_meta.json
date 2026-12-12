@@ -1,0 +1,207 @@
+{
+ "parts": [
+  {
+   "id": 1,
+   "title": "BÖLÜM I: ÇOCUKLARIN KULLANDIĞI SÖZCÜKLER",
+   "types": [
+    {
+     "id": "word",
+     "type": "checkbox",
+     "title": "",
+     "text": "Aşağıdaki liste küçük çocukların sözcük dağarcığında sıklıkla yer alan sözcükleri içermektedir. Ben size çocuğunuzun bu listedeki sözcüklerden hangilerini kullandığını soracağım. Çocuğunuz bir sözcüğü burada yazıldığından farklı söylüyorsa (örneğin, balık yerine bayık veya çay yerine tay), bu yine de onun sözcüğü bildiği anlamına gelmektedir. Unutmayın ki aşağıdaki liste farklı yaş gruplarındaki birçok çocuğun kullandığı sözcüklerden oluşmaktadır. Bu nedenle eğer çocuğunuz şu an yalnızca bir kaçını biliyorsa bu bir sorun değildir. (“Söylüyor” ve “kullanıyor” sözcüklerini dönüşümlü olarak kullanabilirsiniz. Anne sorduğunuz sözcük için, “söylemeye çalışıyor” der ise “söylüyor” diye işaretlemeyin.)",
+     "sections": [
+      {
+       "id": "sounds",
+       "title": "1. ÇEŞİTLİ SESLER VE HAYVAN SESLERİ (13)",
+       "page": 1
+      },
+      {
+       "id": "animals",
+       "title": "2. HAYVANLAR (41)",
+       "page": 2
+      },
+      {
+       "id": "vehicles",
+       "title": "3. TAŞITLAR (14)",
+       "page": 3
+      },
+      {
+       "id": "toys",
+       "title": "4. OYUNCAKLAR (20)",
+       "page": 4
+      },
+      {
+       "id": "food_drink",
+       "title": "5. YİYECEK VE İÇECEKLER (66)",
+       "page": 5
+      },
+      {
+       "id": "clothing",
+       "title": "6. GİYSİLER (32)",
+       "page": 6
+      },
+      {
+       "id": "body_parts",
+       "title": "7. VÜCUT BÖLÜMLERİ (27)",
+       "page": 7
+      },
+      {
+       "id": "household",
+       "title": "8. KÜÇÜK EV EŞYALARI (33)",
+       "page": 8
+      },
+      {
+       "id": "furniture_rooms",
+       "title": "9. MOBİLYALAR VE ODALAR (27)",
+       "page": 9
+      },
+      {
+       "id": "outside",
+       "title": "10. EVİN DIŞI (37)",
+       "page": 10
+      },
+      {
+       "id": "places",
+       "title": "11. GİDİLECEK YERLER (25)",
+       "page": 11
+      },
+      {
+       "id": "people",
+       "title": "12. İNSANLAR (32)",
+       "page": 12
+      },
+      {
+       "id": "games_routines",
+       "title": "13. OYUNLAR VE RUTİNLER (40)",
+       "page": 13
+      },
+      {
+       "id": "action_words",
+       "title": "14. FİİLLER-I (90)",
+       "page": 14
+      },
+      {
+       "id": "action_words_2",
+       "title": "14. FİİLLER-II (56)",
+       "page": 15
+      },
+      {
+       "id": "descriptive_words",
+       "title": "15. TANIMLAMAYA YARDIMCI SÖZCÜKLER (61)",
+       "page": 16
+      },
+      {
+       "id": "time_words",
+       "title": "16. ZAMAN BİLDİREN SÖZCÜKLER (13)",
+       "page": 17
+      },
+      {
+       "id": "pronouns",
+       "title": "17. ZAMİRLER (21)",
+       "page": 18
+      },
+      {
+       "id": "question_words",
+       "title": "18. SORU SÖZCÜKLERİ (12)",
+       "page": 19
+      },
+      {
+       "id": "locations",
+       "title": "19. YER BİLDİREN SÖZCÜKLER (21)",
+       "page": 20
+      },
+      {
+       "id": "quantifiers",
+       "title": "20. BELİRLEYİCİ SÖZCÜKLER (23)",
+       "page": 21
+      },
+      {
+       "id": "connecting_words",
+       "title": "21. BAĞLAÇLAR (7)",
+       "page": 22
+      }
+     ]
+    },
+    {
+     "id": "usage",
+     "type": "radiobutton",
+     "title": "B. ÇOCUĞUNUZ SÖZCÜKLERİ NASIL KULLANIYOR?",
+     "page": 23,
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "BÖLÜM II: CÜMLELER ve DİLBİLGİSİ",
+   "types": [
+    {
+     "id": "ending",
+     "type": "radiobutton",
+     "title": "A. SÖZCÜK EKLERİ",
+     "page": 24,
+     "text": ""
+    },
+    {
+     "id": "combine",
+     "type": "radiobutton",
+     "title": "B. ÇOCUĞUNUZ BİRDEN FAZLA SÖZCÜĞÜ AYNI CÜMLE İÇİNDE KULLANMAYA BAŞLADI MI?",
+     "page": 25,
+     "text": ""
+    },
+    {
+     "id": "combination_examples",
+     "type": "textbox",
+     "title": "",
+     "page": 26,
+     "text": "D. Çocuğunuzdan bu güne kadar duyduğunuz EN UZUN ÜÇ CÜMLEYİ aşağıya yazınız. 1. __________________________________________________________________________ 2. __________________________________________________________________________ 3. __________________________________________________________________________"
+    },
+    {
+     "id": "word_form",
+     "type": "checkbox",
+     "title": "",
+     "sections": [
+      {
+       "id": "word_forms_nouns",
+       "title": "E. DURUM EKLERİ VE ÇOĞUL EKİ",
+       "text": "Şimdi size çocukların öğrendikleri isim eklerini bazı sözcüklerle örnekleyerek okuyacağım. Sizden çocuğunuzun kullandığı ekleri belirtmenizi istiyorum. Çocuğunuz bu ekleri örnekte görülen sözcüklerle değil başka sözcüklerle kullanıyor olabilir, siz yanıtınızı eki düşünerek veriniz. Öğrenmek istediğimiz, “baba-dan, masa-dan, ev-den, araba-dan” örneklerinde olduğu gibi “–dan” ekini kullanıyor mu? (Diğer ekler için de aynı şekilde örnekleyerek okuyunuz; ek örneklemelerde kullanılabilecek isimler: kaşık, top, anne)",
+       "page": 27
+      },
+      {
+       "id": "word_forms_verbs",
+       "title": "F. FİİL EKLERİ",
+       "text": "Şimdi size çocukların öğrendikleri fiil eklerini bazı sözcüklerle örnekleyerek okuyacağım. Bunlardan çocuğunuzun kullandığını duyduğunuz ekleri bana söylemenizi istiyorum. Çocuğunuz bu ekleri örnekte verilen sözcüklerle değil başka sözcüklerle kullanıyor olabilir, siz yanıtınızı eki düşünerek veriniz. Öğrenmek istediğimiz, “gel-sene, aç-sana, ver-sene” örneklerinde olduğu gibi “–sana” ekini kullanıyor mu? (Diğer ekler için de aynı şekilde örnekleyerek okuyunuz; ek örneklemelerde kullanılabilecek fiiller: öp, koş, ye)",
+       "page": 28
+      },
+      {
+       "id": "word_forms_verbs_2",
+       "title": "",
+       "text": "Şimdi size aynı fiillerle başka örnekler okuyacağım. Çocuğunuzun bu ekleri de kullanıp kullanmadığını değerlendirmenizi istiyorum. Çocuğunuz bu ekleri örnekte görülen sözcüklerle değil başka sözcüklerle kullanıyor olabilir, siz yanıtınızı eki düşünerek veriniz. Öğrenmek istediğimiz, “gel-ebil-ir, aç-abil-ir, ver-ebil-ir” örneklerinde olduğu gibi “–ebil” ekini kullanıyor mu? (Diğer ekler için de aynı şekilde örnekleyerek okuyunuz; ek örneklemelerde kullanılabilecek fiiller: öp, koş, ye)",
+       "page": 29
+      },
+      {
+       "id": "word_forms_verbs_3",
+       "title": "",
+       "text": "Şimdi de şu sözcükleri değerlendirmenizi istiyorum. Çocuğunuz bu örneklere benzer sözcükler kullanıyor mu? Siz yanıtınızı eki düşünerek veriniz. Öğrenmek istediğimiz, “iç-il-ir, aç-ıl-ır, ver-il-ir” örneklerinde olduğu gibi “–ıl” ekini kullanıyor mu? (Diğer ekler için de aynı şekilde örnekleyerek okuyunuz; ek örneklemelerde kullanılabilecek fiiller: öp, koş, ye)",
+       "page": 30
+      }
+     ]
+    },
+    {
+     "id": "complexity",
+     "type": "radiobutton",
+     "title": "G. KARMAŞIK CÜMLE YAPILARI",
+     "page": 31,
+     "text": "Aşağıda çeşitli durumlar örneklenmiş ve bu durumlarda çocuğunuzun kullanıyor olabileceği cümleler verilmiştir. Lütfen her bir durum için çocuğunuzun şu andaki konuşma biçimine en yakın olan örneği belirtiniz. Soruları ilk örnekler üzerinden verin. Örneğin soru 2’yi “Çocuğunuz bir yere gitmek istediğinde eve gidelim mi, yoksa eve gitmek istiyorum mu der” şeklinde sorun. Anne örneği anlamazsa o zaman “parka gidelim mi, yoksa parka gitmek istiyorum mu der” diyerek diğer örneği de verin.” (Anne farklı bir cümle yapısı verirse lütfen yazınız)"
+    },
+    {
+     "id": "other_examples",
+     "type": "textbox",
+     "title": "",
+     "page": 32,
+     "text": "DİĞER EKLEMELER"
+    }
+   ]
+  }
+ ]
+}

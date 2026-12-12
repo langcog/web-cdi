@@ -365,5 +365,29 @@
 		"json_data": "cdi_forms/form_data/English_CDI3Rv2_meta.json",
 		"scoring_json" : "cdi_forms/form_data/scoring/English_CDI3Rv2_scoring.json",
 		"demographics" : ["English_CDI3R_demographics.json","English_Split.json"]
+	},
+	{
+		"language": "Turkish",
+		"family": "Turkish Long",
+		"form": "WG",
+		"verbose_name": "Turkish (TİGE-I) Words and Gestures",
+		"min_age": 8,
+		"max_age": 16,
+		"csv_file": "cdi_form_csv/cdi_forms/[Turkish_WG].csv",
+		"json_data": "cdi_forms/form_data/Turkish_WG_meta.json",
+		"scoring_json": "cdi_forms/form_data/scoring/Turkish_WG_scoring.json",
+		"demographics": ["Turkish_Split.json"]
+	},
+	{
+		"language": "Turkish",
+		"family": "Turkish Long",
+		"form": "WS",
+		"verbose_name": "Turkish (TİGE-II) Words and Grammar",
+		"min_age": 16,
+		"max_age": 36,
+		"csv_file": "cdi_form_csv/cdi_forms/[Turkish_WS].csv",
+		"json_data": "cdi_forms/form_data/Turkish_WS_meta.json",
+		"scoring_json": "cdi_forms/form_data/scoring/Turkish_WS_scoring.json",
+		"demographics": ["Turkish_Split.json"]
 	}
 ]

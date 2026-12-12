@@ -1,0 +1,344 @@
+[
+    {
+        "page": "back",
+        "contents": [
+            {
+                "fieldset": "Temel Bilgiler",
+                "fields": [
+                    {
+                        "field": "birth_order"
+                    },
+                    {
+                        "field": "multi_birth_boolean",
+                        "div": [
+                            "multi_birth"
+                        ]
+                    },
+                    {
+                        "field": "birth_weight_lb",
+                        "widget_type": "Select",
+                        "choices": [
+                            {
+                                "key": "",
+                                "value": "--------"
+                            },
+                            {
+                                "key": "1.0",
+                                "value": "3 libre 0 onstan az"
+                            },
+                            {
+                                "key": "3.0",
+                                "value": "3 libre 0 ons - 3 libre 7 ons"
+                            },
+                            {
+                                "key": "3.5",
+                                "value": "3 libre 8 ons - 3 libre 15 ons"
+                            },
+                            {
+                                "key": "4.0",
+                                "value": "4 libre 0 ons - 4 libre 7 ons"
+                            },
+                            {
+                                "key": "4.5",
+                                "value": "4 libre 8 ons - 4 libre 15 ons"
+                            },
+                            {
+                                "key": "5.0",
+                                "value": "5 libre 0 ons - 5 libre 7 ons"
+                            },
+                            {
+                                "key": "5.5",
+                                "value": "5 libre 8 ons - 5 libre 15 ons"
+                            },
+                            {
+                                "key": "6.0",
+                                "value": "6 libre 0 ons - 6 libre 7 ons"
+                            },
+                            {
+                                "key": "6.5",
+                                "value": "6 libre 8 ons - 6 libre 15 ons"
+                            },
+                            {
+                                "key": "7.0",
+                                "value": "7 libre 0 ons - 7 libre 7 ons"
+                            },
+                            {
+                                "key": "7.5",
+                                "value": "7 libre 8 ons - 7 libre 15 ons"
+                            },
+                            {
+                                "key": "8.0",
+                                "value": "8 libre 0 ons - 8 libre 7 ons"
+                            },
+                            {
+                                "key": "8.5",
+                                "value": "8 libre 8 ons - 8 libre 15 ons"
+                            },
+                            {
+                                "key": "9.0",
+                                "value": "9 libre 0 ons - 9 libre 7 ons"
+                            },
+                            {
+                                "key": "9.5",
+                                "value": "9 libre 8 ons - 9 libre 15 ons"
+                            },
+                            {
+                                "key": "10.0",
+                                "value": "10 libre 0 ons veya daha fazla"
+                            },
+                            {
+                                "key": "0.0",
+                                "value": "Belirtmek istemiyorum"
+                            }
+                        ]
+                    },
+                    {
+                        "field": "born_on_due_date",
+                        "div": [
+                            "early_or_late",
+                            "due_date_diff"
+                        ]
+                    }
+                ]
+            },
+            {
+                "fieldset": "Aile Bilgileri",
+                "fields": [
+                    {
+                        "field": "primary_caregiver",
+                        "div": [
+                            "primary_caregiver_other"
+                        ]
+                    },
+                    {
+                        "field": "mother_yob"
+                    },
+                    {
+                        "field": "mother_education",
+                        "help": "Tamamlanan en yüksek eğitim yılını seçiniz (12 = lise mezunu; 16 = üniversite mezunu; 18 = lisansüstü derece)"
+                    },
+                    {
+                        "field": "secondary_caregiver",
+                        "div": [
+                            "secondary_caregiver_other"
+                        ]
+                    },
+                    {
+                        "field": "father_yob"
+                    },
+                    {
+                        "field": "father_education",
+                        "help": "Tamamlanan en yüksek eğitim yılını seçiniz (12 = lise mezunu; 16 = üniversite mezunu; 18 = lisansüstü derece)"
+                    },
+                    {
+                        "field": "annual_income",
+                        "widget_type": "Select",
+                        "choices": [
+                            {
+                                "key": "",
+                                "value": "--------"
+                            },
+                            {
+                                "key": "<25000",
+                                "value": "25.000 $'ın altında"
+                            },
+                            {
+                                "key": "25000-50000",
+                                "value": "25.000 $-50.000 $"
+                            },
+                            {
+                                "key": "50000-75000",
+                                "value": "50.000 $-75.000 $"
+                            },
+                            {
+                                "key": "75000-100000",
+                                "value": "75.000 $-100.000 $"
+                            },
+                            {
+                                "key": "100000-125000",
+                                "value": "100.000 $-125.000 $"
+                            },
+                            {
+                                "key": "125000-150000",
+                                "value": "125.000 $-150.000 $"
+                            },
+                            {
+                                "key": "150000-175000",
+                                "value": "150.000 $-175.000 $"
+                            },
+                            {
+                                "key": "175000-200000",
+                                "value": "175.000 $-200.000 $"
+                            },
+                            {
+                                "key": ">200000",
+                                "value": "200.000 $'ın üzerinde"
+                            },
+                            {
+                                "key": "Prefer not to disclose",
+                                "value": "Belirtmek istemiyorum"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "fieldset": "Çocuğun Etnik Kökeni",
+                "fields": [
+                    {
+                        "html": "<p>Aşağıdaki bilgiler yalnızca araştırmamızı destekleyen kuruma, yani NIH'ye (ABD Ulusal Sağlık Enstitüsü) rapor vermek amacıyla toplanmaktadır. NIH, araştırmamızın sağlamlığını ve kapsayıcılığını güvence altına almak için bu bilgileri istemektedir. Katkınız için teşekkür ederiz; ancak yanıt vermek isteğe bağlıdır.</p>"
+                    },
+                    {
+                        "field": "child_hispanic_latino",
+                        "label": "Çocuğunuz Hispanik veya Latin kökenli mi?:"
+                    },
+                    {
+                        "field": "child_ethnicity",
+                        "widget_type": "CheckboxSelectMultiple",
+                        "choices": [
+                            {
+                                "key": "N",
+                                "value": "Amerikan Yerlisi / Alaska Yerlisi"
+                            },
+                            {
+                                "key": "A",
+                                "value": "Asyalı (Uzak Doğu, Güneydoğu Asya, Hint Alt Kıtası)"
+                            },
+                            {
+                                "key": "H",
+                                "value": "Hawaii Yerlisi veya Diğer Pasifik Adalı"
+                            },
+                            {
+                                "key": "B",
+                                "value": "Siyahi veya Afrikalı Amerikalı"
+                            },
+                            {
+                                "key": "W",
+                                "value": "Beyaz"
+                            },
+                            {
+                                "key": "O",
+                                "value": "Diğer"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "fieldset": "Bakım Veren Bilgileri",
+                "fields": [
+                    {
+                        "field": "caregiver_info"
+                    }
+                ]
+            },
+            {
+                "fieldset": "Dil Deneyimi",
+                "fields": [
+                    {
+                        "field": "other_languages_boolean",
+                        "divs": [
+                            {
+                                "field": "other_languages",
+                                "css": "make-selectize",
+                                "div": [
+                                    "language_from",
+                                    "language_days_per_week",
+                                    "language_hours_per_day"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "fieldset": "Sağlık",
+                "fields": [
+                    {
+                        "field": "ear_infections_boolean",
+                        "div": [
+                            "ear_infections"
+                        ]
+                    },
+                    {
+                        "field": "hearing_loss_boolean",
+                        "div": [
+                            "hearing_loss"
+                        ]
+                    },
+                    {
+                        "field": "vision_problems_boolean",
+                        "div": [
+                            "vision_problems"
+                        ]
+                    },
+                    {
+                        "field": "illnesses_boolean",
+                        "div": [
+                            "illnesses"
+                        ]
+                    },
+                    {
+                        "field": "services_boolean",
+                        "div": [
+                            "services"
+                        ]
+                    },
+                    {
+                        "field": "worried_boolean",
+                        "div": [
+                            "worried"
+                        ]
+                    },
+                    {
+                        "field": "learning_disability_boolean",
+                        "div": [
+                            "learning_disability"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "page": "front",
+        "contents": [
+            {
+                "fieldset": "Temel Bilgiler",
+                "fields": [
+                    {
+                        "field": "form_filler",
+                        "div": [
+                            "form_filler_other"
+                        ]
+                    },
+                    {
+                        "field": "source_id"
+                    },
+                    {
+                        "field": "child_dob"
+                    },
+                    {
+                        "field": "age"
+                    },
+                    {
+                        "field": "sex"
+                    },
+                    {
+                        "field": "country",
+                        "div": [
+                            "zip_code"
+                        ]
+                    },
+                    {
+                        "field": "mother_yob_confirmation"
+                    },
+                    {
+                        "field": "birth_weight_confirmation_lb",
+                        "widget_type": "Select"
+                    }
+                ]
+            }
+        ]
+    }
+]

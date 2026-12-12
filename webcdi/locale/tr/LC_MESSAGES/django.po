@@ -1,0 +1,3451 @@
+# Turkish translation of Web-CDI.
+# Parent-facing strings (cdi_forms) drafted 2026-12-11 and NOT yet reviewed by a
+# Turkish speaker; researcher-facing strings and language names are untranslated.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 18:40-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Draft (Claude), pending review by a Turkish speaker\n"
+"Language-Team: Turkish\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: cdi_forms/forms/contact_form.py:13
+msgid "Your Name"
+msgstr "Adınız"
+
+#: cdi_forms/forms/contact_form.py:15
+msgid "Your Email Address"
+msgstr "E-posta adresiniz"
+
+#: cdi_forms/forms/contact_form.py:21
+msgid "Your Test URL"
+msgstr "Form bağlantınız"
+
+#: cdi_forms/forms/contact_form.py:24
+msgid "What would you like to tell us?"
+msgstr "Bize ne söylemek istersiniz?"
+
+#: cdi_forms/forms/contact_form.py:44
+#: cdi_forms/templates/cdi_forms/_navigation_buttons.html:27
+#: cdi_forms/templates/cdi_forms/_navigation_buttons.html:30
+#: cdi_forms/templates/cdi_forms/_navigation_buttons.html:34
+#: cdi_forms/templates/cdi_forms/administration_form.html:13
+#: cdi_forms/templates/cdi_forms/administration_form.html:16
+#: cdi_forms/templates/cdi_forms/cdi_form.html:11
+#: cdi_forms/templates/cdi_forms/cdi_form.html:323
+#: cdi_forms/views/views.py:131
+msgid "Submit"
+msgstr "Gönder"
+
+#: cdi_forms/forms/forms.py:33 cdi_forms/forms/forms.py:34
+#: cdi_forms/models.py:626
+#: cdi_forms/templates/cdi_forms/administration_base.html:167
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_form_browser.html:56
+#: cdi_forms/templates/cdi_forms/cdi_base.html:178
+msgid "No"
+msgstr "Hayır"
+
+#: cdi_forms/forms/forms.py:33 cdi_forms/forms/forms.py:34
+#: cdi_forms/models.py:625
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_form_browser.html:59
+msgid "Yes"
+msgstr "Evet"
+
+#: cdi_forms/forms/forms.py:34 cdi_forms/forms/forms.py:46
+#: cdi_forms/forms/forms.py:75 cdi_forms/forms/forms.py:97
+#: cdi_forms/forms/forms.py:108 cdi_forms/forms/forms.py:132
+#: cdi_forms/forms/forms.py:214 cdi_forms/models.py:158
+#: cdi_forms/models.py:217 cdi_forms/models.py:222 cdi_forms/models.py:315
+#: cdi_forms/models.py:628
+msgid "Prefer not to disclose"
+msgstr "Belirtmek istemiyorum"
+
+#: cdi_forms/forms/forms.py:37 webcdi/tests/test_settings.py:119
+msgid "Under $25,000"
+msgstr "25.000 $'ın altında"
+
+#: cdi_forms/forms/forms.py:38
+msgid "$25,000-$50,000"
+msgstr "25.000 $-50.000 $"
+
+#: cdi_forms/forms/forms.py:39
+msgid "$50,000-$75,000"
+msgstr "50.000 $-75.000 $"
+
+#: cdi_forms/forms/forms.py:40
+msgid "$75,000-$100,000"
+msgstr "75.000 $-100.000 $"
+
+#: cdi_forms/forms/forms.py:41
+msgid "$100,000-$125,000"
+msgstr "100.000 $-125.000 $"
+
+#: cdi_forms/forms/forms.py:42
+msgid "$125,000-$150,000"
+msgstr "125.000 $-150.000 $"
+
+#: cdi_forms/forms/forms.py:43
+msgid "$150,000-$175,000"
+msgstr "150.000 $-175.000 $"
+
+#: cdi_forms/forms/forms.py:44
+msgid "$175,000-$200,000"
+msgstr "175.000 $-200.000 $"
+
+#: cdi_forms/forms/forms.py:45 webcdi/tests/test_settings.py:120
+msgid "Over $200,000"
+msgstr "200.000 $'ın üzerinde"
+
+#: cdi_forms/forms/forms.py:49
+msgid "American Indian / Alaska Native"
+msgstr "Amerikan Yerlisi / Alaska Yerlisi"
+
+#: cdi_forms/forms/forms.py:50
+msgid "Asian (Far East, Southeast Asia, Indian Sub-continent)"
+msgstr "Asyalı (Uzak Doğu, Güneydoğu Asya, Hint Alt Kıtası)"
+
+#: cdi_forms/forms/forms.py:51
+msgid "Native Hawaiian or Other Pacific Islander"
+msgstr "Hawaii Yerlisi veya Diğer Pasifik Adalı"
+
+#: cdi_forms/forms/forms.py:52
+msgid "Black or African American"
+msgstr "Siyahi veya Afrikalı Amerikalı"
+
+#: cdi_forms/forms/forms.py:53
+msgid "White"
+msgstr "Beyaz"
+
+#: cdi_forms/forms/forms.py:54 cdi_forms/forms/forms.py:213
+#: cdi_forms/models.py:128 cdi_forms/models.py:228 cdi_forms/models.py:449
+msgid "Other"
+msgstr "Diğer"
+
+#: cdi_forms/forms/forms.py:59
+msgid "Less than 3 lbs, 0 oz"
+msgstr "3 libre 0 onstan az"
+
+#: cdi_forms/forms/forms.py:60
+msgid "3 lbs, 0 oz - 3 lbs, 7 oz"
+msgstr "3 libre 0 ons - 3 libre 7 ons"
+
+#: cdi_forms/forms/forms.py:61
+msgid "3 lbs, 8 oz - 3 lbs, 15 oz"
+msgstr "3 libre 8 ons - 3 libre 15 ons"
+
+#: cdi_forms/forms/forms.py:62
+msgid "4 lbs, 0 oz - 4 lbs, 7 oz"
+msgstr "4 libre 0 ons - 4 libre 7 ons"
+
+#: cdi_forms/forms/forms.py:63
+msgid "4 lbs, 8 oz - 4 lbs, 15 oz"
+msgstr "4 libre 8 ons - 4 libre 15 ons"
+
+#: cdi_forms/forms/forms.py:64
+msgid "5 lbs, 0 oz - 5 lbs, 7 oz"
+msgstr "5 libre 0 ons - 5 libre 7 ons"
+
+#: cdi_forms/forms/forms.py:65
+msgid "5 lbs, 8 oz - 5 lbs, 15 oz"
+msgstr "5 libre 8 ons - 5 libre 15 ons"
+
+#: cdi_forms/forms/forms.py:66
+msgid "6 lbs, 0 oz - 6 lbs, 7 oz"
+msgstr "6 libre 0 ons - 6 libre 7 ons"
+
+#: cdi_forms/forms/forms.py:67
+msgid "6 lbs, 8 oz - 6 lbs, 15 oz"
+msgstr "6 libre 8 ons - 6 libre 15 ons"
+
+#: cdi_forms/forms/forms.py:68
+msgid "7 lbs, 0 oz - 7 lbs, 7 oz"
+msgstr "7 libre 0 ons - 7 libre 7 ons"
+
+#: cdi_forms/forms/forms.py:69
+msgid "7 lbs, 8 oz - 7 lbs, 15 oz"
+msgstr "7 libre 8 ons - 7 libre 15 ons"
+
+#: cdi_forms/forms/forms.py:70
+msgid "8 lbs, 0 oz - 8 lbs, 7 oz"
+msgstr "8 libre 0 ons - 8 libre 7 ons"
+
+#: cdi_forms/forms/forms.py:71
+msgid "8 lbs, 8 oz - 8 lbs, 15 oz"
+msgstr "8 libre 8 ons - 8 libre 15 ons"
+
+#: cdi_forms/forms/forms.py:72
+msgid "9 lbs, 0 oz - 9 lbs, 7 oz"
+msgstr "9 libre 0 ons - 9 libre 7 ons"
+
+#: cdi_forms/forms/forms.py:73
+msgid "9 lbs, 8 oz - 9 lbs, 15 oz"
+msgstr "9 libre 8 ons - 9 libre 15 ons"
+
+#: cdi_forms/forms/forms.py:74
+msgid "10 lbs, 0 oz or more"
+msgstr "10 libre 0 ons veya daha fazla"
+
+#: cdi_forms/forms/forms.py:81
+msgid "Less than 1500 grams"
+msgstr "1500 gramdan az"
+
+#: cdi_forms/forms/forms.py:82
+msgid "1500 grams - 1749 grams"
+msgstr "1500 gram - 1749 gram"
+
+#: cdi_forms/forms/forms.py:83
+msgid "1750 grams - 1999 grams"
+msgstr "1750 gram - 1999 gram"
+
+#: cdi_forms/forms/forms.py:84
+msgid "2000 grams - 2249 grams"
+msgstr "2000 gram - 2249 gram"
+
+#: cdi_forms/forms/forms.py:85
+msgid "2250 grams - 2499 grams"
+msgstr "2250 gram - 2499 gram"
+
+#: cdi_forms/forms/forms.py:86
+msgid "2500 grams - 2749 grams"
+msgstr "2500 gram - 2749 gram"
+
+#: cdi_forms/forms/forms.py:87
+msgid "2750 grams - 2999 grams"
+msgstr "2750 gram - 2999 gram"
+
+#: cdi_forms/forms/forms.py:88
+msgid "3000 grams - 3249 grams"
+msgstr "3000 gram - 3249 gram"
+
+#: cdi_forms/forms/forms.py:89
+msgid "3250 grams - 3499 grams"
+msgstr "3250 gram - 3499 gram"
+
+#: cdi_forms/forms/forms.py:90
+msgid "3500 grams - 3749 grams"
+msgstr "3500 gram - 3749 gram"
+
+#: cdi_forms/forms/forms.py:91
+msgid "3750 grams - 3999 grams"
+msgstr "3750 gram - 3999 gram"
+
+#: cdi_forms/forms/forms.py:92
+msgid "4000 grams - 4249 grams"
+msgstr "4000 gram - 4249 gram"
+
+#: cdi_forms/forms/forms.py:93
+msgid "4250 grams - 4499 grams"
+msgstr "4250 gram - 4499 gram"
+
+#: cdi_forms/forms/forms.py:94
+msgid "4500 grams - 4749 grams"
+msgstr "4500 gram - 4749 gram"
+
+#: cdi_forms/forms/forms.py:95
+msgid "4750 grams - 4999 grams"
+msgstr "4750 gram - 4999 gram"
+
+#: cdi_forms/forms/forms.py:96
+msgid "5000 grams or more"
+msgstr "5000 gram veya daha fazla"
+
+#: cdi_forms/forms/forms.py:104 cdi_forms/forms/forms.py:120
+msgid "12 (High school graduate)"
+msgstr "12 (Lise mezunu)"
+
+#: cdi_forms/forms/forms.py:105 cdi_forms/forms/forms.py:124
+msgid "16 (College graduate)"
+msgstr "16 (Üniversite mezunu)"
+
+#: cdi_forms/forms/forms.py:106 cdi_forms/forms/forms.py:126
+msgid "18 (Advanced degree)"
+msgstr "18 (Lisansüstü derece)"
+
+#: cdi_forms/forms/forms.py:107 cdi_forms/forms/forms.py:131
+msgid "23 or more"
+msgstr "23 veya daha fazla"
+
+#: cdi_forms/forms/forms.py:144 cdi_forms/models.py:461
+msgid "Does you child have siblings?"
+msgstr "Çocuğunuzun kardeşi var mı?"
+
+#: cdi_forms/forms/forms.py:147 cdi_forms/models.py:464
+msgid "How many siblings does you child have?"
+msgstr "Çocuğunuzun kaç kardeşi var?"
+
+#: cdi_forms/forms/forms.py:152
+msgid "Please provide the sex and age of each sibling"
+msgstr "Lütfen her kardeşin cinsiyetini ve yaşını belirtiniz"
+
+#: cdi_forms/forms/forms.py:165
+msgid ""
+"To protect your privacy, we never store your child's date of birth, we only "
+"record age in months."
+msgstr ""
+"Gizliliğinizi korumak için çocuğunuzun doğum tarihini asla saklamıyoruz; "
+"yalnızca ay olarak yaşını kaydediyoruz."
+
+#: cdi_forms/forms/forms.py:168
+msgid "Child DOB<span class=\"asteriskField\">*</span>"
+msgstr "Çocuğun doğum tarihi<span class=\"asteriskField\">*</span>"
+
+#: cdi_forms/forms/forms.py:174
+msgid "Age (in months)<span class=\"asteriskField\">*</span>"
+msgstr "Yaş (ay olarak)<span class=\"asteriskField\">*</span>"
+
+#: cdi_forms/forms/forms.py:177
+msgid "This field will update when you enter or change your child's DOB."
+msgstr ""
+"Bu alan, çocuğunuzun doğum tarihini girdiğinizde veya değiştirdiğinizde "
+"güncellenir."
+
+#: cdi_forms/forms/forms.py:188
+msgid "What is your postal/zip code?"
+msgstr "Posta kodunuz nedir?"
+
+#: cdi_forms/forms/forms.py:197 cdi_forms/models.py:300
+msgid "Is your child Hispanic or Latino?"
+msgstr "Çocuğunuz Hispanik veya Latin kökenli mi?"
+
+#: cdi_forms/forms/forms.py:202 cdi_forms/models.py:203
+msgid "Early"
+msgstr "Erken"
+
+#: cdi_forms/forms/forms.py:202 cdi_forms/models.py:203
+msgid "Late"
+msgstr "Geç"
+
+#: cdi_forms/forms/forms.py:204 cdi_forms/models.py:201
+msgid "Was he/she early or late?"
+msgstr "Erken mi geç mi doğdu?"
+
+#: cdi_forms/forms/forms.py:211 cdi_forms/models.py:126
+msgid "Male"
+msgstr "Erkek"
+
+#: cdi_forms/forms/forms.py:212 cdi_forms/models.py:127
+msgid "Female"
+msgstr "Kız"
+
+#: cdi_forms/forms/forms.py:217
+msgid "Sex"
+msgstr "Cinsiyet"
+
+#: cdi_forms/forms/forms.py:222
+msgid "Which language(s)"
+msgstr "Hangi dil(ler)"
+
+#: cdi_forms/forms/forms.py:229 cdi_forms/forms/forms.py:237
+#: cdi_forms/forms/forms.py:245
+msgid "Please specify"
+msgstr "Lütfen belirtiniz"
+
+#: cdi_forms/forms/forms.py:254
+msgctxt "caregiver_other"
+msgid "Please specify"
+msgstr "Lütfen belirtiniz"
+
+#: cdi_forms/forms/forms.py:351 cdi_forms/forms/forms.py:410
+msgid "This field cannot be empty"
+msgstr "Bu alan boş bırakılamaz"
+
+#: cdi_forms/forms/forms.py:358
+msgid "Please enter number of weeks"
+msgstr "Lütfen hafta sayısını giriniz"
+
+#: cdi_forms/forms/forms.py:365
+msgid "Cannot be more than 18 weeks early"
+msgstr "18 haftadan daha erken olamaz"
+
+#: cdi_forms/forms/forms.py:372
+msgid "Cannot be more than 4 weeks late"
+msgstr "4 haftadan daha geç olamaz"
+
+#: cdi_forms/forms/forms.py:383 cdi_forms/forms/forms.py:404
+msgid "Please enter your child's DOB in the field above."
+msgstr "Lütfen çocuğunuzun doğum tarihini yukarıdaki alana giriniz."
+
+#: cdi_forms/forms/forms.py:396
+msgid "Your baby is too young for this version of the CDI."
+msgstr "Bebeğiniz CDI'ın bu sürümü için çok küçük."
+
+#: cdi_forms/forms/forms.py:400
+msgid "Your baby is too old for this version of the CDI."
+msgstr "Bebeğiniz CDI'ın bu sürümü için çok büyük."
+
+#: cdi_forms/forms/forms.py:432 cdi_forms/forms/forms.py:435
+#: cdi_forms/models.py:189 cdi_forms/models.py:192 cdi_forms/models.py:262
+#: cdi_forms/models.py:265
+msgid "Birth weight"
+msgstr "Doğum ağırlığı"
+
+#: cdi_forms/forms/forms.py:449 cdi_forms/models.py:177
+msgid "Was your child born as part of a multiple birth?"
+msgstr "Çocuğunuz çoğul gebelik sonucu mu doğdu (ikiz, üçüz vb.)?"
+
+#: cdi_forms/forms/forms.py:458
+msgid ""
+"Was your child born early or late (more than one week before or after the "
+"due date)?"
+msgstr ""
+"Çocuğunuz erken veya geç mi doğdu (beklenen doğum tarihinden bir haftadan "
+"fazla önce veya sonra)?"
+
+#: cdi_forms/forms/forms.py:466
+msgid "Does your child regularly hear a language other than English?"
+msgstr "Çocuğunuz düzenli olarak Türkçe dışında bir dil duyuyor mu?"
+
+#: cdi_forms/forms/forms.py:474
+msgid "Has your child experienced chronic ear infections (5 or more)?"
+msgstr "Çocuğunuz kronik kulak enfeksiyonları (5 veya daha fazla) geçirdi mi?"
+
+#: cdi_forms/forms/forms.py:482 cdi_forms/models.py:375
+msgid "Do you suspect that your child may have hearing loss?"
+msgstr "Çocuğunuzda işitme kaybı olabileceğinden şüpheleniyor musunuz?"
+
+#: cdi_forms/forms/forms.py:490 cdi_forms/models.py:385
+msgid ""
+"Is there some reason to suspect that your child may have vision problems?"
+msgstr ""
+"Çocuğunuzda görme sorunu olabileceğinden şüphelenmeniz için bir neden var "
+"mı?"
+
+#: cdi_forms/forms/forms.py:498 cdi_forms/models.py:396
+msgid ""
+"Has your child had any major illnesses, hospitalizations, or diagnosed "
+"disabilities?"
+msgstr ""
+"Çocuğunuz ciddi bir hastalık geçirdi mi, hastaneye yatırıldı mı veya tanı "
+"konmuş bir engeli var mı?"
+
+#: cdi_forms/forms/forms.py:506 cdi_forms/models.py:407
+msgid ""
+"Has your child ever received any services for speech, language, or "
+"development issues?"
+msgstr ""
+"Çocuğunuz konuşma, dil veya gelişim sorunları nedeniyle hiç destek hizmeti "
+"aldı mı?"
+
+#: cdi_forms/forms/forms.py:514 cdi_forms/models.py:421
+msgid ""
+"Are you worried about your child's progress in language or communication?"
+msgstr ""
+"Çocuğunuzun dil veya iletişim gelişimi konusunda endişeleriniz var mı?"
+
+#: cdi_forms/forms/forms.py:522 cdi_forms/models.py:432
+msgid ""
+"Have you or anyone in your immediate family been diagnosed with a language "
+"or learning disability?"
+msgstr ""
+"Size veya yakın ailenizden birine dil veya öğrenme güçlüğü tanısı konuldu "
+"mu?"
+
+#: cdi_forms/forms/forms.py:559
+msgid "mm/dd/yyyy"
+msgstr "aa/gg/yyyy"
+
+#: cdi_forms/forms/forms.py:565
+msgid "dd/mm/yyyy"
+msgstr "gg/aa/yyyy"
+
+#: cdi_forms/forms/forms.py:808 cdi_forms/models.py:294
+msgid "Estimated Annual Family Income (in USD)"
+msgstr "Tahmini yıllık aile geliri (ABD doları olarak)"
+
+#: cdi_forms/forms/forms.py:818
+msgid "My child is (check all that apply):"
+msgstr "Çocuğum (uygun olanların tümünü işaretleyiniz):"
+
+#: cdi_forms/forms/forms.py:823 cdi_forms/forms/forms.py:845
+msgid "Basic Information"
+msgstr "Temel Bilgiler"
+
+#: cdi_forms/forms/forms.py:874
+msgid "Family Background"
+msgstr "Aile Bilgileri"
+
+#: cdi_forms/forms/forms.py:894 cdi_forms/models.py:304
+msgid "Child's Ethnicity"
+msgstr "Çocuğun Etnik Kökeni"
+
+#: cdi_forms/forms/forms.py:898
+msgid ""
+"The following information is being collected for the sole purpose of "
+"reporting to our grant-funding institute, i.e.,  NIH (National Institute of "
+"Health).  NIH requires this information to ensure the soundness and "
+"inclusiveness of our research. Your cooperation is appreciated, but "
+"optional."
+msgstr ""
+"Aşağıdaki bilgiler yalnızca araştırmamızı destekleyen kuruma, yani NIH'ye "
+"(ABD Ulusal Sağlık Enstitüsü) rapor vermek amacıyla toplanmaktadır. NIH, "
+"araştırmamızın sağlamlığını ve kapsayıcılığını güvence altına almak için bu "
+"bilgileri istemektedir. Katkınız için teşekkür ederiz; ancak yanıt vermek "
+"isteğe bağlıdır."
+
+#: cdi_forms/forms/forms.py:906
+msgid "Caregiver Information"
+msgstr "Bakım Veren Bilgileri"
+
+#: cdi_forms/forms/forms.py:913
+msgid "Language Exposure"
+msgstr "Dil Deneyimi"
+
+#: cdi_forms/forms/forms.py:929
+msgid "Health"
+msgstr "Sağlık"
+
+#: cdi_forms/forms/forms.py:957
+#, python-format
+msgid "Your identifier for %(source)s"
+msgstr "%(source)s için kimliğiniz"
+
+#: cdi_forms/languages.py:6
+msgid "аҧсуа (Abkhaz)"
+msgstr ""
+
+#: cdi_forms/languages.py:7
+msgid "Afaraf (Afar)"
+msgstr ""
+
+#: cdi_forms/languages.py:8
+msgid "Afrikaans (Afrikaans)"
+msgstr ""
+
+#: cdi_forms/languages.py:9
+msgid "Akan (Akan)"
+msgstr ""
+
+#: cdi_forms/languages.py:10
+msgid "Shqip (Albanian)"
+msgstr ""
+
+#: cdi_forms/languages.py:11
+msgid "American Sign Language"
+msgstr ""
+
+#: cdi_forms/languages.py:12
+msgid "አማርኛ (Amharic)"
+msgstr ""
+
+#: cdi_forms/languages.py:13
+msgid "العربية (Arabic)"
+msgstr ""
+
+#: cdi_forms/languages.py:14
+msgid "Aragonés (Aragonese)"
+msgstr ""
+
+#: cdi_forms/languages.py:15
+msgid "Հայերեն (Armenian)"
+msgstr ""
+
+#: cdi_forms/languages.py:16
+msgid "অসমীয়া (Assamese)"
+msgstr ""
+
+#: cdi_forms/languages.py:17
+msgid "авар мацӀ, магӀарул мацӀ (Avaric)"
+msgstr ""
+
+#: cdi_forms/languages.py:18
+msgid "avesta (Avestan)"
+msgstr ""
+
+#: cdi_forms/languages.py:19
+msgid "aymar aru (Aymara)"
+msgstr ""
+
+#: cdi_forms/languages.py:20
+msgid "Հայեazərbaycan diliրեն (Azerbaijani)"
+msgstr ""
+
+#: cdi_forms/languages.py:21
+msgid "bamanankan (Bambara)"
+msgstr ""
+
+#: cdi_forms/languages.py:22
+msgid "башҡорт теле (Bashkir)"
+msgstr ""
+
+#: cdi_forms/languages.py:23
+msgid "euskara, euskera (Basque)"
+msgstr ""
+
+#: cdi_forms/languages.py:24
+msgid "Հայեazərbaycan diliրեն (Belarusian)"
+msgstr ""
+
+#: cdi_forms/languages.py:25
+msgid "বাংলা (Bengali)"
+msgstr ""
+
+#: cdi_forms/languages.py:26
+msgid "भोजपुरी (Bihari)"
+msgstr ""
+
+#: cdi_forms/languages.py:27
+msgid "Bislama (Bislama)"
+msgstr ""
+
+#: cdi_forms/languages.py:28
+msgid "bosanski jezik (Bosnian)"
+msgstr ""
+
+#: cdi_forms/languages.py:29
+msgid "brezhoneg (Breton)"
+msgstr ""
+
+#: cdi_forms/languages.py:30
+msgid "български език (Bulgarian)"
+msgstr ""
+
+#: cdi_forms/languages.py:31
+msgid "ဗမာစာ (Burmese)"
+msgstr ""
+
+#: cdi_forms/languages.py:32
+msgid "Català (Catalan; Valencian)"
+msgstr ""
+
+#: cdi_forms/languages.py:33
+msgid "Chamoru (Chamorro)"
+msgstr ""
+
+#: cdi_forms/languages.py:34
+msgid "нохчийн мотт (Chechen)"
+msgstr ""
+
+#: cdi_forms/languages.py:35
+msgid "chiCheŵa, chinyanja (Chichewa; Chewa; Nyanja)"
+msgstr ""
+
+#: cdi_forms/languages.py:36
+msgid "中文 (Zhōngwén), 汉语, 漢語 (Chinese)"
+msgstr ""
+
+#: cdi_forms/languages.py:37
+msgid "чӑваш чӗлхи (Chuvash)"
+msgstr ""
+
+#: cdi_forms/languages.py:38
+msgid "Kernewek (Cornish)"
+msgstr ""
+
+#: cdi_forms/languages.py:39
+msgid "corsu, lingua corsa (Corsican)"
+msgstr ""
+
+#: cdi_forms/languages.py:40
+msgid "ᓀᐦᐃᔭᐍᐏᐣ (Cree)"
+msgstr ""
+
+#: cdi_forms/languages.py:41
+msgid "hrvatski (Croatian)"
+msgstr ""
+
+#: cdi_forms/languages.py:42
+msgid "česky, čeština (Czech)"
+msgstr ""
+
+#: cdi_forms/languages.py:43
+msgid "dansk (Danish)"
+msgstr ""
+
+#: cdi_forms/languages.py:44
+msgid "ދިވެހި (Divehi; Dhivehi; Maldivian;)"
+msgstr ""
+
+#: cdi_forms/languages.py:45
+msgid "Nederlands, Vlaams (Dutch)"
+msgstr ""
+
+#: cdi_forms/languages.py:46
+msgid "English (English)"
+msgstr ""
+
+#: cdi_forms/languages.py:47
+msgid "Esperanto (Esperanto)"
+msgstr ""
+
+#: cdi_forms/languages.py:48
+msgid "eesti, eesti keel (Estonian)"
+msgstr ""
+
+#: cdi_forms/languages.py:49
+msgid "Eʋegbe (Ewe)"
+msgstr ""
+
+#: cdi_forms/languages.py:50
+msgid "føroyskt (Faroese)"
+msgstr ""
+
+#: cdi_forms/languages.py:51
+msgid "vosa Vakaviti (Fijian)"
+msgstr ""
+
+#: cdi_forms/languages.py:52
+msgid "suomi, suomen kieli (Finnish)"
+msgstr ""
+
+#: cdi_forms/languages.py:53
+msgid "français, langue française (French)"
+msgstr ""
+
+#: cdi_forms/languages.py:56
+msgid "Fulfulde, Pulaar, Pular (Fula; Fulah; Pulaar; Pular)"
+msgstr ""
+
+#: cdi_forms/languages.py:58
+msgid "Galego (Galician)"
+msgstr ""
+
+#: cdi_forms/languages.py:59
+msgid "ქართული (Georgian)"
+msgstr ""
+
+#: cdi_forms/languages.py:60
+msgid "Deutsch (German)"
+msgstr ""
+
+#: cdi_forms/languages.py:61
+msgid "Ελληνικά (Greek, Modern)"
+msgstr ""
+
+#: cdi_forms/languages.py:62
+msgid "Avañeẽ (Guaraní)"
+msgstr ""
+
+#: cdi_forms/languages.py:63
+msgid "ગુજરાતી (Gujarati)"
+msgstr ""
+
+#: cdi_forms/languages.py:64
+msgid "Kreyòl ayisyen (Haitian; Haitian Creole)"
+msgstr ""
+
+#: cdi_forms/languages.py:65
+msgid "Hausa, هَوُسَ (Hausa)"
+msgstr ""
+
+#: cdi_forms/languages.py:66
+msgid "עברית (Hebrew (modern))"
+msgstr ""
+
+#: cdi_forms/languages.py:67
+msgid "Otjiherero (Herero)"
+msgstr ""
+
+#: cdi_forms/languages.py:68
+msgid "हिन्दी, हिंदी (Hindi)"
+msgstr ""
+
+#: cdi_forms/languages.py:69
+msgid "Hiri Motu (Hiri Motu)"
+msgstr ""
+
+#: cdi_forms/languages.py:70
+msgid "Magyar (Hungarian)"
+msgstr ""
+
+#: cdi_forms/languages.py:71
+msgid "Interlingua (Interlingua)"
+msgstr ""
+
+#: cdi_forms/languages.py:72
+msgid "Bahasa Indonesia (Indonesian)"
+msgstr ""
+
+#: cdi_forms/languages.py:75
+msgid ""
+"Originally called Occidental; then Interlingue after WWII (Interlingue)"
+msgstr ""
+
+#: cdi_forms/languages.py:77
+msgid "Gaeilge (Irish)"
+msgstr ""
+
+#: cdi_forms/languages.py:78
+msgid "Asụsụ Igbo (Igbo)"
+msgstr ""
+
+#: cdi_forms/languages.py:79
+msgid "Iñupiaq, Iñupiatun (Inupiaq)"
+msgstr ""
+
+#: cdi_forms/languages.py:80
+msgid "Ido (Ido)"
+msgstr ""
+
+#: cdi_forms/languages.py:81
+msgid "Íslenska (Icelandic)"
+msgstr ""
+
+#: cdi_forms/languages.py:82
+msgid "Italiano (Italian)"
+msgstr ""
+
+#: cdi_forms/languages.py:83
+msgid "ᐃᓄᒃᑎᑐᑦ (Inuktitut)"
+msgstr ""
+
+#: cdi_forms/languages.py:84
+msgid "日本語 (にほんご／にっぽんご) (Japanese)"
+msgstr ""
+
+#: cdi_forms/languages.py:85
+msgid "basa Jawa (Javanese)"
+msgstr ""
+
+#: cdi_forms/languages.py:88
+msgid "kalaallisut, kalaallit oqaasii (Kalaallisut, Greenlandic)"
+msgstr ""
+
+#: cdi_forms/languages.py:90
+msgid "ಕನ್ನಡ (Kannada)"
+msgstr ""
+
+#: cdi_forms/languages.py:91
+msgid "Kanuri (Kanuri)"
+msgstr ""
+
+#: cdi_forms/languages.py:92
+msgid "कश्मीरी, كشميري‎ (Kashmiri)"
+msgstr ""
+
+#: cdi_forms/languages.py:93
+msgid "Қазақ тілі (Kazakh)"
+msgstr ""
+
+#: cdi_forms/languages.py:94
+msgid "ភាសាខ្មែរ (Khmer)"
+msgstr ""
+
+#: cdi_forms/languages.py:95
+msgid "Gĩkũyũ (Kikuyu, Gikuyu)"
+msgstr ""
+
+#: cdi_forms/languages.py:96
+msgid "Ikinyarwanda (Kinyarwanda)"
+msgstr ""
+
+#: cdi_forms/languages.py:97
+msgid "кыргыз тили (Kirghiz, Kyrgyz)"
+msgstr ""
+
+#: cdi_forms/languages.py:98
+msgid "коми кыв (Komi)"
+msgstr ""
+
+#: cdi_forms/languages.py:99
+msgid "KiKongo (Kongo)"
+msgstr ""
+
+#: cdi_forms/languages.py:100
+msgid "한국어 (韓國語), 조선말 (朝鮮語) (Korean)"
+msgstr ""
+
+#: cdi_forms/languages.py:101
+msgid "Kurdî, كوردی (Kurdish)"
+msgstr ""
+
+#: cdi_forms/languages.py:102
+msgid "Kuanyama (Kwanyama, Kuanyama)"
+msgstr ""
+
+#: cdi_forms/languages.py:103
+msgid "latine, lingua latina (Latin)"
+msgstr ""
+
+#: cdi_forms/languages.py:106
+msgid "Lëtzebuergesch (Luxembourgish, Letzeburgesch)"
+msgstr ""
+
+#: cdi_forms/languages.py:108
+msgid "Luganda (Luganda)"
+msgstr ""
+
+#: cdi_forms/languages.py:111
+msgid "Limburgs (Limburgish, Limburgan, Limburger)"
+msgstr ""
+
+#: cdi_forms/languages.py:113
+msgid "Lingála (Lingala)"
+msgstr ""
+
+#: cdi_forms/languages.py:114
+msgid "ພາສາລາວ (Lao)"
+msgstr ""
+
+#: cdi_forms/languages.py:115
+msgid "lietuvių kalba (Lithuanian)"
+msgstr ""
+
+#: cdi_forms/languages.py:116
+msgid "Luba-Katanga (Luba-Katanga)"
+msgstr ""
+
+#: cdi_forms/languages.py:117
+msgid "latviešu valoda (Latvian)"
+msgstr ""
+
+#: cdi_forms/languages.py:118
+msgid "Gaelg, Gailck (Manx)"
+msgstr ""
+
+#: cdi_forms/languages.py:119
+msgid "македонски јазик (Macedonian)"
+msgstr ""
+
+#: cdi_forms/languages.py:120
+msgid "Malagasy fiteny (Malagasy)"
+msgstr ""
+
+#: cdi_forms/languages.py:121
+msgid "bahasa Melayu, بهاس ملايو (Malay)"
+msgstr ""
+
+#: cdi_forms/languages.py:122
+msgid "മലയാളം (Malayalam)"
+msgstr ""
+
+#: cdi_forms/languages.py:123
+msgid "Malti (Maltese)"
+msgstr ""
+
+#: cdi_forms/languages.py:124
+msgid "te reo Māori (Māori)"
+msgstr ""
+
+#: cdi_forms/languages.py:125
+msgid "मराठी (Marathi (Marāṭhī))"
+msgstr ""
+
+#: cdi_forms/languages.py:126
+msgid "Kajin M̧ajeļ (Marshallese)"
+msgstr ""
+
+#: cdi_forms/languages.py:127
+msgid "монгол (Mongolian)"
+msgstr ""
+
+#: cdi_forms/languages.py:128
+msgid "Ekakairũ Naoero (Nauru)"
+msgstr ""
+
+#: cdi_forms/languages.py:129
+msgid "Diné bizaad, Dinékʼehǰí (Navajo, Navaho)"
+msgstr ""
+
+#: cdi_forms/languages.py:130
+msgid "Norsk bokmål (Norwegian Bokmål)"
+msgstr ""
+
+#: cdi_forms/languages.py:131
+msgid "isiNdebele (North Ndebele)"
+msgstr ""
+
+#: cdi_forms/languages.py:132
+msgid "नेपाली (Nepali)"
+msgstr ""
+
+#: cdi_forms/languages.py:133
+msgid "Owambo (Ndonga)"
+msgstr ""
+
+#: cdi_forms/languages.py:134
+msgid "Norsk nynorsk (Norwegian Nynorsk)"
+msgstr ""
+
+#: cdi_forms/languages.py:135
+msgid "Norsk (Norwegian)"
+msgstr ""
+
+#: cdi_forms/languages.py:136
+msgid "Nuosuhxop (Nuosu)"
+msgstr ""
+
+#: cdi_forms/languages.py:137
+msgid "isiNdebele (South Ndebele)"
+msgstr ""
+
+#: cdi_forms/languages.py:138
+msgid "Occitan (Occitan)"
+msgstr ""
+
+#: cdi_forms/languages.py:139
+msgid "ᐊᓂᔑᓈᐯᒧᐎᓐ (Ojibwe, Ojibwa)"
+msgstr ""
+
+#: cdi_forms/languages.py:143
+msgid ""
+"ѩзыкъ словѣньскъ (Old Church Slavonic, Church Slavic, Church Slavonic, Old "
+"Bulgarian, Old Slavonic)"
+msgstr ""
+
+#: cdi_forms/languages.py:146
+msgid "Afaan Oromoo (Oromo)"
+msgstr ""
+
+#: cdi_forms/languages.py:147
+msgid "ଓଡ଼ିଆ (Oriya)"
+msgstr ""
+
+#: cdi_forms/languages.py:148
+msgid "ирон æвзаг (Ossetian, Ossetic)"
+msgstr ""
+
+#: cdi_forms/languages.py:149
+msgid "ਪੰਜਾਬੀ, پنجابی (Panjabi, Punjabi)"
+msgstr ""
+
+#: cdi_forms/languages.py:150
+msgid "पाऴि (Pāli)"
+msgstr ""
+
+#: cdi_forms/languages.py:151
+msgid "فارسی (Persian)"
+msgstr ""
+
+#: cdi_forms/languages.py:152
+msgid "polski (Polish)"
+msgstr ""
+
+#: cdi_forms/languages.py:153
+msgid "پښتو (Pashto, Pushto)"
+msgstr ""
+
+#: cdi_forms/languages.py:154
+msgid "Português (Portuguese)"
+msgstr ""
+
+#: cdi_forms/languages.py:155
+msgid "Runa Simi, Kichwa (Quechua)"
+msgstr ""
+
+#: cdi_forms/languages.py:156
+msgid "rumantsch grischun (Romansh)"
+msgstr ""
+
+#: cdi_forms/languages.py:157
+msgid "kiRundi (Kirundi)"
+msgstr ""
+
+#: cdi_forms/languages.py:158
+msgid "română (Romanian, Moldavian, Moldovan)"
+msgstr ""
+
+#: cdi_forms/languages.py:159
+msgid "русский язык (Russian)"
+msgstr ""
+
+#: cdi_forms/languages.py:160
+msgid "संस्कृतम् (Sanskrit (Saṁskṛta))"
+msgstr ""
+
+#: cdi_forms/languages.py:161
+msgid "sardu (Sardinian)"
+msgstr ""
+
+#: cdi_forms/languages.py:162
+msgid "सिन्धी, سنڌي، سندھی (Sindhi)"
+msgstr ""
+
+#: cdi_forms/languages.py:163
+msgid "Davvisámegiella (Northern Sami)"
+msgstr ""
+
+#: cdi_forms/languages.py:164
+msgid "gagana faa Samoa (Samoan)"
+msgstr ""
+
+#: cdi_forms/languages.py:165
+msgid "yângâ tî sängö (Sango)"
+msgstr ""
+
+#: cdi_forms/languages.py:166
+msgid "српски језик (Serbian)"
+msgstr ""
+
+#: cdi_forms/languages.py:167
+msgid "Gàidhlig (Scottish Gaelic; Gaelic)"
+msgstr ""
+
+#: cdi_forms/languages.py:168
+msgid "chiShona (Shona)"
+msgstr ""
+
+#: cdi_forms/languages.py:169
+msgid "සිංහල (Sinhala, Sinhalese)"
+msgstr ""
+
+#: cdi_forms/languages.py:170
+msgid "slovenčina (Slovak)"
+msgstr ""
+
+#: cdi_forms/languages.py:171
+msgid "slovenščina (Slovene)"
+msgstr ""
+
+#: cdi_forms/languages.py:172
+msgid "Soomaaliga, af Soomaali (Somali)"
+msgstr ""
+
+#: cdi_forms/languages.py:173
+msgid "Sesotho (Southern Sotho)"
+msgstr ""
+
+#: cdi_forms/languages.py:174
+msgid "español, castellano (Spanish; Castilian)"
+msgstr ""
+
+#: cdi_forms/languages.py:175
+msgid "Basa Sunda (Sundanese)"
+msgstr ""
+
+#: cdi_forms/languages.py:176
+msgid "Kiswahili (Swahili)"
+msgstr ""
+
+#: cdi_forms/languages.py:177
+msgid "SiSwati (Swati)"
+msgstr ""
+
+#: cdi_forms/languages.py:178
+msgid "svenska (Swedish)"
+msgstr ""
+
+#: cdi_forms/languages.py:179
+msgid "தமிழ் (Tamil)"
+msgstr ""
+
+#: cdi_forms/languages.py:180
+msgid "тоҷикӣ, toğikī, تاجیکی‎ (Telugu)"
+msgstr ""
+
+#: cdi_forms/languages.py:181
+msgid "తెలుగు (Tajik)"
+msgstr ""
+
+#: cdi_forms/languages.py:182
+msgid "ไทย (Thai)"
+msgstr ""
+
+#: cdi_forms/languages.py:183
+msgid "ትግርኛ (Tigrinya)"
+msgstr ""
+
+#: cdi_forms/languages.py:186
+msgid "བོད་ཡིག (Tibetan Standard, Tibetan, Central)"
+msgstr ""
+
+#: cdi_forms/languages.py:188
+msgid "Türkmen, Түркмен (Turkmen)"
+msgstr ""
+
+#: cdi_forms/languages.py:189
+msgid "Wikang Tagalog (Tagalog)"
+msgstr ""
+
+#: cdi_forms/languages.py:190
+msgid "Setswana (Tswana)"
+msgstr ""
+
+#: cdi_forms/languages.py:191
+msgid "faka Tonga (Tonga (Tonga Islands))"
+msgstr ""
+
+#: cdi_forms/languages.py:192
+msgid "Türkçe (Turkish)"
+msgstr ""
+
+#: cdi_forms/languages.py:193
+msgid "Xitsonga (Tsonga)"
+msgstr ""
+
+#: cdi_forms/languages.py:194
+msgid "татарча, tatarça, تاتارچا (Tatar)"
+msgstr ""
+
+#: cdi_forms/languages.py:195
+msgid "Twi (Twi)"
+msgstr ""
+
+#: cdi_forms/languages.py:196
+msgid "Reo Tahiti (Tahitian)"
+msgstr ""
+
+#: cdi_forms/languages.py:197
+msgid "Uyƣurqə, ئۇيغۇرچە (Uighur, Uyghur)"
+msgstr ""
+
+#: cdi_forms/languages.py:198
+msgid "українська (Ukrainian)"
+msgstr ""
+
+#: cdi_forms/languages.py:199
+msgid "اردو (Urdu)"
+msgstr ""
+
+#: cdi_forms/languages.py:200
+msgid "zbek, Ўзбек, أۇزبېك (Uzbek)"
+msgstr ""
+
+#: cdi_forms/languages.py:201
+msgid "Tshivenḓa (Venda)"
+msgstr ""
+
+#: cdi_forms/languages.py:202
+msgid "Tiếng Việt (Vietnamese)"
+msgstr ""
+
+#: cdi_forms/languages.py:203
+msgid "Volapük (Volapük)"
+msgstr ""
+
+#: cdi_forms/languages.py:204
+msgid "Waloon (Walloon)"
+msgstr ""
+
+#: cdi_forms/languages.py:205
+msgid "Cymraeg (Welsh)"
+msgstr ""
+
+#: cdi_forms/languages.py:206
+msgid "Wollof (Wolof)"
+msgstr ""
+
+#: cdi_forms/languages.py:207
+msgid "Frysk (Western Frisian)"
+msgstr ""
+
+#: cdi_forms/languages.py:208
+msgid "isiXhosa (Xhosa)"
+msgstr ""
+
+#: cdi_forms/languages.py:209
+msgid "ייִדיש (Yiddish)"
+msgstr ""
+
+#: cdi_forms/languages.py:210
+msgid "Yorùbá (Yoruba)"
+msgstr ""
+
+#: cdi_forms/languages.py:211
+msgid "Saɯ cueŋƅ, Saw cuengh (Zhuang, Chuang)"
+msgstr ""
+
+#: cdi_forms/models.py:117
+msgid "Age (in months)"
+msgstr "Yaş (ay olarak)"
+
+#: cdi_forms/models.py:129
+msgid "Prefer not to respond"
+msgstr "Yanıt vermek istemiyorum"
+
+#: cdi_forms/models.py:132
+msgid "Country"
+msgstr "Ülke"
+
+#: cdi_forms/models.py:135
+msgid "Zip Code (if you live in the U.S.)"
+msgstr "Posta kodu (ABD'de yaşıyorsanız)"
+
+#: cdi_forms/models.py:141
+msgid "Please enter a valid U.S. zip code"
+msgstr "Lütfen geçerli bir ABD posta kodu giriniz"
+
+#: cdi_forms/models.py:148
+msgid "1 (First)"
+msgstr "1 (Birinci)"
+
+#: cdi_forms/models.py:149
+msgid "2 (Second)"
+msgstr "2 (İkinci)"
+
+#: cdi_forms/models.py:150
+msgid "3 (Third)"
+msgstr "3 (Üçüncü)"
+
+#: cdi_forms/models.py:151
+msgid "4 (Fourth)"
+msgstr "4 (Dördüncü)"
+
+#: cdi_forms/models.py:152
+msgid "5 (Fifth)"
+msgstr "5 (Beşinci)"
+
+#: cdi_forms/models.py:153
+msgid "6 (Sixth)"
+msgstr "6 (Altıncı)"
+
+#: cdi_forms/models.py:154
+msgid "7 (Seventh)"
+msgstr "7 (Yedinci)"
+
+#: cdi_forms/models.py:155
+msgid "8 (Eighth)"
+msgstr "8 (Sekizinci)"
+
+#: cdi_forms/models.py:156
+msgid "9 (Ninth)"
+msgstr "9 (Dokuzuncu)"
+
+#: cdi_forms/models.py:157
+msgid "10 or more (Tenth or Later)"
+msgstr "10 veya daha fazla (Onuncu veya sonrası)"
+
+#: cdi_forms/models.py:162
+msgid "Birth order"
+msgstr "Doğum sırası"
+
+#: cdi_forms/models.py:170
+msgid "Twins"
+msgstr "İkiz"
+
+#: cdi_forms/models.py:171
+msgid "Triplets"
+msgstr "Üçüz"
+
+#: cdi_forms/models.py:172
+msgid "Quadruplets"
+msgstr "Dördüz"
+
+#: cdi_forms/models.py:173
+msgid "Quintuplets or greater"
+msgstr "Beşiz veya daha fazla"
+
+#: cdi_forms/models.py:182
+msgid "Twins, triplets, quadruplets, other?"
+msgstr "İkiz, üçüz, dördüz, diğer?"
+
+#: cdi_forms/models.py:196
+msgid "Was your child born earlier or later than their due date?"
+msgstr "Çocuğunuz beklenen doğum tarihinden önce mi sonra mı doğdu?"
+
+#: cdi_forms/models.py:208
+msgid "By how many weeks? (round to the nearest week)"
+msgstr "Kaç hafta? (en yakın haftaya yuvarlayınız)"
+
+#: cdi_forms/models.py:211
+msgid "Number of weeks cannot be less than 1"
+msgstr "Hafta sayısı 1'den az olamaz"
+
+#: cdi_forms/models.py:225 cdi_forms/models.py:445
+msgid "Mother"
+msgstr "Anne"
+
+#: cdi_forms/models.py:226 cdi_forms/models.py:446
+msgid "Father"
+msgstr "Baba"
+
+#: cdi_forms/models.py:227 cdi_forms/models.py:448
+msgid "Grandparent(s)"
+msgstr "Büyükanne/büyükbaba"
+
+#: cdi_forms/models.py:232
+msgid "Primary Caregiver"
+msgstr "Birincil bakım veren"
+
+#: cdi_forms/models.py:240 cdi_forms/models.py:256
+msgid "Primary Caregiver Year of birth"
+msgstr "Birincil bakım verenin doğum yılı"
+
+#: cdi_forms/models.py:246
+msgid "Primary Caregiver Education"
+msgstr "Birincil bakım verenin eğitimi"
+
+#: cdi_forms/models.py:248 cdi_forms/models.py:287
+msgid ""
+"Choose highest grade completed (12 = high school graduate; 16 = college "
+"graduate; 18 = advanced degree)"
+msgstr ""
+"Tamamlanan en yüksek eğitim yılını seçiniz (12 = lise mezunu; 16 = "
+"üniversite mezunu; 18 = lisansüstü derece)"
+
+#: cdi_forms/models.py:269
+msgid "Secondary Caregiver"
+msgstr "İkincil bakım veren"
+
+#: cdi_forms/models.py:277
+msgid "Secondary Caregiver Year of birth"
+msgstr "İkincil bakım verenin doğum yılı"
+
+#: cdi_forms/models.py:283
+msgid "Secondary Caregiver Education"
+msgstr "İkincil bakım verenin eğitimi"
+
+#: cdi_forms/models.py:311
+msgid "Two parents"
+msgstr "İki ebeveyn"
+
+#: cdi_forms/models.py:312
+msgid "One parent"
+msgstr "Tek ebeveyn"
+
+#: cdi_forms/models.py:313
+msgid "One or both parents and other caregiver(s) (e.g., grandparent)"
+msgstr ""
+"Bir veya iki ebeveyn ve diğer bakım veren(ler) (örneğin büyükanne/büyükbaba)"
+
+#: cdi_forms/models.py:314
+msgid "Other caregivers (e.g., grandparent or grandparents)"
+msgstr "Diğer bakım verenler (örneğin büyükanne/büyükbaba)"
+
+#: cdi_forms/models.py:319
+msgid "Who does your child live with?"
+msgstr "Çocuğunuz kiminle yaşıyor?"
+
+#: cdi_forms/models.py:333
+msgid "From whom?"
+msgstr "Kimden?"
+
+#: cdi_forms/models.py:339
+msgid "How many days per week is the child exposed to these languages?"
+msgstr "Çocuk haftada kaç gün bu dillere maruz kalıyor?"
+
+#: cdi_forms/models.py:342
+msgid "Number of days per week cannot exceed 7"
+msgstr "Haftalık gün sayısı 7'yi geçemez"
+
+#: cdi_forms/models.py:343
+msgid "Number of days per week cannot be less than 1"
+msgstr "Haftalık gün sayısı 1'den az olamaz"
+
+#: cdi_forms/models.py:350
+msgid "How many hours per day is the child exposed to these languages?"
+msgstr "Çocuk günde kaç saat bu dillere maruz kalıyor?"
+
+#: cdi_forms/models.py:353
+msgid "Number of hours per day cannot exceed 24"
+msgstr "Günlük saat sayısı 24'ü geçemez"
+
+#: cdi_forms/models.py:354
+msgid "Number of hours per day cannot be less than 1"
+msgstr "Günlük saat sayısı 1'den az olamaz"
+
+#: cdi_forms/models.py:360
+msgid "Has your child experienced chronic ear infections (5 or more)? "
+msgstr ""
+"Çocuğunuz kronik kulak enfeksiyonları (5 veya daha fazla) geçirdi mi? "
+
+#: cdi_forms/models.py:370
+msgid "Has your child undergone interventions (e.g., tubes)?  Please describe"
+msgstr ""
+"Çocuğunuza herhangi bir müdahale (örneğin kulak tüpü) uygulandı mı? Lütfen "
+"açıklayınız"
+
+#: cdi_forms/models.py:380 cdi_forms/models.py:391 cdi_forms/models.py:402
+#: cdi_forms/models.py:427
+msgid "Please describe"
+msgstr "Lütfen açıklayınız"
+
+#: cdi_forms/models.py:416
+msgctxt "daycare"
+msgid "Please describe"
+msgstr "Lütfen açıklayınız"
+
+#: cdi_forms/models.py:441
+msgid "Indicate which family member and provide a description"
+msgstr "Hangi aile üyesi olduğunu belirtip açıklayınız"
+
+#: cdi_forms/models.py:447
+msgid "Both caregivers"
+msgstr "Her iki bakım veren"
+
+#: cdi_forms/models.py:452
+msgid "Who is filling in the form?"
+msgstr "Formu kim dolduruyor?"
+
+#: cdi_forms/models.py:575
+msgid "Place of residence (neighnorhood/district)"
+msgstr "Yaşadığınız yer (mahalle/ilçe)"
+
+#: cdi_forms/models.py:581
+msgid "Primary caregiver occupation"
+msgstr "Birincil bakım verenin mesleği"
+
+#: cdi_forms/models.py:587
+msgid "Primary caregiver occupation description"
+msgstr "Birincil bakım verenin meslek açıklaması"
+
+#: cdi_forms/models.py:593
+msgid "Secondary caregiver occupation"
+msgstr "İkincil bakım verenin mesleği"
+
+#: cdi_forms/models.py:599
+msgid "Secondary caregiver occupation description"
+msgstr "İkincil bakım verenin meslek açıklaması"
+
+#: cdi_forms/models.py:606
+msgid "Less than 6 months"
+msgstr "6 aydan az"
+
+#: cdi_forms/models.py:607
+msgid "Between 6 and 12 months"
+msgstr "6 ile 12 ay arası"
+
+#: cdi_forms/models.py:608
+msgid "More than 12 months"
+msgstr "12 aydan fazla"
+
+#: cdi_forms/models.py:615
+msgid "Since when"
+msgstr "Ne zamandan beri"
+
+#: cdi_forms/models.py:618
+msgid "Hours per day"
+msgstr "Günde kaç saat"
+
+#: cdi_forms/models.py:621
+msgid "Days per week"
+msgstr "Haftada kaç gün"
+
+#: cdi_forms/models.py:627
+msgid "Don't know"
+msgstr "Bilmiyorum"
+
+#: cdi_forms/models.py:632
+msgid ""
+"Has your child been diagnosed with any troubles, for example, hearing, "
+"vision, speech, learning difficulty"
+msgstr ""
+"Çocuğunuza herhangi bir sorun tanısı kondu mu? Örneğin işitme, görme, "
+"konuşma, öğrenme güçlüğü"
+
+#: cdi_forms/templates/cdi_forms/_captcha_page.html:7
+#: cdi_forms/templates/cdi_forms/cdi_form.html:285
+msgid ""
+"You are almost done! Click \"Yes\" if you agree with ALL of the following "
+"points. Your answer will not affect your results. There is nothing wrong "
+"with choosing \"No\":"
+msgstr ""
+"Neredeyse bitirdiniz! Aşağıdaki maddelerin TÜMÜNE katılıyorsanız \"Evet\"i "
+"tıklayınız. Yanıtınız sonuçlarınızı etkilemeyecektir. \"Hayır\"ı seçmenizde "
+"hiçbir sakınca yoktur:"
+
+#: cdi_forms/templates/cdi_forms/_captcha_page.html:11
+#: cdi_forms/templates/cdi_forms/cdi_form.html:289
+#, python-format
+msgid "You have a child who is %(age)s months old."
+msgstr "%(age)s aylık bir çocuğunuz var."
+
+#: cdi_forms/templates/cdi_forms/_captcha_page.html:12
+#: cdi_forms/templates/cdi_forms/cdi_form.html:290
+msgid "You filled out the entire questionnaire to the best of your ability."
+msgstr "Anketin tamamını elinizden geldiğince doldurdunuz."
+
+#: cdi_forms/templates/cdi_forms/_captcha_page.html:13
+#: cdi_forms/templates/cdi_forms/cdi_form.html:291
+msgid "You are taking this questionnaire for the FIRST time."
+msgstr "Bu anketi İLK kez dolduruyorsunuz."
+
+#: cdi_forms/templates/cdi_forms/_captcha_page.html:22
+#: cdi_forms/templates/cdi_forms/cdi_form.html:300
+#, python-format
+msgid ""
+"Yes, I have a child who is %(age)s months old, I filled out the entire "
+"questionnaire, and I am taking this questionnaire for the first time."
+msgstr ""
+"Evet, %(age)s aylık bir çocuğum var, anketin tamamını doldurdum ve bu anketi"
+" ilk kez dolduruyorum."
+
+#: cdi_forms/templates/cdi_forms/_captcha_page.html:28
+#: cdi_forms/templates/cdi_forms/cdi_form.html:306
+#, python-format
+msgid ""
+"No, I do NOT have a child who is %(age)s months old, I have NOT filled out "
+"the entire questionnaire, and/or I have taken this questionnaire before."
+msgstr ""
+"Hayır, %(age)s aylık bir çocuğum YOK, anketin tamamını doldurMADIM ve/veya "
+"bu anketi daha önce doldurdum."
+
+#: cdi_forms/templates/cdi_forms/_captcha_page.html:34
+#: cdi_forms/templates/cdi_forms/cdi_form.html:312
+msgid ""
+"Finally, please check the Captcha box below to display the submit button!"
+msgstr ""
+"Son olarak, gönder düğmesini görmek için lütfen aşağıdaki Captcha kutusunu "
+"işaretleyiniz!"
+
+#: cdi_forms/templates/cdi_forms/_navigation_buttons.html:9
+#: cdi_forms/templates/cdi_forms/cdi_form.html:321
+msgid "Previous Page"
+msgstr "Önceki Sayfa"
+
+#: cdi_forms/templates/cdi_forms/_navigation_buttons.html:23
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:220
+#: cdi_forms/templates/cdi_forms/cdi_form.html:322
+msgid "Next Page"
+msgstr "Sonraki Sayfa"
+
+#: cdi_forms/templates/cdi_forms/_navigation_buttons.html:38
+#, python-format
+msgid ""
+"You can submit in %(minutes)s minute. Please look over your answers in the "
+"meantime."
+msgid_plural ""
+"You can submit in %(minutes)s minutes. Please look over your answers in the "
+"meantime."
+msgstr[0] ""
+"%(minutes)s dakika sonra gönderebilirsiniz. Bu arada lütfen yanıtlarınızı "
+"gözden geçiriniz."
+msgstr[1] ""
+"%(minutes)s dakika sonra gönderebilirsiniz. Bu arada lütfen yanıtlarınızı "
+"gözden geçiriniz."
+
+#: cdi_forms/templates/cdi_forms/_navigation_buttons.html:50
+#: cdi_forms/templates/cdi_forms/administration_form.html:11
+#: cdi_forms/templates/cdi_forms/cdi_form.html:10
+#: cdi_forms/templates/cdi_forms/cdi_form.html:327
+#: cdi_forms/templates/cdi_forms/study_group.html:6
+#: cdi_forms/views/views.py:97 researcher_UI/forms/study_forms.py:394
+msgid "Save"
+msgstr "Kaydet"
+
+#: cdi_forms/templates/cdi_forms/_navigation_buttons.html:52
+#: cdi_forms/templates/cdi_forms/administration_form.html:21
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:12
+#: cdi_forms/templates/cdi_forms/backpage_info.html:16
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_form_browser.html:27
+#: cdi_forms/templates/cdi_forms/cdi_form.html:14
+#: cdi_forms/templates/cdi_forms/cdi_form.html:328
+#: cdi_forms/views/background_info_views.py:357 cdi_forms/views/views.py:122
+msgid "Go back to Background Info"
+msgstr "Temel Bilgilere geri dön"
+
+#: cdi_forms/templates/cdi_forms/_navigation_buttons.html:55
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:225
+#: cdi_forms/templates/cdi_forms/cdi_form.html:334
+msgid "Don't forget to save your progress whenever you can!"
+msgstr "Fırsat buldukça ilerlemenizi kaydetmeyi unutmayın!"
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:76
+#: cdi_forms/templates/cdi_forms/cdi_base.html:84
+msgid "Instructions: "
+msgstr "Yönergeler: "
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:80
+#: cdi_forms/templates/cdi_forms/cdi_base.html:98
+msgid "This form can be filled any time before the due date."
+msgstr "Bu form, son tarihten önce herhangi bir zamanda doldurulabilir."
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:81
+#: cdi_forms/templates/cdi_forms/cdi_base.html:99
+msgid ""
+"It can also be saved at any time and resumed later by using the same link"
+msgstr ""
+"Ayrıca istediğiniz zaman kaydedilip aynı bağlantı kullanılarak daha sonra "
+"kaldığınız yerden devam edilebilir"
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:81
+#: cdi_forms/templates/cdi_forms/cdi_base.html:99
+msgid "create bookmark"
+msgstr "yer imi oluştur"
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:82
+#: cdi_forms/templates/cdi_forms/cdi_base.html:100
+msgid "After the form is submitted, it cannot be altered."
+msgstr "Form gönderildikten sonra değiştirilemez."
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:83
+#: cdi_forms/templates/cdi_forms/cdi_base.html:101
+msgid "The form also cannot be altered after the due date."
+msgstr "Form, son tarihten sonra da değiştirilemez."
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:84
+#: cdi_forms/templates/cdi_forms/cdi_base.html:102
+msgid ""
+"Please use the navigation buttons below. Do not use the \"back\" and "
+"\"forward\" buttons on your browser."
+msgstr ""
+"Lütfen aşağıdaki gezinme düğmelerini kullanınız. Tarayıcınızın \"geri\" ve "
+"\"ileri\" düğmelerini kullanmayınız."
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:85
+#: cdi_forms/templates/cdi_forms/cdi_base.html:103
+msgid ""
+"You can use the tab button and arrows keys to quickly navigate and answer "
+"questions."
+msgstr ""
+"Sekme (Tab) tuşunu ve ok tuşlarını kullanarak sorular arasında hızlıca "
+"gezinebilir ve yanıt verebilirsiniz."
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:107
+#: cdi_forms/templates/cdi_forms/cdi_base.html:125
+msgid "Due date"
+msgstr "Son tarih"
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:112
+#: cdi_forms/templates/cdi_forms/cdi_base.html:130
+msgid "Show waiver of documentation"
+msgstr "Belgelendirme muafiyetini göster"
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:117
+#: cdi_forms/templates/cdi_forms/cdi_base.html:135
+msgid "Reach out to the Web-CDI Team!"
+msgstr "Web-CDI Ekibine ulaşın!"
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:129
+#: cdi_forms/templates/cdi_forms/cdi_form.html:24
+msgid "Table of Contents:"
+msgstr "İçindekiler:"
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:131
+#: cdi_forms/templates/cdi_forms/cdi_form.html:26
+msgid "Contents:"
+msgstr "İçindekiler:"
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:133
+#: cdi_forms/templates/cdi_forms/cdi_form.html:28
+msgid "Instructions:"
+msgstr "Yönergeler:"
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:168
+#: cdi_forms/templates/cdi_forms/cdi_base.html:179
+msgid "Okay"
+msgstr "Tamam"
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:179
+#: cdi_forms/templates/cdi_forms/cdi_base.html:192
+msgid "Waiver Denied"
+msgstr "Muafiyet Reddedildi"
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:183
+#: cdi_forms/templates/cdi_forms/cdi_base.html:196
+msgid ""
+"Thank you for your response. We are unable to continue. Please close the "
+"window. If you would like, you may review the Waiver."
+msgstr ""
+"Yanıtınız için teşekkür ederiz. Devam edemiyoruz. Lütfen pencereyi "
+"kapatınız. İsterseniz muafiyet metnini gözden geçirebilirsiniz."
+
+#: cdi_forms/templates/cdi_forms/administration_base.html:186
+#: cdi_forms/templates/cdi_forms/cdi_base.html:199
+msgid "Review Waiver"
+msgstr "Muafiyeti Gözden Geçir"
+
+#: cdi_forms/templates/cdi_forms/administration_contact.html:6
+#: cdi_forms/templates/cdi_forms/contact.html:6
+msgid "Contact Form "
+msgstr "İletişim Formu "
+
+#: cdi_forms/templates/cdi_forms/administration_contact.html:33
+#: cdi_forms/templates/cdi_forms/contact.html:33
+msgid ""
+"Fill out the form below and a member of our team will get back to you soon!"
+msgstr ""
+"Aşağıdaki formu doldurun, ekibimizden biri en kısa sürede size dönüş "
+"yapacaktır!"
+
+#: cdi_forms/templates/cdi_forms/administration_contact.html:67
+#: cdi_forms/templates/cdi_forms/contact.html:67
+msgid " characters remaining"
+msgstr " karakter kaldı"
+
+#: cdi_forms/templates/cdi_forms/administration_expired.html:9
+#: cdi_forms/templates/cdi_forms/expired.html:9
+msgid "Link Expired"
+msgstr "Bağlantının Süresi Doldu"
+
+#: cdi_forms/templates/cdi_forms/administration_expired.html:32
+#: cdi_forms/templates/cdi_forms/administration_summary.html:175
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_completed.html:33
+#: cdi_forms/templates/cdi_forms/expired.html:32
+#: cdi_forms/templates/cdi_forms/overflow.html:37
+#: cdi_forms/templates/cdi_forms/single_reusable_link_inactive.html:37
+#: cdi_forms/templates/cdi_forms/study_overflow.html:37
+msgid "MB-CDI Lab Logo"
+msgstr "MB-CDI Laboratuvarı Logosu"
+
+#: cdi_forms/templates/cdi_forms/administration_expired.html:36
+#: cdi_forms/templates/cdi_forms/expired.html:36
+msgid ""
+"Unfortunately the time allowed to complete this survey has expired.  Please "
+"contact your researcher."
+msgstr ""
+"Maalesef bu anketi tamamlamak için tanınan süre doldu. Lütfen "
+"araştırmacınızla iletişime geçiniz."
+
+#: cdi_forms/templates/cdi_forms/administration_form.html:45
+#: cdi_forms/templates/cdi_forms/cdi_items.html:18
+msgid "Hide/Show Instructions: "
+msgstr "Yönergeleri Gizle/Göster: "
+
+#: cdi_forms/templates/cdi_forms/administration_form.html:131
+msgid ""
+"Thank you for completing!  Please review your responses and if you are "
+"ready, click submit!"
+msgstr ""
+"Formu doldurduğunuz için teşekkür ederiz! Lütfen yanıtlarınızı gözden "
+"geçirin ve hazırsanız gönder'i tıklayın!"
+
+#: cdi_forms/templates/cdi_forms/administration_form.html:276
+#: cdi_forms/templates/cdi_forms/cdi_form.html:381
+msgid ""
+"Are you ready to submit? You cannot change your answers after submission."
+msgstr ""
+"Göndermeye hazır mısınız? Gönderdikten sonra yanıtlarınızı "
+"değiştiremezsiniz."
+
+#: cdi_forms/templates/cdi_forms/administration_form.html:308
+#: cdi_forms/templates/cdi_forms/cdi_form.html:411
+#: cdi_forms/views/utils.py:237
+msgid "understands and says"
+msgstr "anlar ve söyler"
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:30
+#: cdi_forms/templates/cdi_forms/cdi_form.html:60
+msgid ""
+"In this section, you will be asked to think about which phrases and words "
+"your child \"understands\" and \"understands and says.\"  This assessment is"
+" for children of many ages. Your child may not be able to understand or say "
+"a lot of the words on the form. That is perfectly fine!"
+msgstr ""
+"Bu bölümde, çocuğunuzun hangi ifadeleri ve sözcükleri \"anladığını\" ve "
+"\"anlayıp söylediğini\" düşünmeniz istenecektir. Bu değerlendirme pek çok "
+"farklı yaştaki çocuklar içindir. Çocuğunuz formdaki sözcüklerin birçoğunu "
+"anlayamıyor veya söyleyemiyor olabilir. Bu tamamen normaldir!"
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:33
+#: cdi_forms/templates/cdi_forms/cdi_form.html:63
+msgid ""
+"Your child \"understands\" a word/phrase if they know what the word/phrase "
+"means, even though they may not be able to say it themselves. Here are some "
+"examples."
+msgstr ""
+"Çocuğunuz bir sözcüğü/ifadeyi kendisi söyleyemese bile ne anlama geldiğini "
+"biliyorsa o sözcüğü/ifadeyi \"anlar\". İşte bazı örnekler."
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:46
+#: cdi_forms/templates/cdi_forms/cdi_form.html:77
+msgid "DO check \"understands\" if:"
+msgstr "Şu durumlarda \"anlar\"ı İŞARETLEYİNİZ:"
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:48
+#: cdi_forms/templates/cdi_forms/cdi_form.html:79
+msgid ""
+"Your child responds appropriately to the word/phrase. For example, when you "
+"say \"Get the ball,\" s/he turns and tries to find the ball."
+msgstr ""
+"Çocuğunuz sözcüğe/ifadeye uygun şekilde tepki veriyorsa. Örneğin \"Topu "
+"getir\" dediğinizde dönüp topu bulmaya çalışıyorsa."
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:63
+#: cdi_forms/templates/cdi_forms/cdi_form.html:94
+msgid "DON'T check \"understands\" if:"
+msgstr "Şu durumlarda \"anlar\"ı İŞARETLEMEYİNİZ:"
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:65
+#: cdi_forms/templates/cdi_forms/cdi_form.html:96
+msgid ""
+"Your child doesn't have a meaning for the word/phrase.  S/he may have heard "
+"it before, like in a story, but you don't think s/he knows what it means."
+msgstr ""
+"Çocuğunuz sözcüğün/ifadenin anlamını bilmiyorsa. Sözcüğü/ifadeyi daha önce, "
+"örneğin bir hikâyede duymuş olabilir, ancak ne anlama geldiğini bildiğini "
+"düşünmüyorsunuz."
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:73
+#: cdi_forms/templates/cdi_forms/cdi_form.html:106
+msgid ""
+"Your child \"understands and says\" a word/phrase if they know what the "
+"word/phrase means AND they are able to say it by themselves. Here are some "
+"examples."
+msgstr ""
+"Çocuğunuz bir sözcüğün/ifadenin ne anlama geldiğini biliyor VE onu kendi "
+"başına söyleyebiliyorsa o sözcüğü/ifadeyi \"anlar ve söyler\". İşte bazı "
+"örnekler."
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:83
+#: cdi_forms/templates/cdi_forms/cdi_form.html:118
+msgid "DO check \"understands and says\" if:"
+msgstr "Şu durumlarda \"anlar ve söyler\"i İŞARETLEYİNİZ:"
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:85
+#: cdi_forms/templates/cdi_forms/cdi_form.html:120
+msgid ""
+"Your child says a word/phrase when trying to name an object or describe "
+"something that happened.  You think s/he has a meaning for that word/phrase."
+msgstr ""
+"Çocuğunuz bir nesneyi adlandırmaya veya olan bir şeyi anlatmaya çalışırken "
+"sözcüğü/ifadeyi söylüyorsa. Sözcüğün/ifadenin onun için bir anlamı olduğunu "
+"düşünüyorsanız."
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:100
+#: cdi_forms/templates/cdi_forms/cdi_form.html:137
+msgid ""
+"It's fine if your child can't say the whole word or says it his/her own "
+"\"special\" way."
+msgstr ""
+"Çocuğunuz sözcüğün tamamını söyleyemiyorsa veya kendine \"özgü\" bir şekilde"
+" söylüyorsa da sorun değil."
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:102
+#: cdi_forms/templates/cdi_forms/cdi_form.html:139
+msgid "DO check \"understands and says.\""
+msgstr "\"Anlar ve söyler\"i İŞARETLEYİNİZ."
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:117
+#: cdi_forms/templates/cdi_forms/cdi_form.html:156
+msgid ""
+"DON'T check if your child is just stringing sounds together.  This is not a "
+"real word that means something."
+msgstr ""
+"Çocuğunuz yalnızca sesleri art arda sıralıyorsa İŞARETLEMEYİNİZ. Bu, bir "
+"anlamı olan gerçek bir sözcük değildir."
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:119
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:136
+#: cdi_forms/templates/cdi_forms/cdi_form.html:158
+#: cdi_forms/templates/cdi_forms/cdi_form.html:176
+msgid "DON'T check \"understands and says.\""
+msgstr "\"Anlar ve söyler\"i İŞARETLEMEYİNİZ."
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:134
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:209
+#: cdi_forms/templates/cdi_forms/cdi_form.html:174
+#: cdi_forms/templates/cdi_forms/cdi_form.html:261
+msgid ""
+"DON'T ask your child to repeat the words on the list. This doesn't count!"
+msgstr ""
+"Çocuğunuzdan listedeki sözcükleri tekrar etmesini İSTEMEYİNİZ. Bu sayılmaz!"
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:144
+#: cdi_forms/templates/cdi_forms/cdi_form.html:192
+msgid ""
+"In this section, you will be asked about words that your child \"understands"
+" and says.\" Your child \"understands and says\" a word on the list if they "
+"know what the word means AND they say it by themselves. Here are some "
+"examples. This assessment is for children of many ages. Your child may not "
+"be able to understand or say a lot of the words on the form. That is "
+"perfectly fine!"
+msgstr ""
+"Bu bölümde, çocuğunuzun \"anlayıp söylediği\" sözcükler sorulacaktır. "
+"Çocuğunuz listedeki bir sözcüğün ne anlama geldiğini biliyor VE onu kendi "
+"başına söylüyorsa o sözcüğü \"anlar ve söyler\". İşte bazı örnekler. Bu "
+"değerlendirme pek çok farklı yaştaki çocuklar içindir. Çocuğunuz formdaki "
+"sözcüklerin birçoğunu anlayamıyor veya söyleyemiyor olabilir. Bu tamamen "
+"normaldir!"
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:157
+#: cdi_forms/templates/cdi_forms/cdi_form.html:206
+msgid "DO check the box if:"
+msgstr "Şu durumlarda kutucuğu İŞARETLEYİNİZ:"
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:159
+#: cdi_forms/templates/cdi_forms/cdi_form.html:208
+msgid ""
+"Your child says the word when trying to name an object or describe something"
+" that happened.  You think s/he has a meaning for that word."
+msgstr ""
+"Çocuğunuz bir nesneyi adlandırmaya veya olan bir şeyi anlatmaya çalışırken "
+"sözcüğü söylüyorsa. Sözcüğün onun için bir anlamı olduğunu düşünüyorsanız."
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:175
+#: cdi_forms/templates/cdi_forms/cdi_form.html:226
+msgid ""
+"It's fine if your child can't say the whole word or says it his/her own "
+"\"special\" way. If you use another word in your family (e.g., Nana for "
+"Grandma), that is ok too!"
+msgstr ""
+"Çocuğunuz sözcüğün tamamını söyleyemiyorsa veya kendine \"özgü\" bir şekilde"
+" söylüyorsa da sorun değil. Ailenizde başka bir sözcük kullanıyorsanız "
+"(örneğin büyükanne için \"Nine\"), bu da olur!"
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:177
+#: cdi_forms/templates/cdi_forms/cdi_form.html:228
+msgid "DO check the box."
+msgstr "Kutucuğu İŞARETLEYİNİZ."
+
+#: cdi_forms/templates/cdi_forms/administration_instructions.html:194
+#: cdi_forms/templates/cdi_forms/cdi_form.html:245
+msgid ""
+"DON'T check the box if your child is just stringing sounds together. This is"
+" not a real word that means something."
+msgstr ""
+"Çocuğunuz yalnızca sesleri art arda sıralıyorsa kutucuğu İŞARETLEMEYİNİZ. "
+"Bu, bir anlamı olan gerçek bir sözcük değildir."
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:42
+#: cdi_forms/templates/cdi_forms/background_info.html:18
+#: cdi_forms/templates/cdi_forms/study_group.html:15
+#: researcher_UI/templates/researcher_UI/individual/english-american-cat.html:9
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:9
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:9
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:9
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:9
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:9
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:9
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:9
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:9
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:9
+msgid "MacArthur-Bates Communicative Development Inventory"
+msgstr "MacArthur-Bates İletişim Gelişimi Envanteri"
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:43
+msgid "Interesting tidbits learned from how your child speaks!"
+msgstr "Çocuğunuzun konuşmasından öğrendiğimiz ilginç bilgiler!"
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:90
+#, python-format
+msgid "Words Produced (%%)"
+msgstr "Söylediği Sözcükler (%%)"
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:130
+#, python-format
+msgid "Words Understood (%%)"
+msgstr "Anladığı Sözcükler (%%)"
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:181
+#: cdi_forms/templates/cdi_forms/overflow.html:40
+#: cdi_forms/templates/cdi_forms/single_reusable_link_inactive.html:40
+#: cdi_forms/templates/cdi_forms/study_overflow.html:40
+msgid "Thank you!"
+msgstr "Teşekkürler!"
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:184
+msgid ""
+"Thank you for taking the time to complete the MacArthur-Bates Communicative "
+"Development Inventory (CDI). With the help of parents and caregivers like "
+"you, we are working to learn more about the way that children’s language "
+"develops, and how that development varies across individual children and "
+"cultures. Remember that the CDI lists many different words that are used by "
+"many different children. Don’t worry if your child only knows a few of them "
+"right now. Below are some insights into your child’s developing vocabulary, "
+"based on our research. This summary is not a clinical evaluation. If you "
+"have any concerns about your child’s development, we recommend that you talk"
+" with your child’s physician. If you enjoyed our assessment, you can learn "
+"more about the CDI <a href=\"http://mb-cdi.stanford.edu/\" "
+"target=\"_blank\">here</a>. We appreciate your contribution!"
+msgstr ""
+"MacArthur-Bates İletişim Gelişimi Envanteri'ni (CDI) doldurmak için zaman "
+"ayırdığınız için teşekkür ederiz. Sizin gibi ebeveynlerin ve bakım "
+"verenlerin yardımıyla, çocukların dilinin nasıl geliştiğini ve bu gelişimin "
+"çocuklar ve kültürler arasında nasıl farklılaştığını daha iyi anlamaya "
+"çalışıyoruz. CDI'ın pek çok farklı çocuğun kullandığı pek çok farklı sözcüğü"
+" listelediğini unutmayın. Çocuğunuz şu anda bunların yalnızca birkaçını "
+"biliyorsa endişelenmeyin. Aşağıda, araştırmalarımıza dayanarak çocuğunuzun "
+"gelişmekte olan sözcük dağarcığına ilişkin bazı bilgiler bulabilirsiniz. Bu "
+"özet klinik bir değerlendirme değildir. Çocuğunuzun gelişimiyle ilgili "
+"endişeleriniz varsa çocuğunuzun doktoruyla konuşmanızı öneririz. "
+"Değerlendirmemizi beğendiyseniz CDI hakkında daha fazla bilgiyi <a "
+"href=\"http://mb-cdi.stanford.edu/\" target=\"_blank\">buradan</a> "
+"edinebilirsiniz. Katkınız için teşekkür ederiz!"
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:191
+#, python-format
+msgid ""
+"We're sorry but it looks like we have run out of Gift Cards. Please <a "
+"href=\"mailto:%(email)s\" target=\"_blank\">reach out to us</a> and we will "
+"quickly fix this issue."
+msgstr ""
+"Üzgünüz, hediye kartlarımız tükenmiş görünüyor. Lütfen <a "
+"href=\"mailto:%(email)s\" target=\"_blank\">bizimle iletişime geçin</a>, "
+"sorunu hemen çözelim."
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:197
+#, python-format
+msgid ""
+"Thank you for participating in our Web-CDI project! It is our pleasure to "
+"send you this %(gift_card.payment_type)s Gift Card that can be redeemed "
+"towards millions of items at <a href=\"https://%(payment_type_url)s\" "
+"target=\"_blank\">%(payment_type_url)s</a>. You may want to print this "
+"screen for easy reference later--you’ll need the gift card claim code below."
+msgstr ""
+"Web-CDI projemize katıldığınız için teşekkür ederiz! <a "
+"href=\"https://%(payment_type_url)s\" "
+"target=\"_blank\">%(payment_type_url)s</a> adresinde milyonlarca ürün için "
+"kullanılabilecek bu %(gift_card.payment_type)s hediye kartını size "
+"göndermekten mutluluk duyuyoruz. Daha sonra kolayca başvurmak için bu ekranı"
+" yazdırmak isteyebilirsiniz; aşağıdaki hediye kartı kodunu kullanmanız "
+"gerekecek."
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:200
+msgid "Gift Card Amount"
+msgstr "Hediye Kartı Tutarı"
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:201
+msgid "Claim Code"
+msgstr "Kart Kodu"
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:204
+#, python-format
+msgid ""
+"To redeem your gift card, visit <a href=\"%(redeem_url)s\" "
+"target=\"_blank\">%(redeem_url)s</a>. Restrictions apply, see <a "
+"href=\"%(legal_url)s\" target=\"_blank\">%(legal_url)s</a>."
+msgstr ""
+"Hediye kartınızı kullanmak için <a href=\"%(redeem_url)s\" "
+"target=\"_blank\">%(redeem_url)s</a> adresini ziyaret edin. Kısıtlamalar "
+"geçerlidir, bkz. <a href=\"%(legal_url)s\" "
+"target=\"_blank\">%(legal_url)s</a>."
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:208
+msgid ""
+"Thank you for participating in our Web-CDI project! It is our pleasure to "
+"send you this Tango Choice Card that can be redeemed for a gift card from "
+"your choice of hundreds of stores! Just click below and you will be taken to"
+" the Tango site. You may want to print this screen for easy reference later"
+"--you’ll need the gift card claim code below. "
+msgstr ""
+"Web-CDI projemize katıldığınız için teşekkür ederiz! Yüzlerce mağaza "
+"arasından seçeceğiniz birinin hediye kartıyla değiştirilebilecek bu Tango "
+"Choice Card'ı size göndermekten mutluluk duyuyoruz! Aşağıyı tıklamanız "
+"yeterli; Tango sitesine yönlendirileceksiniz. Daha sonra kolayca başvurmak "
+"için bu ekranı yazdırmak isteyebilirsiniz; aşağıdaki hediye kartı kodunu "
+"kullanmanız gerekecek. "
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:211
+msgid "To redeem your gift card, visit "
+msgstr "Hediye kartınızı kullanmak için şu adresi ziyaret edin: "
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:236
+msgid "Hide my graph"
+msgstr "Grafiğimi gizle"
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:237
+msgid "Show my graph"
+msgstr "Grafiğimi göster"
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:246
+msgid "Hide my answers"
+msgstr "Yanıtlarımı gizle"
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:247
+msgid "Show my answers"
+msgstr "Yanıtlarımı göster"
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:253
+msgid "Print My Answers"
+msgstr "Yanıtlarımı Yazdır"
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:262
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_completed.html:54
+msgid "Submit your responses"
+msgstr "Yanıtlarınızı gönderin"
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:281
+#: cdi_forms/templates/cdi_forms/administration_summary.html:285
+#: cdi_forms/templates/cdi_forms/administration_summary.html:290
+msgid "Save as PDF"
+msgstr "PDF olarak kaydet"
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:402
+msgid "My child says PPP words and understands UUU words."
+msgstr "Çocuğum PPP sözcük söylüyor ve UUU sözcük anlıyor."
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:404
+msgid "My child says PPP words."
+msgstr "Çocuğum PPP sözcük söylüyor."
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:406
+msgid "My child understands UUU words."
+msgstr "Çocuğum UUU sözcük anlıyor."
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:545
+msgid "My child produces the most words in the bestProdCat category."
+msgstr "Çocuğum en çok bestProdCat kategorisindeki sözcükleri söylüyor."
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:549
+msgid "My child understands the most words in the bestCompCat category."
+msgstr "Çocuğum en çok bestCompCat kategorisindeki sözcükleri anlıyor."
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:635
+msgid "The hardest word my child says is INSERTWORDHERE."
+msgstr "Çocuğumun söylediği en zor sözcük: INSERTWORDHERE."
+
+#: cdi_forms/templates/cdi_forms/administration_summary.html:640
+msgid "The hardest word my child understands is INSERTWORDHERE."
+msgstr "Çocuğumun anladığı en zor sözcük: INSERTWORDHERE."
+
+#: cdi_forms/templates/cdi_forms/background_info.html:7
+#: cdi_forms/templates/cdi_forms/background_info.html:72
+#: cdi_forms/templates/cdi_forms/study_group.html:7
+#: cdi_forms/views/background_info_views.py:335
+msgid "Next"
+msgstr "İleri"
+
+#: cdi_forms/templates/cdi_forms/background_info.html:20
+#: cdi_forms/templates/cdi_forms/study_group.html:17
+#, python-format
+msgid "For %(min_age)s- to %(max_age)s-month-old children"
+msgstr "%(min_age)s-%(max_age)s aylık çocuklar için"
+
+#: cdi_forms/templates/cdi_forms/background_info.html:23
+#: cdi_forms/templates/cdi_forms/study_group.html:20
+msgid "Instructions for completing the language inventory"
+msgstr "Dil envanterini doldurma yönergeleri"
+
+#: cdi_forms/templates/cdi_forms/background_info.html:26
+msgid ""
+"In this survey, we ask you about words that your child “says” in English."
+msgstr "Bu ankette çocuğunuzun Türkçe olarak \"söylediği\" sözcükleri soruyoruz."
+
+#: cdi_forms/templates/cdi_forms/background_info.html:27
+msgid ""
+"Try to complete the survey when you have a few quiet minutes, without "
+"interruptions. An example might be when your child is sleeping."
+msgstr ""
+"Anketi, kesintiye uğramadan birkaç sakin dakikanız olduğunda doldurmaya "
+"çalışın. Örneğin çocuğunuz uyurken."
+
+#: cdi_forms/templates/cdi_forms/background_info.html:28
+msgid ""
+"Don’t worry! Your child does not need to pronounce the words exactly as you "
+"do (e.g., “raff” instead of “giraffe”).  And there might be some words in "
+"your family that you use instead (e.g., “nana” for “grandma”)."
+msgstr ""
+"Endişelenmeyin! Çocuğunuzun sözcükleri tam sizin gibi telaffuz etmesi "
+"gerekmez (örneğin \"zürafa\" yerine \"zufa\"). Ayrıca ailenizde bunların "
+"yerine kullandığınız bazı sözcükler olabilir (örneğin \"büyükanne\" yerine "
+"\"nine\")."
+
+#: cdi_forms/templates/cdi_forms/background_info.html:29
+msgid ""
+"Remember, these words are just some of the words that a child might say, so "
+"it is ok if they do not say all of them!"
+msgstr ""
+"Unutmayın, bu sözcükler bir çocuğun söyleyebileceği sözcüklerin yalnızca bir"
+" kısmıdır; çocuğunuz hepsini söylemiyorsa sorun değil!"
+
+#: cdi_forms/templates/cdi_forms/background_info.html:32
+#: cdi_forms/templates/cdi_forms/study_group.html:22
+msgid ""
+"Try to complete the inventory when you have at least 30 quiet minutes, "
+"without interruptions. An example might be when your child is sleeping."
+msgstr ""
+"Envanteri, kesintiye uğramadan en az 30 sakin dakikanız olduğunda doldurmaya"
+" çalışın. Örneğin çocuğunuz uyurken."
+
+#: cdi_forms/templates/cdi_forms/background_info.html:34
+msgid ""
+"Try to complete the inventory when you have at least 10-15 quiet minutes, "
+"without interruptions. An example might be when your child is sleeping."
+msgstr ""
+"Envanteri, kesintiye uğramadan en az 10-15 sakin dakikanız olduğunda "
+"doldurmaya çalışın. Örneğin çocuğunuz uyurken."
+
+#: cdi_forms/templates/cdi_forms/background_info.html:36
+#: cdi_forms/templates/cdi_forms/study_group.html:23
+msgid ""
+"You do not have to complete the inventory in one sitting. If you are "
+"interrupted, it is ok to put it down and come back to it when you have more "
+"time."
+msgstr ""
+"Envanteri tek seferde tamamlamak zorunda değilsiniz. Bölünürseniz ara verip "
+"daha fazla zamanınız olduğunda kaldığınız yerden devam edebilirsiniz."
+
+#: cdi_forms/templates/cdi_forms/background_info.html:37
+#: cdi_forms/templates/cdi_forms/study_group.html:24
+msgid ""
+"Feel free to ask others (e.g. other family members, nanny, child care "
+"providers) to help you fill out this form."
+msgstr ""
+"Bu formu doldururken başkalarından (örneğin diğer aile üyeleri, bakıcı, kreş"
+" öğretmeni) yardım isteyebilirsiniz."
+
+#: cdi_forms/templates/cdi_forms/background_info.html:38
+#: cdi_forms/templates/cdi_forms/study_group.html:25
+msgid ""
+"Please read all of the instructions on the inventory carefully, and make "
+"sure you complete all of the sections."
+msgstr ""
+"Lütfen envanterdeki tüm yönergeleri dikkatlice okuyun ve tüm bölümleri "
+"doldurduğunuzdan emin olun."
+
+#: cdi_forms/templates/cdi_forms/background_info.html:55
+#: cdi_forms/templates/cdi_forms/study_group.html:29
+msgid "For more information about the MB-CDI,"
+msgstr "MB-CDI hakkında daha fazla bilgi için"
+
+#: cdi_forms/templates/cdi_forms/background_info.html:55
+#: cdi_forms/templates/cdi_forms/study_group.html:29
+msgid "click here"
+msgstr "buraya tıklayın"
+
+#: cdi_forms/templates/cdi_forms/background_info.html:56
+#: cdi_forms/templates/cdi_forms/backpage_finish.html:7
+#: cdi_forms/templates/cdi_forms/study_group.html:30
+msgid "Thank you! We appreciate your time and effort!"
+msgstr "Teşekkürler! Zamanınız ve emeğiniz için minnettarız!"
+
+#: cdi_forms/templates/cdi_forms/background_info.html:61
+msgid "Background Information"
+msgstr "Temel Bilgiler"
+
+#: cdi_forms/templates/cdi_forms/background_info.html:77
+#: cdi_forms/templates/cdi_forms/backpage_info.html:48
+#: cdi_forms/templates/cdi_forms/cdi_form.html:339
+#: cdi_forms/templates/cdi_forms/study_group.html:86
+msgid "Form unavailable. Contact admin."
+msgstr "Form kullanılamıyor. Yöneticiyle iletişime geçin."
+
+#: cdi_forms/templates/cdi_forms/backpage_finish.html:10
+#: cdi_forms/templates/cdi_forms/backpage_info.html:12
+#: cdi_forms/templates/cdi_forms/backpage_info.html:45
+#: cdi_forms/views/background_info_views.py:347
+msgid "Finish"
+msgstr "Bitir"
+
+#: cdi_forms/templates/cdi_forms/backpage_info.html:30
+msgid "Background Information Continued"
+msgstr "Temel Bilgiler (devam)"
+
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_completed.html:10
+msgid "Study Completed"
+msgstr "Çalışma Tamamlandı"
+
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_completed.html:44
+#, python-format
+msgid ""
+"Thank you for filling this out! Of the words we asked, the hardest word your"
+" child knows is \"%(hardest)s\" and the easiest word is \"%(easiest)s\"."
+msgstr ""
+"Formu doldurduğunuz için teşekkür ederiz! Sorduğumuz sözcükler arasında "
+"çocuğunuzun bildiği en zor sözcük \"%(hardest)s\", en kolay sözcük ise "
+"\"%(easiest)s\"."
+
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_completed.html:47
+msgid ""
+"Thank you for taking the time to complete the MacArthur-Bates Communicative "
+"Development Inventory (CDI). With the help of parents and caregivers like "
+"you, we are working to learn more about the way that children’s language "
+"develops, and how that development varies across individual children and "
+"cultures. Remember that the CDI lists many different words that are used by "
+"many different children. Don’t worry if your child only knows a few of them "
+"right now. If you have any concerns about your child’s development, we "
+"recommend that you talk with your child’s physician. If you enjoyed our "
+"assessment, you can learn more about the CDI <a href=\"http://mb-"
+"cdi.stanford.edu/\" target=\"_blank\">here</a>. We appreciate your "
+"contribution!"
+msgstr ""
+"MacArthur-Bates İletişim Gelişimi Envanteri'ni (CDI) doldurmak için zaman "
+"ayırdığınız için teşekkür ederiz. Sizin gibi ebeveynlerin ve bakım "
+"verenlerin yardımıyla, çocukların dilinin nasıl geliştiğini ve bu gelişimin "
+"çocuklar ve kültürler arasında nasıl farklılaştığını daha iyi anlamaya "
+"çalışıyoruz. CDI'ın pek çok farklı çocuğun kullandığı pek çok farklı sözcüğü"
+" listelediğini unutmayın. Çocuğunuz şu anda bunların yalnızca birkaçını "
+"biliyorsa endişelenmeyin. Çocuğunuzun gelişimiyle ilgili endişeleriniz varsa"
+" çocuğunuzun doktoruyla konuşmanızı öneririz. Değerlendirmemizi "
+"beğendiyseniz CDI hakkında daha fazla bilgiyi <a href=\"http://mb-"
+"cdi.stanford.edu/\" target=\"_blank\">buradan</a> edinebilirsiniz. Katkınız "
+"için teşekkür ederiz!"
+
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_form_browser.html:51
+msgid "* or word used in your family"
+msgstr "* veya ailenizde kullanılan sözcük"
+
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_form_browser.html:69
+#, python-format
+msgctxt "cat"
+msgid "Does your child say ... %(word)s?"
+msgstr "Çocuğunuz ... %(word)s diyor mu?"
+
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_form_browser.html:70
+#, python-format
+msgctxt "cat"
+msgid "%(shown)s of %(max_words)s (maximum) "
+msgstr "%(shown)s / %(max_words)s (en fazla) "
+
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_form_browser.html:135
+msgid ""
+"Your answer could not be saved. Please check your connection and try again."
+msgstr ""
+"Yanıtınız kaydedilemedi. Lütfen bağlantınızı kontrol edip tekrar deneyin."
+
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_instructions.html:4
+msgctxt "cat"
+msgid ""
+"In this section, you will be asked about words that your child \"understands"
+" and says.\" Your child \"understands and says\" a word on the list if they "
+"know what the word means AND they say it by themselves. Here are some "
+"examples. This assessment is for children of many ages. Your child may not "
+"be able to understand or say a lot of the words on the form. That is "
+"perfectly fine!"
+msgstr ""
+"Bu bölümde, çocuğunuzun \"anlayıp söylediği\" sözcükler sorulacaktır. "
+"Çocuğunuz listedeki bir sözcüğün ne anlama geldiğini biliyor VE onu kendi "
+"başına söylüyorsa o sözcüğü \"anlar ve söyler\". İşte bazı örnekler. Bu "
+"değerlendirme pek çok farklı yaştaki çocuklar içindir. Çocuğunuz formdaki "
+"sözcüklerin birçoğunu anlayamıyor veya söyleyemiyor olabilir. Bu tamamen "
+"normaldir!"
+
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_instructions.html:17
+msgctxt "cat"
+msgid " 'DO check the box if:' "
+msgstr " 'Şu durumlarda kutucuğu İŞARETLEYİNİZ:' "
+
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_instructions.html:19
+msgctxt "cat"
+msgid ""
+" 'Your child says the word when trying to name an object or describe "
+"something that happened.  You think s/he has a meaning for that word.' "
+msgstr ""
+" 'Çocuğunuz bir nesneyi adlandırmaya veya olan bir şeyi anlatmaya çalışırken"
+" sözcüğü söylüyorsa. Sözcüğün onun için bir anlamı olduğunu düşünüyorsanız.'"
+" "
+
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_instructions.html:38
+msgctxt "cat"
+msgid ""
+"It's fine if your child can't say the whole word or says it his/her own "
+"\"special\" way. If you use another word in your family (e.g., Nana for "
+"Grandma), that is ok too!"
+msgstr ""
+"Çocuğunuz sözcüğün tamamını söyleyemiyorsa veya kendine \"özgü\" bir şekilde"
+" söylüyorsa da sorun değil. Ailenizde başka bir sözcük kullanıyorsanız "
+"(örneğin büyükanne için \"Nine\"), bu da olur!"
+
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_instructions.html:40
+msgctxt "cat"
+msgid " 'DO check the box.' "
+msgstr " 'Kutucuğu İŞARETLEYİNİZ.' "
+
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_instructions.html:58
+msgctxt "cat"
+msgid ""
+"DON'T check the box if your child is just stringing sounds together. This is"
+" not a real word that means something."
+msgstr ""
+"Çocuğunuz yalnızca sesleri art arda sıralıyorsa kutucuğu İŞARETLEMEYİNİZ. "
+"Bu, bir anlamı olan gerçek bir sözcük değildir."
+
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_instructions.html:75
+msgctxt "cat"
+msgid ""
+"DON'T ask your child to repeat the words on the list. This doesn't count!"
+msgstr ""
+"Çocuğunuzdan listedeki sözcükleri tekrar etmesini İSTEMEYİNİZ. Bu sayılmaz!"
+
+#: cdi_forms/templates/cdi_forms/cat_forms/cat_instructions.html:82
+msgctxt "cat"
+msgid "Next"
+msgstr "İleri"
+
+#: cdi_forms/templates/cdi_forms/cdi_base.html:89
+msgctxt "CAT"
+msgid "This form can be filled any time before the due date."
+msgstr "Bu form, son tarihten önce herhangi bir zamanda doldurulabilir."
+
+#: cdi_forms/templates/cdi_forms/cdi_base.html:90
+msgctxt "CAT"
+msgid ""
+"It can also be saved at any time and resumed later by using the same link "
+"(<a id=\"bookmarkme\" href=\"\">\"create bookmark\" </a>)"
+msgstr ""
+"Ayrıca istediğiniz zaman kaydedilip aynı bağlantı kullanılarak daha sonra "
+"kaldığınız yerden devam edilebilir (<a id=\"bookmarkme\" href=\"\">\"yer imi"
+" oluştur\" </a>)"
+
+#: cdi_forms/templates/cdi_forms/cdi_base.html:91
+msgctxt "CAT"
+msgid "After the form is submitted, it cannot be altered."
+msgstr "Form gönderildikten sonra değiştirilemez."
+
+#: cdi_forms/templates/cdi_forms/cdi_base.html:92
+msgctxt "CAT"
+msgid "The form also cannot be altered after the due date."
+msgstr "Form, son tarihten sonra da değiştirilemez."
+
+#: cdi_forms/templates/cdi_forms/cdi_base.html:93
+msgctxt "CAT"
+msgid ""
+"Please use the navigation buttons below. Do not use the \"back\" and "
+"\"forward\" buttons on your browser."
+msgstr ""
+"Lütfen aşağıdaki gezinme düğmelerini kullanınız. Tarayıcınızın \"geri\" ve "
+"\"ileri\" düğmelerini kullanmayınız."
+
+#: cdi_forms/templates/cdi_forms/cdi_base.html:94
+msgctxt "CAT"
+msgid ""
+"You can use the tab button and arrows keys to quickly navigate and answer "
+"questions."
+msgstr ""
+"Sekme (Tab) tuşunu ve ok tuşlarını kullanarak sorular arasında hızlıca "
+"gezinebilir ve yanıt verebilirsiniz."
+
+#: cdi_forms/templates/cdi_forms/overflow.html:44
+#: cdi_forms/templates/cdi_forms/study_overflow.html:44
+msgid ""
+"Thank you for your interest in completing the MacArthur-Bates Communicative "
+"Development Inventory (CDI)! It looks like you have completed the CDI form "
+"before. We ask that you only complete our assessment once. If you have any "
+"concerns about your child’s development, we recommend that you talk with "
+"your child’s physician. If you enjoyed our assessment, you can learn more "
+"about the CDI <a href=\"http://mb-cdi.stanford.edu/\" "
+"target=\"_blank\">here</a>. Again, we appreciate your interest!"
+msgstr ""
+"MacArthur-Bates İletişim Gelişimi Envanteri'ni (CDI) doldurmaya "
+"gösterdiğiniz ilgi için teşekkür ederiz! Görünüşe göre CDI formunu daha önce"
+" doldurmuşsunuz. Değerlendirmemizi yalnızca bir kez doldurmanızı rica "
+"ediyoruz. Çocuğunuzun gelişimiyle ilgili endişeleriniz varsa çocuğunuzun "
+"doktoruyla konuşmanızı öneririz. Değerlendirmemizi beğendiyseniz CDI "
+"hakkında daha fazla bilgiyi <a href=\"http://mb-cdi.stanford.edu/\" "
+"target=\"_blank\">buradan</a> edinebilirsiniz. İlginiz için tekrar teşekkür "
+"ederiz!"
+
+#: cdi_forms/templates/cdi_forms/overflow.html:49
+#: cdi_forms/templates/cdi_forms/single_reusable_link_inactive.html:44
+msgid ""
+"\n"
+"                Thank you for your interest in our research project on children’s language development. This study is now completed.\n"
+"                "
+msgstr ""
+"\n"
+"                Çocukların dil gelişimi üzerine yürüttüğümüz araştırma projemize gösterdiğiniz ilgi için teşekkür ederiz. Bu çalışma tamamlanmıştır.\n"
+"                "
+
+#: cdi_forms/templates/cdi_forms/overflow.html:57
+#: cdi_forms/templates/cdi_forms/study_overflow.html:49
+#, python-format
+msgid ""
+"Thank you for your interest in completing the MacArthur-Bates Communicative "
+"Development Inventory (CDI)! At this time, all of our study slots have "
+"already filled up and we have run out of thank-you gifts to compensate you "
+"for your time. If you are still interested in completing the CDI and "
+"learning more about your child's vocabulary, you may click <a "
+"href=\"%(bypass_url)s\" target=\"_blank\">here</a> to complete the "
+"questionnaire, but you will not receive compensation. You can also keep an "
+"eye out for another study ad in the future! If you have any concerns about "
+"your child’s development, we recommend that you talk with your child’s "
+"physician. If you enjoyed our assessment, you can learn more about the CDI "
+"<a href=\"http://mb-cdi.stanford.edu/\" target=\"_blank\">here</a>. Again, "
+"we appreciate your interest!"
+msgstr ""
+"MacArthur-Bates İletişim Gelişimi Envanteri'ni (CDI) doldurmaya "
+"gösterdiğiniz ilgi için teşekkür ederiz! Şu anda tüm katılımcı "
+"kontenjanlarımız dolmuştur ve zamanınızın karşılığı olarak verdiğimiz "
+"teşekkür hediyelerimiz tükenmiştir. CDI'ı doldurmak ve çocuğunuzun sözcük "
+"dağarcığı hakkında daha fazla bilgi edinmek istiyorsanız anketi doldurmak "
+"için <a href=\"%(bypass_url)s\" target=\"_blank\">buraya</a> "
+"tıklayabilirsiniz, ancak bir karşılık almayacaksınız. İleride yeni çalışma "
+"duyurularımızı da takip edebilirsiniz! Çocuğunuzun gelişimiyle ilgili "
+"endişeleriniz varsa çocuğunuzun doktoruyla konuşmanızı öneririz. "
+"Değerlendirmemizi beğendiyseniz CDI hakkında daha fazla bilgiyi <a "
+"href=\"http://mb-cdi.stanford.edu/\" target=\"_blank\">buradan</a> "
+"edinebilirsiniz. İlginiz için tekrar teşekkür ederiz!"
+
+#: cdi_forms/templates/cdi_forms/study_group.html:46
+msgid "How old is your child?"
+msgstr "Çocuğunuz kaç yaşında?"
+
+#: cdi_forms/templates/cdi_forms/study_group.html:59
+#, python-format
+msgid ""
+"\n"
+"                                                    My baby speaks %(language)s and is between %(min_age)s and %(max_age)s months old. [%(slots_left)s slot(s) left]\n"
+"                                                "
+msgstr ""
+"\n"
+"                                                    Bebeğim %(language)s konuşuyor ve %(min_age)s ile %(max_age)s aylık arasında. [%(slots_left)s kontenjan kaldı]\n"
+"                                                "
+
+#: cdi_forms/templates/cdi_forms/study_group.html:63
+#, python-format
+msgid ""
+"\n"
+"                                                    My baby speaks %(language)s and is between %(min_age)s and %(max_age)s months old.\n"
+"                                                "
+msgstr ""
+"\n"
+"                                                    Bebeğim %(language)s konuşuyor ve %(min_age)s ile %(max_age)s aylık arasında.\n"
+"                                                "
+
+#: cdi_forms/views/background_info_views.py:152
+#: cdi_forms/views/background_info_views.py:506
+#, python-format
+msgid "Your child should be between %(min_age)d to %(max_age)d months of age."
+msgstr "Çocuğunuz %(min_age)d ile %(max_age)d aylık arasında olmalıdır."
+
+#: cdi_forms/views/background_info_views.py:184
+#: cdi_forms/views/background_info_views.py:535
+#, python-format
+msgid " Not the right age? <a href='%(sgurl)s'> Click here</a>"
+msgstr " Yaş uygun değil mi? <a href='%(sgurl)s'> Buraya tıklayın</a>"
+
+#: cdi_forms/views/background_info_views.py:195
+#: cdi_forms/views/background_info_views.py:546
+msgid ""
+" Not the right age? You should contact your researcher for steps on what to "
+"do next."
+msgstr ""
+" Yaş uygun değil mi? Ne yapmanız gerektiğini öğrenmek için araştırmacınızla "
+"iletişime geçmelisiniz."
+
+#: researcher_UI/admin/admin_actions.py:13
+#: researcher_UI/admin/admin_actions.py:41
+msgid "Instruments for all Studies must be the same"
+msgstr ""
+
+#: researcher_UI/admin/admin_actions.py:18
+#: researcher_UI/admin/admin_actions.py:46
+#, python-format
+msgid "Studies must have at least 1 responsent. %s has none"
+msgstr ""
+
+#: researcher_UI/forms/study_forms.py:37
+msgid "Minimum demographic data provided in URL link"
+msgstr ""
+
+#: researcher_UI/forms/study_forms.py:43
+msgid "Default"
+msgstr ""
+
+#: researcher_UI/forms/study_forms.py:47
+msgid "Opening Dialog Box"
+msgstr ""
+
+#: researcher_UI/forms/study_forms.py:49
+#: researcher_UI/forms/study_forms.py:185
+msgid "You can use Markdown for formatting (**bold**, [links](url), lists)."
+msgstr ""
+
+#: researcher_UI/templates/admin/admin_base.html:41
+msgid "Welcome,"
+msgstr ""
+
+#: researcher_UI/templates/admin/admin_base.html:46
+msgid "View site"
+msgstr ""
+
+#: researcher_UI/templates/admin/admin_base.html:51
+#: webcdi/templates/registration/password_change_done.html:3
+msgid "Documentation"
+msgstr ""
+
+#: researcher_UI/templates/admin/admin_base.html:55
+#: webcdi/templates/registration/password_change_done.html:3
+msgid "Change password"
+msgstr ""
+
+#: researcher_UI/templates/admin/admin_base.html:59
+#: webcdi/templates/registration/password_change_done.html:3
+msgid "Log out"
+msgstr ""
+
+#: researcher_UI/templates/admin/admin_base.html:70
+#: webcdi/templates/registration/password_change_done.html:6
+msgid "Home"
+msgstr ""
+
+#: researcher_UI/templates/admin/admin_base_site.html:3
+msgid "Django site admin"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/500_error.html:4
+#: webcdi/templates/registration/lockout.html:5
+#: webcdi/templates/registration/lockout.html:7
+#: webcdi/templates/registration/login.html:4
+#: webcdi/templates/registration/password_reset_form.html:4
+msgid "Login"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cat.html:11
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:11
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:11
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:11
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:11
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:11
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:11
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:11
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:11
+msgid "Child Report Form"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cat.html:16
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:16
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:16
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:16
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:16
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:16
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:16
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:16
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:16
+msgid "Child ID:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cat.html:18
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:18
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:18
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:18
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:18
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:18
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:18
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:18
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:18
+msgid "Date of Report:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cat.html:22
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:22
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:22
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:22
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:22
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:22
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:22
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:22
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:22
+msgid "Child Sex:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cat.html:24
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:24
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:24
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:24
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:24
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:24
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:24
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:24
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:24
+msgid "Date of CDI"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cat.html:30
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:30
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:30
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:30
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:30
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:30
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:30
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:30
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:30
+msgid "Age in months:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cat.html:37
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:37
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:37
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:37
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:37
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:37
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:37
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:37
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:37
+msgid "Adjusted Age:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cat.html:44
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:44
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:44
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:44
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:44
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:44
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:44
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:44
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:44
+msgid "Benchmarking Cohort Age:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cat.html:51
+msgid "Vocabulary Size"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cat.html:52
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:52
+msgid "Estimated Theta:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cat.html:57
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:58
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:83
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:102
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:58
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:71
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:63
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:63
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:64
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:163
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:64
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:163
+msgid "Percentile (by sex):"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cat.html:62
+msgid "Percentile (by both sexes):"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cat.html:67
+msgid "Estimated Vocabulary Size (by sex):"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cat.html:72
+msgid "Estimated Vocabulary Size (by both sexes):"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:10
+msgid "American English CDI III"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:51
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:51
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:55
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:55
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:85
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:54
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:85
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:54
+msgid "Vocabulary Checklist"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:54
+msgid "Words Produced:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:55
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:96
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:55
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:68
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:60
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:60
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:55
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:61
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:89
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:102
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:121
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:134
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:147
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:58
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:78
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:96
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:108
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:114
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:120
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:126
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:55
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:61
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:89
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:102
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:121
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:134
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:147
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:58
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:78
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:96
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:108
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:114
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:120
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:126
+msgid "Number:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:63
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:63
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:76
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:68
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:68
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:70
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:168
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:70
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:168
+msgid "Percentile (both sexes):"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:69
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:73
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:73
+msgid "Is the child combining words?"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:73
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:154
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:154
+msgid "Sentence complexity"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:77
+msgid "Number of times the more complex sentence is select:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:79
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:98
+msgid "(of 12)"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:88
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:107
+msgid "Percentile (by both):"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:92
+msgid "User Language"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:113
+msgid "Child's three longest sentences:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:116
+msgid "Example 1"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:120
+msgid "Example 2"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-cdi-iii.html:124
+msgid "Example 3"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:10
+msgid "Level 1 (WG1)"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:54
+msgid "Understands:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-l1.html:67
+msgid "Understands and Says:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:10
+msgid "Short Form: Level 2A"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:51
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:51
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:51
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:51
+msgid "Words Children Use"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2a.html:59
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:59
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:57
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:57
+msgid "Total Produced:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-l2b.html:10
+msgid "Short Form: Level 2B"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:51
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:51
+msgid "Early Words"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:54
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:54
+msgid "First Signs of Understanding:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:60
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:60
+msgid "Phrases Understood:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:71
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:71
+msgid "Starting to Talk"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:88
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:88
+msgid "Understands"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:101
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:101
+msgid "Understands & Says"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:117
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:117
+msgid "Actions and Gestures"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:120
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:120
+msgid "Early Gestures"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:133
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:133
+msgid "Later Gestures"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-wg.html:146
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-wg.html:146
+msgid "Total Gestures"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:60
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:80
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:104
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:110
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:116
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:122
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:128
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:60
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:80
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:104
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:110
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:116
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:122
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:128
+msgid "of"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:74
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:74
+msgid "How children use words"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:86
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:86
+msgid "Sentences and Grammar"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:90
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:90
+msgid "Word Endings"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:91
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:91
+msgid "plural -s"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:92
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:92
+msgid "possessive 's"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:93
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:93
+msgid "progressive -ing"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:94
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:94
+msgid "past tense -ed"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:107
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:107
+msgid "Word Forms: Nouns"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:113
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:113
+msgid "Word Forms: Verbs"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:119
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:119
+msgid "Word Endings: Nouns"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:125
+msgid "Word Endinings: Verbs"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:131
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:131
+msgid "Is child combining words?"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:133
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:133
+#, python-format
+msgid "%% Yes at this age/sex:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:138
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:138
+msgid "Child’s three longest sentences:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:141
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:145
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:149
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:141
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:145
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:149
+msgid "Example"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-american-ws.html:157
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:157
+msgid "Number of more complex examples:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/english-canadian-ws.html:125
+msgid "Word Endings: Verbs"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:11
+msgid "Informe del Niño"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:16
+msgid "Número de ID"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:18
+msgid "Fecha del Reporte:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:22
+msgid "Sexo:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:24
+msgid "Fecha del Inventario:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:30
+msgid "Edad en meses:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:37
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-wg.html:37
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-ws.html:38
+msgid "Edad ajustada:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:44
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-wg.html:44
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-ws.html:45
+msgid "Edad de la cohorte de evaluación comparativa:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:51
+msgid "Palabras que Dice:"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:57
+msgid "Percentil (por sexo):"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:62
+msgid "Percentil (todos):"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:67
+msgid "vocabulario estimado (por sexo):"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:72
+msgid "vocabulario estimado (todos):"
+msgstr ""
+
+#: researcher_UI/templates/researcher_UI/individual/spanish-mexican-cat.html:77
+msgid "Jackson-Maldonado et al. (2003)"
+msgstr ""
+
+#: webcdi/settings.py:473
+msgid "English"
+msgstr ""
+
+#: webcdi/settings.py:474
+msgid "Spanish"
+msgstr ""
+
+#: webcdi/settings.py:476
+msgid "French Quebec"
+msgstr ""
+
+#: webcdi/settings.py:477
+msgid "French French"
+msgstr ""
+
+#: webcdi/settings.py:478
+msgid "Canadian English"
+msgstr ""
+
+#: webcdi/settings.py:479
+msgid "Dutch"
+msgstr ""
+
+#: webcdi/settings.py:480
+msgid "Hebrew"
+msgstr ""
+
+#: webcdi/settings.py:481
+msgid "Korean"
+msgstr ""
+
+#: webcdi/settings.py:482
+msgid "Japanese"
+msgstr ""
+
+#: webcdi/settings.py:483
+msgid "Turkish"
+msgstr ""
+
+#: webcdi/templates/403_csrf.html:6
+msgid "Page expired"
+msgstr ""
+
+#: webcdi/templates/403_csrf.html:16
+msgid "This page expired"
+msgstr ""
+
+#: webcdi/templates/403_csrf.html:17
+msgid ""
+"For your security, forms on this site only work for a limited time and need "
+"cookies. Nothing you entered on this page was saved."
+msgstr ""
+
+#: webcdi/templates/403_csrf.html:18
+msgid ""
+"Please go back, reload the page, and try again. If this keeps happening, "
+"make sure your browser allows cookies for this site."
+msgstr ""
+
+#: webcdi/templates/403_csrf.html:19
+msgid ""
+"Also check the web address for an extra dot, as in webcdi.org./ instead of "
+"webcdi.org/."
+msgstr ""
+
+#: webcdi/templates/403_csrf.html:20
+msgid "Go back"
+msgstr ""
+
+#: webcdi/templates/403_csrf.html:21
+msgid "Still stuck? Contact"
+msgstr ""
+
+#: webcdi/templates/django_registration/activation_complete.html:4
+#: webcdi/templates/django_registration/activation_complete.html:6
+#: webcdi/templates/django_registration/registration_complete.html:4
+#: webcdi/templates/django_registration/registration_complete.html:6
+msgid "Registration is complete!"
+msgstr ""
+
+#: webcdi/templates/django_registration/activation_complete.html:13
+msgid "Your account has been activated!"
+msgstr ""
+
+#: webcdi/templates/django_registration/activation_email_body.txt:2
+#: webcdi/templates/registration/acceptance_email.txt:2
+#, python-format
+msgid "Dear %(user)s,"
+msgstr ""
+
+#: webcdi/templates/django_registration/activation_email_body.txt:4
+#, python-format
+msgid "Your account at %(site_name)s was activated by the Web-CDI Team"
+msgstr ""
+
+#: webcdi/templates/django_registration/activation_email_body.txt:6
+msgid ""
+"The password of your account was generated automatically and displayed "
+"below."
+msgstr ""
+
+#: webcdi/templates/django_registration/activation_email_body.txt:7
+#: webcdi/templates/django_registration/activation_email_body.txt:20
+msgid "Please click the following url to login."
+msgstr ""
+
+#: webcdi/templates/django_registration/activation_email_body.txt:8
+msgid ""
+"It is strongly recommended that you change your initial password to "
+"something more secure."
+msgstr ""
+
+#: webcdi/templates/django_registration/activation_email_body.txt:10
+#: webcdi/templates/django_registration/activation_email_body.txt:22
+msgid "::Your account information::"
+msgstr ""
+
+#: webcdi/templates/django_registration/activation_email_body.txt:11
+#: webcdi/templates/django_registration/activation_email_body.txt:23
+#, python-format
+msgid "USERNAME: %(user)s"
+msgstr ""
+
+#: webcdi/templates/django_registration/activation_email_body.txt:12
+#, python-format
+msgid "PASSWORD: %(password)s"
+msgstr ""
+
+#: webcdi/templates/django_registration/activation_email_body.txt:18
+#, python-format
+msgid ""
+"Your account at %(site_name)s was successfully activated by the Web-CDI Team"
+msgstr ""
+
+#: webcdi/templates/django_registration/activation_email_subject.txt:2
+#, python-format
+msgid "Your registration was accepted -- %(site_name)s"
+msgstr ""
+
+#: webcdi/templates/django_registration/activation_failed.html:4
+msgid "Activation Issue"
+msgstr ""
+
+#: webcdi/templates/django_registration/activation_failed.html:6
+msgid "Something has gone wrong with your activation"
+msgstr ""
+
+#: webcdi/templates/django_registration/activation_failed.html:10
+msgid ""
+"Please email hjsmehta@gmail.com with your username, stating you are received"
+" this message."
+msgstr ""
+
+#: webcdi/templates/django_registration/registration_complete.html:13
+msgid "You have successfully filled out our registration form."
+msgstr ""
+
+#: webcdi/templates/django_registration/registration_complete.html:14
+msgid "Thank you for registering for Web-CDI. You can login."
+msgstr ""
+
+#: webcdi/templates/django_registration/registration_form.html:4
+#: webcdi/templates/webcdi/signup.html:4
+msgid "Registration"
+msgstr ""
+
+#: webcdi/templates/django_registration/registration_form.html:23
+#: webcdi/templates/webcdi/signup.html:35
+msgid "Register"
+msgstr ""
+
+#: webcdi/templates/registration/acceptance_email.txt:4
+#, python-format
+msgid "Your registration at %(site_name)s was accepted by the Web-CDI Team."
+msgstr ""
+
+#: webcdi/templates/registration/acceptance_email.txt:6
+msgid "Your registration is complete.  Please click the link below to login"
+msgstr ""
+
+#: webcdi/templates/registration/acceptance_email.txt:10
+#, python-format
+msgid "The activation link above will be expired in %(expiration_days)s days."
+msgstr ""
+
+#: webcdi/templates/registration/activation_form.html:4
+#: webcdi/templates/registration/activation_form.html:6
+msgid "Activate your account"
+msgstr ""
+
+#: webcdi/templates/registration/activation_form.html:12
+msgid "Please fill the password to complete account activation"
+msgstr ""
+
+#: webcdi/templates/registration/activation_form.html:25
+msgid "Activate"
+msgstr ""
+
+#: webcdi/templates/registration/login.html:14
+msgid "Sign in"
+msgstr ""
+
+#: webcdi/templates/registration/login.html:15
+msgid "Researcher and clinician access"
+msgstr ""
+
+#: webcdi/templates/registration/login.html:32
+#: webcdi/templates/registration/password_reset_complete.html:11
+msgid "Log in"
+msgstr ""
+
+#: webcdi/templates/registration/logout.html:4
+#: webcdi/templates/registration/logout.html:6
+msgid "Logged out"
+msgstr ""
+
+#: webcdi/templates/registration/logout.html:10
+msgid "You are logged out."
+msgstr ""
+
+#: webcdi/templates/registration/password_change_done.html:7
+msgid "Password change"
+msgstr ""
+
+#: webcdi/templates/registration/password_change_done.html:15
+msgid "Your password was changed."
+msgstr ""
+
+#: webcdi/templates/registration/password_change_form.html:13
+msgid ""
+"Please enter your old password, for security's sake, and then enter your new"
+" password twice so we can verify you typed it in correctly."
+msgstr ""
+
+#: webcdi/templates/registration/password_change_form.html:24
+#: webcdi/templates/registration/password_reset_confirm.html:35
+msgid "Change my password"
+msgstr ""
+
+#: webcdi/templates/registration/password_reset_complete.html:4
+#: webcdi/templates/registration/password_reset_complete.html:9
+msgid "Password reset"
+msgstr ""
+
+#: webcdi/templates/registration/password_reset_complete.html:10
+msgid "Your password has been set.  You may go ahead and log in now."
+msgstr ""
+
+#: webcdi/templates/registration/password_reset_confirm.html:15
+msgid ""
+"Please enter your new password twice so we can verify you typed it in "
+"correctly."
+msgstr ""
+
+#: webcdi/templates/registration/password_reset_confirm.html:43
+msgid ""
+"The password reset link was invalid, possibly because it has already been "
+"used.  Please request a new password reset."
+msgstr ""
+
+#: webcdi/templates/registration/password_reset_done.html:14
+msgid ""
+"We emailed you instructions for setting your password. If an account exists "
+"with the email you entered, you should receive them shortly."
+msgstr ""
+
+#: webcdi/templates/registration/password_reset_done.html:16
+msgid ""
+"If you do not receive an email, please make sure you entered the address you"
+" registered with and check your spam folder."
+msgstr ""
+
+#: webcdi/templates/registration/password_reset_email.html:2
+#, python-format
+msgid ""
+"You received this email because you requested a password reset for your user"
+" account at %(site_name)s."
+msgstr ""
+
+#: webcdi/templates/registration/password_reset_email.html:4
+msgid "Please go to the following page and choose a new password:"
+msgstr ""
+
+#: webcdi/templates/registration/password_reset_email.html:8
+msgid "Your username, in case you have forgotten:"
+msgstr ""
+
+#: webcdi/templates/registration/password_reset_email.html:10
+msgid "Thank you for using Web-CDI!"
+msgstr ""
+
+#: webcdi/templates/registration/password_reset_email.html:12
+#, python-format
+msgid "The %(site_name)s team"
+msgstr ""
+
+#: webcdi/templates/registration/password_reset_form.html:21
+msgid ""
+"Forgotten your password? Enter your email address below and we will email "
+"instructions for setting a new one."
+msgstr ""
+
+#: webcdi/templates/registration/password_reset_form.html:33
+msgid "Reset"
+msgstr ""
