@@ -6,6 +6,8 @@ instrument:
   min_age: 8
   max_age: 16
   script: latin
+  demographics:
+  - Turkish_Split.json
 sources:
 - path: Web-CDI Updates 2026/Ready to go/Turkish/TİGE 1 FORMU - 14 SAYFA.pdf
   drive_id: TODO
@@ -28,10 +30,11 @@ decisions:
 - 'Item names (export column headers): words are the Turkish word in ASCII (ç→c, ğ→g,
   ı→i, ö→o, ş→s, ü→u); other items are <section>_NN. Not final until reviewed: names
   cannot change once data is collected.'
+- 'Scoring follows English WG; section F (Yerine kullanma) is scored on its own as "Substitution" and is not in the gesture totals, which stay comparable with English.'
+- 'Background questionnaire: Turkish_Split.json is English_Split.json with the same questions and answer options, translated (2026-12-11 decision: content unchanged for now, so it keeps US dollars, pounds/ounces, zip code and the NIH ethnicity questions). Studies that opt out of demographics get Turkish_no_demographics.json. Question labels and interface text come from webcdi/locale/tr; that translation is a draft awaiting review by a Turkish speaker.'
 todo:
 - Gloss and uni_lemma from Wordbank (needs a Redivis sign-in for wordbankr)
-- second, independent reading of the page images (pipeline step 3) and its comparison
-- interface language and background questionnaire (STATUS.md)
+- Turkish speaker review of the background questionnaire and interface translation (webcdi/locale/tr/LC_MESSAGES/django.po, cdi_forms strings)
 - put in a better permissions message in the manifest.yaml (e.g. who granted, when, how etc.)
 status: extracted
 review: []

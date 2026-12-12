@@ -6,6 +6,8 @@ instrument:
   min_age: 16
   max_age: 36
   script: latin
+  demographics:
+  - Turkish_Split.json
 sources:
 - path: Web-CDI Updates 2026/Ready to go/Turkish/TİGE 2 FORMU - 18 SAYFA.pdf
   drive_id: TODO
@@ -36,12 +38,12 @@ decisions:
 - 'Item names (export column headers): words are the Turkish word in ASCII (ç→c, ğ→g,
   ı→i, ö→o, ş→s, ü→u); other items are <section>_NN. Not final until reviewed: names
   cannot change once data is collected.'
+- 'Scoring follows English WS; section C (suffix use) is scored on its own as "Suffix Use" and is not in "Combining".'
+- 'Background questionnaire: Turkish_Split.json is English_Split.json with the same questions and answer options, translated (2026-12-11 decision: content unchanged for now, so it keeps US dollars, pounds/ounces, zip code and the NIH ethnicity questions). Studies that opt out of demographics get Turkish_no_demographics.json. Question labels and interface text come from webcdi/locale/tr; that translation is a draft awaiting review by a Turkish speaker.'
 todo:
 - Turkish speaker to reword the interviewer-facing text in Part II E-G for parents
-- add the "simple; complex; neither" choice set to webcdi/cdi_form_csv/choice_options.csv
 - Gloss and uni_lemma from Wordbank (needs a Redivis sign-in for wordbankr)
-- second, independent reading of the page images (pipeline step 3) and its comparison
-- interface language and background questionnaire (STATUS.md)
+- Turkish speaker review of the background questionnaire and interface translation (webcdi/locale/tr/LC_MESSAGES/django.po, cdi_forms strings)
 - put in a better permissions message in the manifest.yaml (e.g. who granted, when, how etc.)
 status: extracted
 review: []
