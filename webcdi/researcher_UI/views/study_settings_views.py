@@ -14,6 +14,12 @@ from researcher_UI.utils import raw_gift_code_fun
 logger = logging.getLogger("debug")
 
 
+def instrument_ages(instruments):
+    """{instrument pk: [min_age, max_age]}, the ages each form was designed
+    for; study_form.html starts the age slider there and shows the range"""
+    return {i.pk: [i.min_age, i.max_age] for i in instruments}
+
+
 class UpdateStudyView(LoginRequiredMixin, ReseacherOwnsStudyMixin, UpdateView):
     model = Study
     template_name = "researcher_UI/study_form.html"
@@ -30,6 +36,7 @@ class UpdateStudyView(LoginRequiredMixin, ReseacherOwnsStudyMixin, UpdateView):
         context["min_age"] = age_range.lower
         context["max_age"] = age_range.upper
         context["study_obj"] = self.object
+        context["instrument_ages"] = instrument_ages([self.object.instrument])
         context["n_admins"] = self.object.administration_set.filter(
             is_active=True
         ).count()
@@ -108,6 +115,9 @@ class AddStudy(LoginRequiredMixin, CreateView):
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         context["researcher"] = self.request.user
+        context["instrument_ages"] = instrument_ages(
+            context["form"].fields["instrument"].queryset
+        )
         return context
 
     

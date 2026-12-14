@@ -21,8 +21,30 @@
           <div class="modal-body">
             {% load crispy_forms_tags %}
             {% crispy form %}
+            {{ instrument_ages|json_script:"instrument-ages" }}
 
             <script>
+            // the ages each instrument was designed for, {pk: [min, max]}
+            var INSTRUMENT_AGES = JSON.parse(document.getElementById('instrument-ages').textContent);
+
+            function designed_ages() {
+                var ages = INSTRUMENT_AGES[$('#id_instrument').val()];
+                var keys = Object.keys(INSTRUMENT_AGES);
+                // group settings: the one instrument the group already has
+                if ( !ages && keys.length == 1 ) { ages = INSTRUMENT_AGES[keys[0]]; }
+                return ages;
+            }
+
+            function show_designed_ages() {
+                var ages = designed_ages();
+                $('#age_note').remove();
+                if ( ages ) {
+                    $('#slider_div').before(
+                        "<p id='age_note' class='wcdi-muted' style='margin: 0 2%; font-size: 0.9em;'>" +
+                        "This form was designed for children " + ages[0] + "&ndash;" + ages[1] +
+                        " months old. Keep that in mind if you change the age range.</p>");
+                }
+            }
 
             $( function() {
               $( "#div_id_age_range div" ).prepend( "<div id='slider_div' style='margin: 2%;' ></div><span id='min'></span><span id='max'></span>" );
@@ -73,6 +95,7 @@
                 offset: "0, 10"
               });
 
+              show_designed_ages();
               if ( no_ages && $('#id_instrument').val() ) {
                 set_default_ages();
               } else if ( no_ages ) {
@@ -83,57 +106,16 @@
             } );
 
             function set_default_ages() {
-                var current_instrument = $('#id_instrument').val();
                 $('#age_hint').remove();
+                show_designed_ages();
+                var ages = designed_ages();
+                if ( !ages ) { return; }
                 $('#slider_div').slider('enable');
-
-                if ( current_instrument.indexOf('WS') > -1 | current_instrument.indexOf('L2') > -1 ) {
-                  $('#slider_div').slider('values', 0, 16);
-                  $('#slider_div').slider('values', 1, 30);
-
-                  $('#min').html( 16 );
-                  $('#max').html( 30 );
-
-                  $( "#id_age_range_0" ).val( '16' );
-                  $( "#id_age_range_1" ).val( '30' );
-
-                } else if ( current_instrument.indexOf('WG') > -1 | current_instrument.indexOf('L1') > -1) {
-                  $('#slider_div').slider('values', 0, 8);
-                  $('#slider_div').slider('values', 1, 18);     
-
-                  $('#min').html( 8 );
-                  $('#max').html( 18 ); 
-
-                  $( "#id_age_range_0" ).val( '8' );
-                  $( "#id_age_range_1" ).val( '18' );                      
-                } else if ( current_instrument.indexOf('CDI3R') > -1 ) {
-                  $('#slider_div').slider('values', 0, 30);
-                  $('#slider_div').slider('values', 1, 48);     
-
-                  $('#min').html( 30 );
-                  $('#max').html( 48 ); 
-
-                  $( "#id_age_range_0" ).val( '30' );
-                  $( "#id_age_range_1" ).val( '48' ); 
-                } else if ( current_instrument.indexOf('CDI3') > -1 ) {
-                  $('#slider_div').slider('values', 0, 30);
-                  $('#slider_div').slider('values', 1, 37);     
-
-                  $('#min').html( 30 );
-                  $('#max').html( 37 ); 
-
-                  $( "#id_age_range_0" ).val( '30' );
-                  $( "#id_age_range_1" ).val( '37' ); 
-                } else if ( current_instrument.indexOf('CAT') > -1 ) {
-                  $('#slider_div').slider('values', 0, 12);
-                  $('#slider_div').slider('values', 1, 36);     
-
-                  $('#min').html( 12 );
-                  $('#max').html( 36 ); 
-
-                  $( "#id_age_range_0" ).val( '12' );
-                  $( "#id_age_range_1" ).val( '36' ); 
-                }
+                $('#slider_div').slider('values', [ ages[0], ages[1] ]);
+                $('#min').html( ages[0] );
+                $('#max').html( ages[1] );
+                $( "#id_age_range_0" ).val( ages[0] );
+                $( "#id_age_range_1" ).val( ages[1] );
             }
             $('#id_instrument').on('change', set_default_ages);
 
