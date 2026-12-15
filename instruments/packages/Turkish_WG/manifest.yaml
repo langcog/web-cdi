@@ -1,7 +1,7 @@
 instrument:
   language: Turkish
   form: WG
-  verbose_name: Turkish-Sözcükler-ve-Jestler
+  verbose_name: Turkish Sözcükler ve Jestler
   family: Turkish Long
   min_age: 8
   max_age: 16

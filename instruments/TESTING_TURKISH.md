@@ -1,9 +1,9 @@
 # Testing the Turkish forms locally
 
 How to run the `add-instrument/turkish` branch of Web-CDI on your own computer
-and try the Turkish forms: **Turkish-Sözcükler-ve-Jestler** (TİGE-I, the
+and try the Turkish forms: **Turkish Sözcükler ve Jestler** (TİGE-I, the
 counterpart of Words and Gestures, 8–16 months) and
-**Turkish-Sözcükler-ve-Dilbilgisi** (TİGE-II, the counterpart of Words and
+**Turkish Sözcükler ve Dilbilgisi** (TİGE-II, the counterpart of Words and
 Sentences, 16–36 months). The branch isn't on the live site or staging yet.
 
 ## Steps
