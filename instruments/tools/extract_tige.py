@@ -108,12 +108,14 @@ SECTIONS = {
                      widget="radiobutton"),
                 dict(kind="single", type="combine", cat="combine", choices=NYSO,
                      pages=(13, 13), start="B. ÇOCUĞUNUZ BİRDEN", end="C. ÇOCUĞUNUZ",
-                     widget="radiobutton", name="combine", header_is_question=True),
-                dict(kind="single", type="combine", cat="combine", choices=NYSO,
+                     widget="radiobutton", name="combine"),
+                dict(kind="single", type="suffix_use", cat="suffix_use", choices=NYSO,
                      pages=(13, 13), start="C. ÇOCUĞUNUZ", end="D. Çocuğunuzdan",
-                     name="suffix_use", header_is_question=True, scoring="suffix_use"),
+                     widget="radiobutton", name="suffix_use",
+                     scoring="suffix_use"),
                 dict(kind="textbox", type="combination_examples", cat="combination_examples", scoring=["combination_example1", "combination_example2", "combination_example3"],
-                     pages=(13, 13), start="D. Çocuğunuzdan", end="Eğer yukarıdaki", n=3),
+                     pages=(13, 13), start="D. Çocuğunuzdan", end="Eğer yukarıdaki", n=3,
+                     titled=True),
                 dict(kind="skip", pages=(13, 13), start="Eğer yukarıdaki", end=None,
                      why="stopping rule, dropped (2026-10-09)"),
                 dict(kind="rows", type="word_form", cat="word_forms_nouns", scoring="word_forms_nouns_1", choices="produces",
@@ -326,13 +328,15 @@ def parse_single(pdf, spec):
     head, lines = slice_lines(pdf, spec)
     m = SECTION.match(head["text"])
     body = [l["text"] for l in lines if not is_answer_labels(l["text"])]
-    text = join(([head["text"]] if spec.get("header_is_question") else []) + body)
+    text = join(body)  # the header is the section title, so it is not repeated here
     return head, "", [(f"p{head['page']} {m.group(1) if m else ''}", text)]
 
 
 def parse_textbox(pdf, spec):
     head, lines = slice_lines(pdf, spec)
-    text = join([head["text"]] + [l["text"] for l in lines if not re.match(r"^\d\.\s*$", l["text"])])
+    # titled: the lettered header becomes the section title; drop the numbered answer lines
+    body = [l["text"] for l in lines if not re.match(r"^\d\.\s*_*\s*$", l["text"])]
+    text = join(body if spec.get("titled") else [head["text"]] + body)
     return head, text, [(f"p{head['page']}", "") for _ in range(spec["n"])]
 
 
@@ -341,7 +345,8 @@ def parse_rows(pdf, spec):
     intro, items = [], []
     for l in lines:
         if l["bubble"] and "-" in l["text"]:
-            items.append((f"p{l['page']} row{len(items) + 1}", l["text"]))
+            # one table row: keep the cells apart, as in the printed table
+            items.append((f"p{l['page']} row{len(items) + 1}", " · ".join(l["text"].split())))
         elif not items and not re.fullmatch(r"(\w+\s?){2,4}", l["text"]) or "." in l["text"]:
             intro.append(l["text"])
     return head, join(intro), items
@@ -445,7 +450,8 @@ def extract(package):
                 if spec["kind"] == "textbox":
                     t["type"] = "textbox"
                 if spec["kind"] == "textbox":
-                    section = {"id": spec["cat"], "title": "", "text": intro or ""}
+                    section = {"id": spec["cat"], "title": header_title(head) if spec.get("titled") else "",
+                               "text": intro or ""}
                 elif SECTION.match(head["text"]):
                     section = {"id": spec["cat"], "title": header_title(head), "text": intro}
                 else:  # starts mid-section at an instruction paragraph: no title of its own

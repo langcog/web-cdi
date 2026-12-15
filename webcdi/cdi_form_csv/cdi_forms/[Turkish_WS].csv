@@ -726,28 +726,28 @@ item_724,word_endings_08,ending,word_endings,not yet; sometimes; often,"Sahip ol
 item_725,word_endings_09,ending,word_endings,not yet; sometimes; often,"Çocuğunuz bir şeyi birisine vermekten bahsederken (örneğin, yediği elmasından “babaya”, “anneye” vermek istediğini belirtmek için) “-e”, “-a” takısını kullanmaya başladı mı?",,,word_endings_1
 item_726,word_endings_10,ending,word_endings,not yet; sometimes; often,"Çocuğunuz bir şeyin nerede olduğunu söylerken (örneğin, oyuncak ayısının “yatakta” ya da kalemin “masada” olduğunu belirtmek için) “-da” ekini kullanmaya başladı mı?",,,word_endings_1
 item_727,word_endings_11,ending,word_endings,not yet; sometimes; often,Çocuğunuz bir şeyi ona vermenizi istediği zaman (örneğin birlikte oynadığınız bir nesneyi “bebeği” “kalemi” istemek için) “-i” takısını kullanmaya başladı mı?,,,word_endings_1
-item_728,combine,combine,combine,not yet; sometimes; often,"B. ÇOCUĞUNUZ BİRDEN FAZLA SÖZCÜĞÜ AYNI CÜMLE İÇİNDE KULLANMAYA BAŞLADI MI? ÖRNEĞİN; “anne otur”, “baba gel”, “top at”, “su ver” gibi:",,,
-item_729,suffix_use,combine,combine,not yet; sometimes; often,"C. ÇOCUĞUNUZ SÖZCÜKLERE EK TAKMAYA BAŞLADI MI? ÖRNEĞİN; “bu-nu/bu-na”, “düş-tü/düş-üyor” gibi:",,,suffix_use
+item_728,combine,combine,combine,not yet; sometimes; often,"ÖRNEĞİN; “anne otur”, “baba gel”, “top at”, “su ver” gibi:",,,
+item_729,suffix_use,suffix_use,suffix_use,not yet; sometimes; often,"ÖRNEĞİN; “bu-nu/bu-na”, “düş-tü/düş-üyor” gibi:",,,suffix_use
 item_730,combination_examples_01,combination_examples,combination_examples,,,,,combination_example1
 item_731,combination_examples_02,combination_examples,combination_examples,,,,,combination_example2
 item_732,combination_examples_03,combination_examples,combination_examples,,,,,combination_example3
-item_733,word_forms_nouns_01,word_form,word_forms_nouns,produces,baba-dan masa-dan ev-den araba-dan,,,word_forms_nouns_1
-item_734,word_forms_nouns_02,word_form,word_forms_nouns,produces,baba-yla masa-yla ev-le araba-yla,,,word_forms_nouns_1
-item_735,word_forms_nouns_03,word_form,word_forms_nouns,produces,baba-nın masa-nın ev-in araba-nın,,,word_forms_nouns_1
-item_736,word_forms_nouns_04,word_form,word_forms_nouns,produces,baba-lar masa-lar ev-ler araba-lar,,,word_forms_nouns_1
-item_737,word_forms_verbs_01,word_form,word_forms_verbs,produces,gel-sene aç-sana ver-sene,,,word_forms_verbs_1
-item_738,word_forms_verbs_02,word_form,word_forms_verbs,produces,gel-elim aç-alım ver-elim,,,word_forms_verbs_1
-item_739,word_forms_verbs_03,word_form,word_forms_verbs,produces,gel-sin aç-sın ver-sin,,,word_forms_verbs_1
-item_740,word_forms_verbs_04,word_form,word_forms_verbs,produces,gel-miş-ti aç-mış-tı ver-miş-ti,,,word_forms_verbs_1
-item_741,word_forms_verbs_05,word_form,word_forms_verbs,produces,gel-iyor-muş aç-ıyor-muş ver-iyor-muş,,,word_forms_verbs_1
-item_742,word_forms_verbs_06,word_form,word_forms_verbs,produces,gel-se aç-sa ver-se,,,word_forms_verbs_1
-item_743,word_forms_verbs_2_01,word_form,word_forms_verbs_2,produces,gel-ebil-ir aç-abil-ir ver-ebil-ir,,,word_forms_verbs_1
-item_744,word_forms_verbs_2_02,word_form,word_forms_verbs_2,produces,gel-meli aç-malı ver-meli,,,word_forms_verbs_1
-item_745,word_forms_verbs_2_03,word_form,word_forms_verbs_2,produces,gel-me-di aç-ma-dı ver-me-di,,,word_forms_verbs_1
-item_746,word_forms_verbs_2_04,word_form,word_forms_verbs_2,produces,gel-e-me-di aç-a-ma-dı ver-e-me-di,,,word_forms_verbs_1
-item_747,word_forms_verbs_3_01,word_form,word_forms_verbs_3,produces,iç-il-ir aç-ıl-ır yap-ıl-ır,,,word_forms_verbs_1
-item_748,word_forms_verbs_3_02,word_form,word_forms_verbs_3,produces,iç-il-mez aç-ıl-maz yap-ıl-maz,,,word_forms_verbs_1
-item_749,word_forms_verbs_3_03,word_form,word_forms_verbs_3,produces,iç-ir aç-tır yap-tır,,,word_forms_verbs_1
+item_733,word_forms_nouns_01,word_form,word_forms_nouns,produces,baba-dan · masa-dan · ev-den · araba-dan,,,word_forms_nouns_1
+item_734,word_forms_nouns_02,word_form,word_forms_nouns,produces,baba-yla · masa-yla · ev-le · araba-yla,,,word_forms_nouns_1
+item_735,word_forms_nouns_03,word_form,word_forms_nouns,produces,baba-nın · masa-nın · ev-in · araba-nın,,,word_forms_nouns_1
+item_736,word_forms_nouns_04,word_form,word_forms_nouns,produces,baba-lar · masa-lar · ev-ler · araba-lar,,,word_forms_nouns_1
+item_737,word_forms_verbs_01,word_form,word_forms_verbs,produces,gel-sene · aç-sana · ver-sene,,,word_forms_verbs_1
+item_738,word_forms_verbs_02,word_form,word_forms_verbs,produces,gel-elim · aç-alım · ver-elim,,,word_forms_verbs_1
+item_739,word_forms_verbs_03,word_form,word_forms_verbs,produces,gel-sin · aç-sın · ver-sin,,,word_forms_verbs_1
+item_740,word_forms_verbs_04,word_form,word_forms_verbs,produces,gel-miş-ti · aç-mış-tı · ver-miş-ti,,,word_forms_verbs_1
+item_741,word_forms_verbs_05,word_form,word_forms_verbs,produces,gel-iyor-muş · aç-ıyor-muş · ver-iyor-muş,,,word_forms_verbs_1
+item_742,word_forms_verbs_06,word_form,word_forms_verbs,produces,gel-se · aç-sa · ver-se,,,word_forms_verbs_1
+item_743,word_forms_verbs_2_01,word_form,word_forms_verbs_2,produces,gel-ebil-ir · aç-abil-ir · ver-ebil-ir,,,word_forms_verbs_1
+item_744,word_forms_verbs_2_02,word_form,word_forms_verbs_2,produces,gel-meli · aç-malı · ver-meli,,,word_forms_verbs_1
+item_745,word_forms_verbs_2_03,word_form,word_forms_verbs_2,produces,gel-me-di · aç-ma-dı · ver-me-di,,,word_forms_verbs_1
+item_746,word_forms_verbs_2_04,word_form,word_forms_verbs_2,produces,gel-e-me-di · aç-a-ma-dı · ver-e-me-di,,,word_forms_verbs_1
+item_747,word_forms_verbs_3_01,word_form,word_forms_verbs_3,produces,iç-il-ir · aç-ıl-ır · yap-ıl-ır,,,word_forms_verbs_1
+item_748,word_forms_verbs_3_02,word_form,word_forms_verbs_3,produces,iç-il-mez · aç-ıl-maz · yap-ıl-maz,,,word_forms_verbs_1
+item_749,word_forms_verbs_3_03,word_form,word_forms_verbs_3,produces,iç-ir · aç-tır · yap-tır,,,word_forms_verbs_1
 item_750,complexity_01,complexity,complexity,simple; complex; neither,<b>Annesini ararken aşağıdakilerden hangisini söyler?</b><br />Anne\Anne nerde?\Hiçbirini demiyor,,,
 item_751,complexity_02,complexity,complexity,simple; complex; neither,<b>Bir yere gitmek istediği zaman aşağıdakilerden hangisini söyler?</b><br />Eve gidelim/Parka gidelim/Attaya gidelim\Eve gitmek istiyorum/Parka gitmek istiyorum/Attaya gitmek istiyorum\Hiçbirini demiyor,,,
 item_752,complexity_03,complexity,complexity,simple; complex; neither,"<b>İki şeyi bir arada istediğinde (örneğin hem süt hem bisküvi istediğinde) aşağıdakilerden hangisini söyler?</b><br />Bisküvi istiyorum, süt istiyorum/Bebek istiyorum, top istiyorum\Bisküvi ve süt istiyorum/Bebek ve top istiyorum.\Hiçbirini demiyor",,,
