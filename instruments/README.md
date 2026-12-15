@@ -56,8 +56,10 @@ Most steps run with `instruments/tools` as the working directory, e.g.
    missing / extra) for the reviewer.
 3. **Validate** — `tools/validate.py` (deterministic: schema, IDs, choice sets,
    meta.json consistency, duplicates, whitespace, Unicode normalization,
-   script). Cross-check counts and items against Wordbank where the
-   instrument exists there.
+   script). Where the instrument exists in Wordbank, `tools/wordbank_compare.py
+   <Package>` matches the vocabulary word by word and writes
+   `qa/wordbank_compare.csv` with Wordbank's gloss and uni_lemma (needs
+   REDIVIS_API_TOKEN in `~/.Renviron` or the shell; R doesn't read `.env`).
 4. **LLM QA** — `tools/qa_package.py <Package>` runs `qa_items.py` with both
    configured models and writes the union of flags to the package's
    `qa/item_flags.csv` (misspelling, wrong script, merged items, wrong
