@@ -1,10 +1,10 @@
 # Testing the Turkish forms locally
 
 How to run the `add-instrument/turkish` branch of Web-CDI on your own computer
-and try the Turkish forms: TİGE-I (Words and Gestures, 8–16 months) and
-TİGE-II (Turkish "Words and Grammar", the counterpart of Words and Sentences,
-16–36 months). The branch isn't on the live site
-or staging yet:
+and try the Turkish forms: **Turkish-Sözcükler-ve-Jestler** (TİGE-I, the
+counterpart of Words and Gestures, 8–16 months) and
+**Turkish-Sözcükler-ve-Dilbilgisi** (TİGE-II, the counterpart of Words and
+Sentences, 16–36 months). The branch isn't on the live site or staging yet.
 
 ## Steps
 
@@ -46,5 +46,3 @@ work on this branch yet.
 - In the "other languages" list, the names in brackets are in English.
 - The background questionnaire keeps the English content (US dollars,
   pounds/ounces, zip code, ethnicity) until the team decides on local versions.
-- Each sentence-complexity question also shows its options once as raw text
-  under the question. Dutch shows the same thing on the live site.
