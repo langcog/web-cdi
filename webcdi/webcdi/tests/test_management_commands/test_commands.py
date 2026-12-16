@@ -13,7 +13,7 @@ class CommandsTestCase(TestCase):
         call_command("01_populate_instrument_family", *args, **opts)
 
         families = InstrumentFamily.objects.all()
-        self.assertEqual(len(families), 14)
+        self.assertEqual(len(families), 15)
 
     def test_populate_instrument(self):
         args = []
@@ -22,7 +22,7 @@ class CommandsTestCase(TestCase):
         call_command("02_populate_instrument", *args, **opts)
 
         instruments = Instrument.objects.all()
-        self.assertEqual(len(instruments), 29)
+        self.assertEqual(len(instruments), 33)
 
     def test_every_instrument_in_the_json_gets_a_family(self):
         call_command("01_populate_instrument_family")
@@ -63,11 +63,11 @@ class CommandsTestCase(TestCase):
         call_command("03_populate_scoring", *args, **opts)
 
         scores = InstrumentScore.objects.all()
-        self.assertEqual(len(scores), 201)
+        self.assertEqual(len(scores), 261)
 
         # re-running updates in place (instrument + title are unique, #675)
         call_command("03_populate_scoring", *args, **opts)
-        self.assertEqual(InstrumentScore.objects.count(), 201)
+        self.assertEqual(InstrumentScore.objects.count(), 261)
 
     def test_populate_benchmark(self):
         args = []
@@ -112,7 +112,7 @@ class CommandsTestCase(TestCase):
         call_command("06_populate_items", *args, **opts)
 
         items = Instrument_Forms.objects.all()
-        self.assertEqual(len(items), 10967)
+        self.assertEqual(len(items), 13851)
 
     def test_reload_restores_changed_items_and_benchmarks(self):
         # #685: the bulk loaders must leave the same rows as update_or_create

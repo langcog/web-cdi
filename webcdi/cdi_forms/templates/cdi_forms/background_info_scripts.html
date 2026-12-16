@@ -121,6 +121,9 @@
     if ("{{ language_code }}" == 'fr-ca') {
         language_code = "fr"
     }
+    if ("{{ language_code }}" == 'sr-latn') {
+        language_code = "sr-latin"
+    }
     
     var datepicker_options = {
         ignoreReadonly: true,

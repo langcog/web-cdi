@@ -49,6 +49,9 @@
 	},{
 		"name": "English CDI3R",
 		"chargeable": 0
+	},
+	{
+		"name": "Serbian Long",
+		"chargeable": 0
 	}
-
 ]

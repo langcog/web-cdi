@@ -477,6 +477,7 @@ LANGUAGES = [
     ("he", _("Hebrew")),
     ("ko", _("Korean")),
     ("ja", _("Japanese")),
+    ("sr-latn", _("Serbian")),
 ]
 
 # this is used to find the right choices etc for a language
@@ -491,6 +492,9 @@ LANGUAGE_DICT = {
     "Korean": "ko",
     "Argentine Spanish": "es_ar",
     "Japanese": "ja",
+    # both dialects share one interface language (Serbian, Latin script)
+    "Serbian Ekavian": "sr_latn",
+    "Serbian Ijekavian": "sr_latn",
 }
 
 LANGUAGE_TO_COUNTRY_DICT = {
