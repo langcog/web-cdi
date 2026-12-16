@@ -1,0 +1,80 @@
+instrument:
+  language: Serbian Ekavian
+  form: WS
+  verbose_name: Serbian (Ekavian) CDI II
+  family: Serbian Long
+  min_age: 16
+  max_age: 30
+  script: latin
+  demographics: []
+sources:
+- path: Web-CDI Updates 2026/Ready to go/Serbian (Ekavian)/CDI II Serbian PILOT 6A
+    Ekavian 100515_FINAL.pdf
+  drive_id: 1cY6mFzJn3zF2e9LRUZY1WyWI2emjpy72
+  role: form (PDF with text layer)
+  sha256: 5db364ae2245bab88104880b1e5ae02d75ea862dd6fef1d7f0f2246d971f7caa
+- path: Web-CDI Updates 2026/Ready to go/Serbian (Ekavian)/Andjelkovic et al 17 Empirically
+    based solutions for adaptation of CDI.pdf
+  drive_id: 1TgagnD_oqFhKKJaf5I9Zl0g79_8b6vU9
+  role: adaptation paper; Table 3 gives the per-category vocabulary counts the extractor
+    checks
+  sha256: c60a4784eee9c24a2063f755c9fe166936450fd895a9546d3d1d30719ca61b9e
+- path: Web-CDI Updates 2026/Ready to go/Serbian (Ekavian)/Andjelkovic et al 23 Parents
+    perspective in the evaluation of parent report inventory.pdf
+  drive_id: 1SQL2UL49wWDlVb7X3Ct1RAAcc8A3KgZi
+  role: adaptation paper (parent focus groups and the revised version)
+  sha256: 85e1041fe898e8efafcd7277dc2db8548150bf4e073c25529cb059e5db4a58be
+provenance: Procena razvoja komunikacije kod dece starosti 16-30 meseci za srpski
+  jezik (reči i rečenice), Ekavian version (cover "Probna verzija 6A, Maj 2015"; final
+  per the 2026-10-09 decision); Anđelković, Ševa, Savić, Tutnjević. Extracted from
+  the PDF's text layer by tools/extract_serbian.py.
+permissions: 'Covered: 2026-12-03 decision (Virginia, Mike, Cherrie) says all forms
+  gave permission as long as content is not changed. To confirm for both Serbian dialect
+  versions.'
+citation: TODO
+norms: null
+decisions:
+- The cover says "Probna verzija" (pilot version); the forms are final (2026-10-09).
+  Age range 16-30 months as printed on the cover.
+- 'Not extracted: p1 cover, p18 the paper background questionnaire (the background
+  form is decided separately), p19 pilot feedback questions ("which part was hardest..."),
+  p20 thank-you note.'
+- Vocabulary categories keep the printed numbering and order; tables continued on
+  a new page are read down each column across the page break, as printed. Category
+  13 includes its printed subgroups (communication phrases, daily routines, games).
+- Category 14 opens with a table of 7 verbs, each shown with a situation and the child's
+  typical utterance. Each item is "verb (utterance)", the same shape as the verbs
+  that follow ("verb (forms)"); the situation is kept in the note column.
+- Starred words (baka*, mama*, džamija*) keep the star; the footnote asking parents
+  to write in their family's word is in the category's text. There is no write-in
+  box, and the blank rows at the end of each table are not on the web form.
+- Comma spacing is normalised (" ," and ",x" become ", ") for display.
+- Part II (grammar) follows the printed sections, none of which has an English counterpart.
+  Questions answered JOŠ NE / PONEKAD / ČESTO use "not yet; sometimes; often"; their
+  printed numbers and letters (i., a., 1.) are dropped. The checklists in part II
+  (plural words, pronouns, pronoun forms, prepositions, helping and negative verbs)
+  answer "produces", and are item types of their own (the 2017 paper counts them as
+  vocabulary; whether Words Produced includes them is a scoring decision). Helping
+  verbs are "forms (example)". The form prints 9 helping and negative verbs; the
+  2017 paper's 12 describes an earlier version (all other counts match its Table 3).
+- The two pronoun questions (a/b) and the 14 complexity items (2 to 5 printed answers
+  each) are "<b>question</b><br />answer\answer..." with the choice set (a)...(f),
+  the format the app reads for pronoun_usage and complexity items; the printed letters
+  are dropped.
+- Section 8 (three longest sentences) is three text boxes, as in English WS. The write-in
+  lines of section 7, "other typical sentences" (p17) and "other comments" are one
+  text box each.
+- 'Item names (export column headers): words are the Ekavian word in ASCII (č,ć→c,
+  ž→z, š→s, đ→dj), first variant only; other items are <category>_NN. Ijekavian items
+  take the name of the Ekavian item in the same position so both dialects line up.
+  Not final until reviewed: names cannot change once data is collected.'
+corrections:
+- source_ref: 'p5 #8 c3 r12'
+  from: torba, tašna, tobica
+  to: torba, tašna, torbica
+  reason: printed typo; torbica is the diminutive of torba (the Ijekavian form prints torbica)
+todo:
+- citation, permission details
+- background questionnaire and interface language (see STATUS.md questions)
+status: extracted
+review: []

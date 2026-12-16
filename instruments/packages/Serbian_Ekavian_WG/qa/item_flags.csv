@@ -1,0 +1,2 @@
+itemID,source_ref,definition,issue,confidence,models,explanation,suggested_fix
+item_357,p8 #13 c1 r12,igrati (se) (igra /se),misspelling,high,gemini-3.1-pro-preview,The slash in '(igra /se)' appears to be a typographical error. It should likely be a space or parentheses.,igrati (se) (igra se)

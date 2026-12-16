@@ -1,0 +1,69 @@
+instrument:
+  language: Serbian Ijekavian
+  form: WG
+  verbose_name: Serbian (Ijekavian) CDI I
+  family: Serbian Long
+  min_age: 8
+  max_age: 18
+  script: latin
+  demographics: []
+sources:
+- path: Web-CDI Updates 2026/Ready to go/Serbian (Ijekavian)/CDI I Serbian PILOT 6B Ijekavian 100515
+    lektorisan_FINAL.pdf
+  drive_id: 1SQT2m-r5810Y39B16MdULUnDgC38N5vl
+  role: form (PDF with text layer)
+  sha256: 69ee566b954a359432bb413ca5766c7b60d1aa5176e23d02cb41d4b02dd42e22
+- path: Web-CDI Updates 2026/Ready to go/Serbian (Ekavian)/Andjelkovic et al 17 Empirically based
+    solutions for adaptation of CDI.pdf
+  drive_id: 1TgagnD_oqFhKKJaf5I9Zl0g79_8b6vU9
+  role: adaptation paper; Table 2 gives the per-category vocabulary counts the extractor checks
+  sha256: c60a4784eee9c24a2063f755c9fe166936450fd895a9546d3d1d30719ca61b9e
+- path: Web-CDI Updates 2026/Ready to go/Serbian (Ekavian)/Andjelkovic et al 23 Parents perspective
+    in the evaluation of parent report inventory.pdf
+  drive_id: 1SQL2UL49wWDlVb7X3Ct1RAAcc8A3KgZi
+  role: adaptation paper (parent focus groups and the revised version)
+  sha256: 85e1041fe898e8efafcd7277dc2db8548150bf4e073c25529cb059e5db4a58be
+provenance: Procena razvoja komunikacije kod dece starosti 8-18 meseci za srpski jezik (reči i gestovi),
+  Ijekavian version (cover "Probna verzija 6B, Maj 2015"; final per the 2026-10-09 decision); Anđelković,
+  Ševa, Savić, Tutnjević. Extracted from the PDF's text layer by tools/extract_serbian.py.
+permissions: 'Covered: 2026-12-03 decision (Virginia, Mike, Cherrie) says all forms gave permission
+  as long as content is not changed. To confirm for both Serbian dialect versions.'
+citation: TODO
+norms: null
+decisions:
+- The cover says "Probna verzija" (pilot version); the forms are final (2026-10-09). Age range 8-18
+  months as printed on the cover.
+- 'Not extracted: p1 cover, p14 the paper background questionnaire (the background form is decided
+  separately), p15 pilot feedback questions ("which part was hardest..."), p16 thank-you note.'
+- Vocabulary categories keep the printed numbering and order. Category 20 (prepositions) is its own
+  category; English folds prepositions into locations. Category 12 includes its three printed subgroups
+  (communication phrases, daily routines, games).
+- Category 13 opens with a table of 7 verbs, each shown with a situation and the child's typical
+  utterance. Each item is "verb (utterance)", the same shape as the verbs that follow ("verb (forms)");
+  the situation is kept in the note column.
+- Starred words (baka*, mama*, polni organ*) keep the star; the footnote asking parents to write
+  in their family's word is in the category's text. There is no write-in box, and the blank rows
+  at the end of each table are not on the web form.
+- Comma spacing is normalised (" ," and ",x" become ", ") for display.
+- Gestures A and B print NE / PONEKAD / ČESTO; they use the app's "not yet; sometimes; often" set
+  for scoring parity with English. Its Serbian labels are set at publish time.
+- Section B of part II (POJAVA REČI UZ GEST, word with gesture) has no English counterpart; it is
+  scored on its own (gestures_word) and is not in the gesture totals.
+- 'Item names (export column headers): words are the Ekavian word in ASCII (č,ć→c, ž→z, š→s, đ→dj),
+  first variant only; other items are <category>_NN. Ijekavian items take the name of the Ekavian
+  item in the same position so both dialects line up. Not final until reviewed: names cannot change
+  once data is collected.'
+corrections:
+- source_ref: 'p6 #12 c3 r3'
+  from: S pavanje! Krevet!
+  to: Spavanje! Krevet!
+  reason: text layer splits the word (letter spacing); the page shows Spavanje
+- source_ref: 'p6 #12 c3 r1'
+  from: Ručak!Jedem! Gladan(a)!
+  to: Ručak! Jedem! Gladan(a)!
+  reason: missing space in the printed form (the Ekavian form has it)
+todo:
+- citation, permission details
+- background questionnaire and interface language (see STATUS.md questions)
+status: extracted
+review: []

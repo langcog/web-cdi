@@ -1,0 +1,4 @@
+itemID,source_ref,definition,issue,confidence,models,explanation,suggested_fix
+item_331,p6 #12 c3 r1,Ručak!Jedem! Gladan(a)!,misspelling,high,gemini-3.1-pro-preview,There is a missing space between 'Ručak!' and 'Jedem!'.,Ručak! Jedem! Gladan(a)!
+item_337,p7 #12 c1 r2,Gdje? Gde je! Ba! (igra skrivanja),misspelling,high,gemini-3.1-pro-preview,The Ekavian form 'Gde' is used instead of the expected Ijekavian form 'Gdje' (which is used right before it).,Gdje? Gdje je! Ba! (igra skrivanja)
+item_376,p8 #13 c2 r8,pjevati (peva),misspelling,high,gemini-3.1-pro-preview,The Ekavian form 'peva' is used in the parentheses instead of the expected Ijekavian form 'pjeva' (matching the infinitive 'pjevati').,pjevati (pjeva)

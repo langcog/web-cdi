@@ -1,0 +1,595 @@
+page,status,itemID,items_csv,image_reading,similarity,model
+2,differs,item_13,Hoćeš da se provozaš?,Hoćeš da se prvozaš?,0.98,gemini-3.8-flash
+7,missing,item_339,pasti (Pade! Pao! Palo!),,,gemini-3.8-flash
+7,missing,item_340,baciti (Baci! Bacio!),,,gemini-3.8-flash
+7,missing,item_341,bježati (Bježi!),,,gemini-3.8-flash
+7,missing,item_342,dati (Daj! Daj mi! Dam!),,,gemini-3.8-flash
+7,missing,item_343,čitati (Čita! Čitaj!),,,gemini-3.8-flash
+7,missing,item_344,nemati (Nema!),,,gemini-3.8-flash
+7,missing,item_345,spavati (Spavam. Spavaj. Spava.),,,gemini-3.8-flash
+13,missing,item_586,"Dijete ponekad tokom igre koristi neki predmet umjesto nekog drugog tako što ga upotrijebi na nov način. Na primjer, kockicu prinosi na medina usta kao da je hrana, ili stavlja zdjelu na glavu kao da je kapa. Da li ste primijetili da Vaše dijete pravi takve zamjene?",,,gemini-3.8-flash
+7,extra,,,Dijete je primijetilo da je neki predmet ili neka osoba pala. pasti Pade! Pao! Palo!,,gemini-3.8-flash
+7,extra,,,Dijete je bacilo ili želi da baci loptu ili neki drugi predmet. baciti Baci! Bacio!,,gemini-3.8-flash
+7,extra,,,"Želi da se neko od prisutnih udalji, ili da ga ne sprečava da nešto uradi. bježati Bježi!",,gemini-3.8-flash
+7,extra,,,"Pruža ruku ka nekom predmetu, želi da ga dohvati. Želi da nešto nekome da. dati Daj! Daj mi! Dam!",,gemini-3.8-flash
+7,extra,,,Razgleda slikovnicu ili želi da mu neko čita. čitati Čita! Čitaj!,,gemini-3.8-flash
+7,extra,,,Pokazuje praznu kutiju u kojoj su prethodno stajale bombone. nemati Nema!,,gemini-3.8-flash
+7,extra,,,Spušta glavu na jastuk kao da spava. Namješta lutku u krevetac i pokriva je. spavati Spavam. Spavaj. Spava.,,gemini-3.8-flash
+13,extra,,,Da li ste primijetili da Vaše dijete pravi takve zamjene?,,gemini-3.8-flash
+2,agree,item_1,Reaguje kada ga dozivate po imenu (npr. okreće se i gleda u govornika),Reaguje kada ga dozivate po imenu (npr. okreće se i gleda u govornika),1.0,gemini-3.8-flash
+2,agree,item_2,"Reaguje na „ne, ne“ tako što bar na trenutak prekida započetu aktivnost.","Reaguje na „ne, ne“ tako što bar na trenutak prekida započetu aktivnost.",1.0,gemini-3.8-flash
+2,agree,item_3,Reaguje na „evo mame/tate“ tako što ih unaokolo traži pogledom.,Reaguje na „evo mame/tate“ tako što ih unaokolo traži pogledom.,1.0,gemini-3.8-flash
+2,agree,item_4,Jesi li gladan/gladna?,Jesi li gladan/gladna?,1.0,gemini-3.8-flash
+2,agree,item_5,Da li ti se spava? Vrijeme je za spavanje.,Da li ti se spava? Vrijeme je za spavanje.,1.0,gemini-3.8-flash
+2,agree,item_6,Pazi!,Pazi!,1.0,gemini-3.8-flash
+2,agree,item_7,Tiše! Psst!,Tiše! Psst!,1.0,gemini-3.8-flash
+2,agree,item_8,(Hajde) taši-taši!,(Hajde) taši-taši!,1.0,gemini-3.8-flash
+2,agree,item_9,Hajde da se presvučemo.,Hajde da se presvučemo.,1.0,gemini-3.8-flash
+2,agree,item_10,Dođi (ovamo).,Dođi (ovamo).,1.0,gemini-3.8-flash
+2,agree,item_11,Ko je došao?/ Eto tate/ Došao tata,Ko je došao?/ Eto tate/ Došao tata,1.0,gemini-3.8-flash
+2,agree,item_12,Idemo pa-pa/ Idemo u šetnju.,Idemo pa-pa/ Idemo u šetnju.,1.0,gemini-3.8-flash
+2,agree,item_14,Može li još? Ili Hoćeš još?,Može li još? Ili Hoćeš još?,1.0,gemini-3.8-flash
+2,agree,item_15,Ostavi to ili Ne diraj.,Ostavi to ili Ne diraj.,1.0,gemini-3.8-flash
+2,agree,item_16,(Hajde) ustani.,(Hajde) ustani.,1.0,gemini-3.8-flash
+2,agree,item_17,Daj to mami.,Daj to mami.,1.0,gemini-3.8-flash
+2,agree,item_18,Zagrli (me).,Zagrli (me).,1.0,gemini-3.8-flash
+2,agree,item_19,Poljubi (me)/Da te poljubim.,Poljubi (me)/Da te poljubim.,1.0,gemini-3.8-flash
+2,agree,item_20,Ti si dobar dječak/devojčica.,Ti si dobar dječak/devojčica.,1.0,gemini-3.8-flash
+2,agree,item_21,Budi miran/ Smiri se.,Budi miran/ Smiri se.,1.0,gemini-3.8-flash
+2,agree,item_22,Donesi loptu.,Donesi loptu.,1.0,gemini-3.8-flash
+2,agree,item_23,Bravo! Super!,Bravo! Super!,1.0,gemini-3.8-flash
+2,agree,item_24,Vidi ovo.,Vidi ovo.,1.0,gemini-3.8-flash
+2,agree,item_25,Zini.,Zini.,1.0,gemini-3.8-flash
+2,agree,item_26,Sjedi.,Sjedi.,1.0,gemini-3.8-flash
+2,agree,item_27,Pljuni to.,Pljuni to.,1.0,gemini-3.8-flash
+2,agree,item_28,Stani. Stop.,Stani. Stop.,1.0,gemini-3.8-flash
+2,agree,item_29,Gdje je av-av (ćuko)?,Gdje je av-av (ćuko)?,1.0,gemini-3.8-flash
+2,agree,item_30,Baci loptu.,Baci loptu.,1.0,gemini-3.8-flash
+2,agree,item_31,Nemoj.,Nemoj.,1.0,gemini-3.8-flash
+2,agree,item_32,"Neka djeca vole da ponavljaju „kao papagaji“ ono što su čuli, uključujući i nove riječi ili izraze. Na primjer, ako kažete Tata ide na posao, dijete ponavlja Ide posao. Koliko često Vaše dijete ponavlja riječi i izraze?","Neka djeca vole da ponavljaju „kao papagaji“ ono što su čuli, uključujući i nove riječi ili izraze. Na primjer, ako kažete Tata ide na posao, dijete ponavlja Ide posao. Koliko često Vaše dijete ponavlja riječi i izraze?",1.0,gemini-3.8-flash
+2,agree,item_33,"Neka djeca vole da imenuju pojedine predmete, kao da žele da pokažu da znaju njihove nazive (npr. lopta, cipela, maca, itd.). Koliko često Vaše dijete to radi? (čak i ako griješi u samom izgovoru ili imenovanju)","Neka djeca vole da imenuju pojedine predmete, kao da žele da pokažu da znaju njihove nazive (npr. lopta, cipela, maca, itd.). Koliko često Vaše dijete to radi? (čak i ako griješi u samom izgovoru ili imenovanju)",1.0,gemini-3.8-flash
+3,agree,item_34,"av-av (cuko, ćuko)","av-av (cuko, ćuko)",1.0,gemini-3.8-flash
+3,agree,item_35,bee-bee (ovca),bee-bee (ovca),1.0,gemini-3.8-flash
+3,agree,item_36,"bljak, fuj","bljak, fuj",1.0,gemini-3.8-flash
+3,agree,item_37,"brm-brm, bi-bi (auto)","brm-brm, bi-bi (auto)",1.0,gemini-3.8-flash
+3,agree,item_38,ćihu-ćihu (voz),ćihu-ćihu (voz),1.0,gemini-3.8-flash
+3,agree,item_39,"jao, joj","jao, joj",1.0,gemini-3.8-flash
+3,agree,item_40,kukuriku (pijetao),kukuriku (pijetao),1.0,gemini-3.8-flash
+3,agree,item_41,kokoda (kokoška),kokoda (kokoška),1.0,gemini-3.8-flash
+3,agree,item_42,"kva-kva, pa-pa (patka)","kva-kva, pa-pa (patka)",1.0,gemini-3.8-flash
+3,agree,item_43,mjau (mačka),mjau (mačka),1.0,gemini-3.8-flash
+3,agree,item_44,muu (krava),muu (krava),1.0,gemini-3.8-flash
+3,agree,item_45,"njam-njam, mljac-mljac","njam-njam, mljac-mljac",1.0,gemini-3.8-flash
+3,agree,item_46,opa!,opa!,1.0,gemini-3.8-flash
+3,agree,item_47,"pec-pec, žiš (vruće)","pec-pec, žiš (vruće)",1.0,gemini-3.8-flash
+3,agree,item_48,buba,buba,1.0,gemini-3.8-flash
+3,agree,item_49,bubamara,bubamara,1.0,gemini-3.8-flash
+3,agree,item_50,golub,golub,1.0,gemini-3.8-flash
+3,agree,item_51,"jelen, lane, bambi","jelen, lane, bambi",1.0,gemini-3.8-flash
+3,agree,item_52,jež,jež,1.0,gemini-3.8-flash
+3,agree,item_53,"kokoška, koka","kokoška, koka",1.0,gemini-3.8-flash
+3,agree,item_54,konj,konj,1.0,gemini-3.8-flash
+3,agree,item_55,kornjača,kornjača,1.0,gemini-3.8-flash
+3,agree,item_56,koza,koza,1.0,gemini-3.8-flash
+3,agree,item_57,krava,krava,1.0,gemini-3.8-flash
+3,agree,item_58,krokodil,krokodil,1.0,gemini-3.8-flash
+3,agree,item_59,lav,lav,1.0,gemini-3.8-flash
+3,agree,item_60,leptir,leptir,1.0,gemini-3.8-flash
+3,agree,item_61,"lisica, lija","lisica, lija",1.0,gemini-3.8-flash
+3,agree,item_62,"maca, mačka","maca, mačka",1.0,gemini-3.8-flash
+3,agree,item_63,magarac,magarac,1.0,gemini-3.8-flash
+3,agree,item_64,majmun,majmun,1.0,gemini-3.8-flash
+3,agree,item_65,"medo, medvjed","medo, medvjed",1.0,gemini-3.8-flash
+3,agree,item_66,miš,miš,1.0,gemini-3.8-flash
+3,agree,item_67,mrav,mrav,1.0,gemini-3.8-flash
+3,agree,item_68,ovca,ovca,1.0,gemini-3.8-flash
+3,agree,item_69,"pače, patka","pače, patka",1.0,gemini-3.8-flash
+3,agree,item_70,"pas, cuko, ćuko","pas, cuko, ćuko",1.0,gemini-3.8-flash
+3,agree,item_71,pijetao,pijetao,1.0,gemini-3.8-flash
+3,agree,item_72,"prase, gica, svinja","prase, gica, svinja",1.0,gemini-3.8-flash
+3,agree,item_73,ptica,ptica,1.0,gemini-3.8-flash
+3,agree,item_74,puž,puž,1.0,gemini-3.8-flash
+3,agree,item_75,slon,slon,1.0,gemini-3.8-flash
+3,agree,item_76,riba,riba,1.0,gemini-3.8-flash
+3,agree,item_77,tigar,tigar,1.0,gemini-3.8-flash
+3,agree,item_78,vuk,vuk,1.0,gemini-3.8-flash
+3,agree,item_79,žaba,žaba,1.0,gemini-3.8-flash
+3,agree,item_80,zebra,zebra,1.0,gemini-3.8-flash
+3,agree,item_81,"zeko, zec","zeko, zec",1.0,gemini-3.8-flash
+3,agree,item_82,žirafa,žirafa,1.0,gemini-3.8-flash
+3,agree,item_83,životinja,životinja,1.0,gemini-3.8-flash
+4,agree,item_84,"auto, kola","auto, kola",1.0,gemini-3.8-flash
+4,agree,item_85,"autobus, bus","autobus, bus",1.0,gemini-3.8-flash
+4,agree,item_86,avion,avion,1.0,gemini-3.8-flash
+4,agree,item_87,bicikl,bicikl,1.0,gemini-3.8-flash
+4,agree,item_88,brod,brod,1.0,gemini-3.8-flash
+4,agree,item_89,kamion,kamion,1.0,gemini-3.8-flash
+4,agree,item_90,kolica,kolica,1.0,gemini-3.8-flash
+4,agree,item_91,motor,motor,1.0,gemini-3.8-flash
+4,agree,item_92,voz,voz,1.0,gemini-3.8-flash
+4,agree,item_93,balon,balon,1.0,gemini-3.8-flash
+4,agree,item_94,bojice,bojice,1.0,gemini-3.8-flash
+4,agree,item_95,"crtani, crtić","crtani, crtić",1.0,gemini-3.8-flash
+4,agree,item_96,kantica,kantica,1.0,gemini-3.8-flash
+4,agree,item_97,"knjiga, slikovnica","knjiga, slikovnica",1.0,gemini-3.8-flash
+4,agree,item_98,"kocka, kockica","kocka, kockica",1.0,gemini-3.8-flash
+4,agree,item_99,"lopata, lopatica","lopata, lopatica",1.0,gemini-3.8-flash
+4,agree,item_100,lopta,lopta,1.0,gemini-3.8-flash
+4,agree,item_101,"lutka, beba","lutka, beba",1.0,gemini-3.8-flash
+4,agree,item_102,olovka,olovka,1.0,gemini-3.8-flash
+4,agree,item_103,papir,papir,1.0,gemini-3.8-flash
+4,agree,item_104,"pjesma, pjesmica","pjesma, pjesmica",1.0,gemini-3.8-flash
+4,agree,item_105,"priča, pričica","priča, pričica",1.0,gemini-3.8-flash
+4,agree,item_106,banana,banana,1.0,gemini-3.8-flash
+4,agree,item_107,bananica (čokoladna),bananica (čokoladna),1.0,gemini-3.8-flash
+4,agree,item_108,bombona,bombona,1.0,gemini-3.8-flash
+4,agree,item_109,čaj,čaj,1.0,gemini-3.8-flash
+4,agree,item_110,čokolada,čokolada,1.0,gemini-3.8-flash
+4,agree,item_111,čokolino,čokolino,1.0,gemini-3.8-flash
+4,agree,item_112,grašak,grašak,1.0,gemini-3.8-flash
+4,agree,item_113,"štapići, perece","štapići, perece",1.0,gemini-3.8-flash
+4,agree,item_114,griz,griz,1.0,gemini-3.8-flash
+4,agree,item_115,grožđe,grožđe,1.0,gemini-3.8-flash
+4,agree,item_116,"hljeb, kruh","hljeb, kruh",1.0,gemini-3.8-flash
+4,agree,item_117,jabuka,jabuka,1.0,gemini-3.8-flash
+4,agree,item_118,jagoda,jagoda,1.0,gemini-3.8-flash
+4,agree,item_119,jaje,jaje,1.0,gemini-3.8-flash
+4,agree,item_120,jelo,jelo,1.0,gemini-3.8-flash
+4,agree,item_121,jogurt,jogurt,1.0,gemini-3.8-flash
+4,agree,item_122,"pura, palenta","pura, palenta",1.0,gemini-3.8-flash
+4,agree,item_123,kafa,kafa,1.0,gemini-3.8-flash
+4,agree,item_124,"kašica, kaša","kašica, kaša",1.0,gemini-3.8-flash
+4,agree,item_125,keks,keks,1.0,gemini-3.8-flash
+4,agree,item_126,kifla,kifla,1.0,gemini-3.8-flash
+4,agree,item_127,kolač,kolač,1.0,gemini-3.8-flash
+4,agree,item_128,krompir,krompir,1.0,gemini-3.8-flash
+4,agree,item_129,kruška,kruška,1.0,gemini-3.8-flash
+4,agree,item_130,lubenica,lubenica,1.0,gemini-3.8-flash
+4,agree,item_131,med,med,1.0,gemini-3.8-flash
+4,agree,item_132,meso,meso,1.0,gemini-3.8-flash
+4,agree,item_133,mlijeko,mlijeko,1.0,gemini-3.8-flash
+4,agree,item_134,pahuljice,pahuljice,1.0,gemini-3.8-flash
+4,agree,item_135,pašteta,pašteta,1.0,gemini-3.8-flash
+4,agree,item_136,"pasulj, grah","pasulj, grah",1.0,gemini-3.8-flash
+4,agree,item_137,pavlaka,pavlaka,1.0,gemini-3.8-flash
+4,agree,item_138,pita,pita,1.0,gemini-3.8-flash
+4,agree,item_139,popara,popara,1.0,gemini-3.8-flash
+4,agree,item_140,"rezanci, makaroni, špageti","rezanci, makaroni, špageti",1.0,gemini-3.8-flash
+4,agree,item_141,ručak,ručak,1.0,gemini-3.8-flash
+4,agree,item_142,mrkva,mrkva,1.0,gemini-3.8-flash
+4,agree,item_143,šećer,šećer,1.0,gemini-3.8-flash
+4,agree,item_144,sir,sir,1.0,gemini-3.8-flash
+4,agree,item_145,sladoled,sladoled,1.0,gemini-3.8-flash
+4,agree,item_146,smoki,smoki,1.0,gemini-3.8-flash
+4,agree,item_147,so,so,1.0,gemini-3.8-flash
+4,agree,item_148,"sok, sokić","sok, sokić",1.0,gemini-3.8-flash
+4,agree,item_149,supa,supa,1.0,gemini-3.8-flash
+4,agree,item_150,sutlijaš,sutlijaš,1.0,gemini-3.8-flash
+4,agree,item_151,torta,torta,1.0,gemini-3.8-flash
+4,agree,item_152,"viršle, hrenovke","viršle, hrenovke",1.0,gemini-3.8-flash
+4,agree,item_153,voda,voda,1.0,gemini-3.8-flash
+4,agree,item_154,žvaka,žvaka,1.0,gemini-3.8-flash
+4,agree,item_155,cipela,cipela,1.0,gemini-3.8-flash
+4,agree,item_156,čarapa,čarapa,1.0,gemini-3.8-flash
+4,agree,item_157,čizme,čizme,1.0,gemini-3.8-flash
+4,agree,item_158,dugme,dugme,1.0,gemini-3.8-flash
+4,agree,item_159,džemper,džemper,1.0,gemini-3.8-flash
+4,agree,item_160,haljina,haljina,1.0,gemini-3.8-flash
+4,agree,item_161,jakna,jakna,1.0,gemini-3.8-flash
+4,agree,item_162,"gaće, gaćice","gaće, gaćice",1.0,gemini-3.8-flash
+4,agree,item_163,kapa,kapa,1.0,gemini-3.8-flash
+4,agree,item_164,kaput,kaput,1.0,gemini-3.8-flash
+4,agree,item_165,majica,majica,1.0,gemini-3.8-flash
+4,agree,item_166,"pantalone, hlače","pantalone, hlače",1.0,gemini-3.8-flash
+4,agree,item_167,"papuče, pape","papuče, pape",1.0,gemini-3.8-flash
+4,agree,item_168,patike,patike,1.0,gemini-3.8-flash
+4,agree,item_169,"pelena, pampers","pelena, pampers",1.0,gemini-3.8-flash
+4,agree,item_170,pidžama,pidžama,1.0,gemini-3.8-flash
+4,agree,item_171,"siperak, portikla","siperak, portikla",1.0,gemini-3.8-flash
+4,agree,item_172,šal,šal,1.0,gemini-3.8-flash
+4,agree,item_173,"šnala, šnalica","šnala, šnalica",1.0,gemini-3.8-flash
+4,agree,item_174,šorc,šorc,1.0,gemini-3.8-flash
+4,agree,item_175,suknja,suknja,1.0,gemini-3.8-flash
+5,agree,item_176,glava,glava,1.0,gemini-3.8-flash
+5,agree,item_177,guza,guza,1.0,gemini-3.8-flash
+5,agree,item_178,jezik,jezik,1.0,gemini-3.8-flash
+5,agree,item_179,koljeno,koljeno,1.0,gemini-3.8-flash
+5,agree,item_180,kosa,kosa,1.0,gemini-3.8-flash
+5,agree,item_181,lice,lice,1.0,gemini-3.8-flash
+5,agree,item_182,noga,noga,1.0,gemini-3.8-flash
+5,agree,item_183,nokti,nokti,1.0,gemini-3.8-flash
+5,agree,item_184,nos,nos,1.0,gemini-3.8-flash
+5,agree,item_185,obraz,obraz,1.0,gemini-3.8-flash
+5,agree,item_186,oko,oko,1.0,gemini-3.8-flash
+5,agree,item_187,palac,palac,1.0,gemini-3.8-flash
+5,agree,item_188,muški polni organ*,muški polni organ*,1.0,gemini-3.8-flash
+5,agree,item_189,prst,prst,1.0,gemini-3.8-flash
+5,agree,item_190,pupak,pupak,1.0,gemini-3.8-flash
+5,agree,item_191,ženski polni organ*,ženski polni organ*,1.0,gemini-3.8-flash
+5,agree,item_192,rep,rep,1.0,gemini-3.8-flash
+5,agree,item_193,ruka,ruka,1.0,gemini-3.8-flash
+5,agree,item_194,"stomak, stomačić, tiba","stomak, stomačić, tiba",1.0,gemini-3.8-flash
+5,agree,item_195,usta,usta,1.0,gemini-3.8-flash
+5,agree,item_196,uvo,uvo,1.0,gemini-3.8-flash
+5,agree,item_197,"zub, zubić","zub, zubić",1.0,gemini-3.8-flash
+5,agree,item_198,"fioka, ladica","fioka, ladica",1.0,gemini-3.8-flash
+5,agree,item_199,fotelja,fotelja,1.0,gemini-3.8-flash
+5,agree,item_200,frižider,frižider,1.0,gemini-3.8-flash
+5,agree,item_201,"hodnik, hol","hodnik, hol",1.0,gemini-3.8-flash
+5,agree,item_202,kada,kada,1.0,gemini-3.8-flash
+5,agree,item_203,krevet,krevet,1.0,gemini-3.8-flash
+5,agree,item_204,krevetac,krevetac,1.0,gemini-3.8-flash
+5,agree,item_205,"kuhinja, kujna","kuhinja, kujna",1.0,gemini-3.8-flash
+5,agree,item_206,kupatilo,kupatilo,1.0,gemini-3.8-flash
+5,agree,item_207,"lavabo, umivaonik","lavabo, umivaonik",1.0,gemini-3.8-flash
+5,agree,item_208,lift,lift,1.0,gemini-3.8-flash
+5,agree,item_209,luster,luster,1.0,gemini-3.8-flash
+5,agree,item_210,"ormar, plakar","ormar, plakar",1.0,gemini-3.8-flash
+5,agree,item_211,"peć, radijator","peć, radijator",1.0,gemini-3.8-flash
+5,agree,item_212,"pod, patos","pod, patos",1.0,gemini-3.8-flash
+5,agree,item_213,prozor,prozor,1.0,gemini-3.8-flash
+5,agree,item_214,soba,soba,1.0,gemini-3.8-flash
+5,agree,item_215,šporet,šporet,1.0,gemini-3.8-flash
+5,agree,item_216,stepenice,stepenice,1.0,gemini-3.8-flash
+5,agree,item_217,sto,sto,1.0,gemini-3.8-flash
+5,agree,item_218,stolica,stolica,1.0,gemini-3.8-flash
+5,agree,item_219,"televizor, TV","televizor, TV",1.0,gemini-3.8-flash
+5,agree,item_220,tepih,tepih,1.0,gemini-3.8-flash
+5,agree,item_221,vrata,vrata,1.0,gemini-3.8-flash
+5,agree,item_222,"cucla, duda, cuca","cucla, duda, cuca",1.0,gemini-3.8-flash
+5,agree,item_223,čaša,čaša,1.0,gemini-3.8-flash
+5,agree,item_224,čekić,čekić,1.0,gemini-3.8-flash
+5,agree,item_225,"činija, posuda, zdjela","činija, posuda, zdjela",1.0,gemini-3.8-flash
+5,agree,item_226,daljinski,daljinski,1.0,gemini-3.8-flash
+5,agree,item_227,"dubak, hodalica, šetalica","dubak, hodalica, šetalica",1.0,gemini-3.8-flash
+5,agree,item_228,flašica (za bebe),flašica (za bebe),1.0,gemini-3.8-flash
+5,agree,item_229,"flaša, boca","flaša, boca",1.0,gemini-3.8-flash
+5,agree,item_230,jastuk,jastuk,1.0,gemini-3.8-flash
+5,agree,item_231,jelka,jelka,1.0,gemini-3.8-flash
+5,agree,item_232,kanta,kanta,1.0,gemini-3.8-flash
+5,agree,item_233,kašika,kašika,1.0,gemini-3.8-flash
+5,agree,item_234,kesa,kesa,1.0,gemini-3.8-flash
+5,agree,item_235,kišobran,kišobran,1.0,gemini-3.8-flash
+5,agree,item_236,ključ,ključ,1.0,gemini-3.8-flash
+5,agree,item_237,"kompjuter, računar","kompjuter, računar",1.0,gemini-3.8-flash
+5,agree,item_238,korpa,korpa,1.0,gemini-3.8-flash
+5,agree,item_239,krema,krema,1.0,gemini-3.8-flash
+5,agree,item_240,krpa,krpa,1.0,gemini-3.8-flash
+5,agree,item_241,kutija,kutija,1.0,gemini-3.8-flash
+5,agree,item_242,"makaze, makazice","makaze, makazice",1.0,gemini-3.8-flash
+5,agree,item_243,maramica,maramica,1.0,gemini-3.8-flash
+5,agree,item_244,naočale,naočale,1.0,gemini-3.8-flash
+5,agree,item_245,nož,nož,1.0,gemini-3.8-flash
+5,agree,item_246,"noša, tuta","noša, tuta",1.0,gemini-3.8-flash
+5,agree,item_247,"ogradica, vrtić","ogradica, vrtić",1.0,gemini-3.8-flash
+5,agree,item_248,poklopac,poklopac,1.0,gemini-3.8-flash
+5,agree,item_249,sapun,sapun,1.0,gemini-3.8-flash
+5,agree,item_250,sat,sat,1.0,gemini-3.8-flash
+5,agree,item_251,šerpa,šerpa,1.0,gemini-3.8-flash
+5,agree,item_252,sijalica,sijalica,1.0,gemini-3.8-flash
+5,agree,item_253,"slamka, slamčica","slamka, slamčica",1.0,gemini-3.8-flash
+5,agree,item_254,slika,slika,1.0,gemini-3.8-flash
+5,agree,item_255,"smeće, đubre","smeće, đubre",1.0,gemini-3.8-flash
+5,agree,item_256,šolja,šolja,1.0,gemini-3.8-flash
+5,agree,item_257,"svijeća, svjećica","svijeća, svjećica",1.0,gemini-3.8-flash
+5,agree,item_258,svjetlo,svjetlo,1.0,gemini-3.8-flash
+5,agree,item_259,tablet,tablet,1.0,gemini-3.8-flash
+5,agree,item_260,"tanjir, tanjirić","tanjir, tanjirić",1.0,gemini-3.8-flash
+5,agree,item_261,"telefon, mobilni","telefon, mobilni",1.0,gemini-3.8-flash
+5,agree,item_262,"torba, tašna","torba, tašna",1.0,gemini-3.8-flash
+5,agree,item_263,viljuška,viljuška,1.0,gemini-3.8-flash
+6,agree,item_264,bašta,bašta,1.0,gemini-3.8-flash
+6,agree,item_265,cvijeće,cvijeće,1.0,gemini-3.8-flash
+6,agree,item_266,dvorište,dvorište,1.0,gemini-3.8-flash
+6,agree,item_267,drvo,drvo,1.0,gemini-3.8-flash
+6,agree,item_268,igraonica,igraonica,1.0,gemini-3.8-flash
+6,agree,item_269,kamen,kamen,1.0,gemini-3.8-flash
+6,agree,item_270,kiša,kiša,1.0,gemini-3.8-flash
+6,agree,item_271,krov,krov,1.0,gemini-3.8-flash
+6,agree,item_272,kuća,kuća,1.0,gemini-3.8-flash
+6,agree,item_273,livada,livada,1.0,gemini-3.8-flash
+6,agree,item_274,list,list,1.0,gemini-3.8-flash
+6,agree,item_275,mjesec,mjesec,1.0,gemini-3.8-flash
+6,agree,item_276,mjesto,mjesto,1.0,gemini-3.8-flash
+6,agree,item_277,more,more,1.0,gemini-3.8-flash
+6,agree,item_278,most,most,1.0,gemini-3.8-flash
+6,agree,item_279,oblak,oblak,1.0,gemini-3.8-flash
+6,agree,item_280,ograda,ograda,1.0,gemini-3.8-flash
+6,agree,item_281,park,park,1.0,gemini-3.8-flash
+6,agree,item_282,pijesak,pijesak,1.0,gemini-3.8-flash
+6,agree,item_283,posao,posao,1.0,gemini-3.8-flash
+6,agree,item_284,"prodavnica, radnja","prodavnica, radnja",1.0,gemini-3.8-flash
+6,agree,item_285,"put, ulica, cesta","put, ulica, cesta",1.0,gemini-3.8-flash
+6,agree,item_286,rođendan,rođendan,1.0,gemini-3.8-flash
+6,agree,item_287,rupa,rupa,1.0,gemini-3.8-flash
+6,agree,item_288,snijeg,snijeg,1.0,gemini-3.8-flash
+6,agree,item_289,štap,štap,1.0,gemini-3.8-flash
+6,agree,item_290,šuma,šuma,1.0,gemini-3.8-flash
+6,agree,item_291,sunce,sunce,1.0,gemini-3.8-flash
+6,agree,item_292,točak,točak,1.0,gemini-3.8-flash
+6,agree,item_293,trava,trava,1.0,gemini-3.8-flash
+6,agree,item_294,"vrtić, školica, škola","vrtić, školica, škola",1.0,gemini-3.8-flash
+6,agree,item_295,zvijezda,zvijezda,1.0,gemini-3.8-flash
+6,agree,item_296,"baba, baka*","baba, baka*",1.0,gemini-3.8-flash
+6,agree,item_297,beba,beba,1.0,gemini-3.8-flash
+6,agree,item_298,"brat, bato, braco","brat, bato, braco",1.0,gemini-3.8-flash
+6,agree,item_299,"čovjek, čiko","čovjek, čiko",1.0,gemini-3.8-flash
+6,agree,item_300,"dječak, bato","dječak, bato",1.0,gemini-3.8-flash
+6,agree,item_301,deda*,deda*,1.0,gemini-3.8-flash
+6,agree,item_302,"dijete, djeca","dijete, djeca",1.0,gemini-3.8-flash
+6,agree,item_303,"djevojčica, seka, curica","djevojčica, seka, curica",1.0,gemini-3.8-flash
+6,agree,item_304,"doktor, ljekar","doktor, ljekar",1.0,gemini-3.8-flash
+6,agree,item_305,"drug, drugarica","drug, drugarica",1.0,gemini-3.8-flash
+6,agree,item_306,gost,gost,1.0,gemini-3.8-flash
+6,agree,item_307,"kum, kuma","kum, kuma",1.0,gemini-3.8-flash
+6,agree,item_308,mama*,mama*,1.0,gemini-3.8-flash
+6,agree,item_309,"sestra, seka","sestra, seka",1.0,gemini-3.8-flash
+6,agree,item_310,tata*,tata*,1.0,gemini-3.8-flash
+6,agree,item_311,"tetka, teta","tetka, teta",1.0,gemini-3.8-flash
+6,agree,item_312,"ujak, stric, tetak","ujak, stric, tetak",1.0,gemini-3.8-flash
+6,agree,item_313,"vaspitačica, teta","vaspitačica, teta",1.0,gemini-3.8-flash
+6,agree,item_314,"vještica, baba-roga","vještica, baba-roga",1.0,gemini-3.8-flash
+6,agree,item_315,"žena, teta","žena, teta",1.0,gemini-3.8-flash
+6,agree,item_316,Da!,Da!,1.0,gemini-3.8-flash
+6,agree,item_317,Pa-pa!,Pa-pa!,1.0,gemini-3.8-flash
+6,agree,item_318,Hvala!,Hvala!,1.0,gemini-3.8-flash
+6,agree,item_319,Laku noć!,Laku noć!,1.0,gemini-3.8-flash
+6,agree,item_320,Zdravo! Ćao!,Zdravo! Ćao!,1.0,gemini-3.8-flash
+6,agree,item_321,(H)ajde!,(H)ajde!,1.0,gemini-3.8-flash
+6,agree,item_322,Ne!,Ne!,1.0,gemini-3.8-flash
+6,agree,item_323,Bravo! Super!,Bravo! Super!,1.0,gemini-3.8-flash
+6,agree,item_324,Halo! (na telefonu),Halo! (na telefonu),1.0,gemini-3.8-flash
+6,agree,item_325,Izvoli!,Izvoli!,1.0,gemini-3.8-flash
+6,agree,item_326,Nazdravlje! Pis maco!,Nazdravlje! Pis maco!,1.0,gemini-3.8-flash
+6,agree,item_327,Molim (te)!,Molim (te)!,1.0,gemini-3.8-flash
+6,agree,item_328,Pst!,Pst!,1.0,gemini-3.8-flash
+6,agree,item_329,Gotovo!,Gotovo!,1.0,gemini-3.8-flash
+6,agree,item_330,Čekaj!,Čekaj!,1.0,gemini-3.8-flash
+6,agree,item_331,Ručak!Jedem! Gladan(a)!,Ručak!Jedem! Gladan(a)!,1.0,gemini-3.8-flash
+6,agree,item_332,Kupanje! Kupam!,Kupanje! Kupam!,1.0,gemini-3.8-flash
+6,agree,item_333,Spavanje! Krevet!,Spavanje! Krevet!,1.0,gemini-3.8-flash
+6,agree,item_334,Napolje! U šetnju!,Napolje! U šetnju!,1.0,gemini-3.8-flash
+6,agree,item_335,Kupimo! U radnju!,Kupimo! U radnju!,1.0,gemini-3.8-flash
+7,agree,item_336,Taši-taši tanana!,Taši-taši tanana!,1.0,gemini-3.8-flash
+7,agree,item_337,Gdje? Gde je! Ba! (igra skrivanja),Gdje? Gde je! Ba! (igra skrivanja),1.0,gemini-3.8-flash
+7,agree,item_338,Điha-điha!,Điha-điha!,1.0,gemini-3.8-flash
+8,agree,item_346,"bojati se, plašiti se (boji, plaši)","bojati se, plašiti se (boji, plaši)",1.0,gemini-3.8-flash
+8,agree,item_347,"brati, ubrati (bere, ubrao)","brati, ubrati (bere, ubrao)",1.0,gemini-3.8-flash
+8,agree,item_348,brisati (briše),brisati (briše),1.0,gemini-3.8-flash
+8,agree,item_349,crtati (crta),crtati (crta),1.0,gemini-3.8-flash
+8,agree,item_350,"čekati (čeka, čekaj)","čekati (čeka, čekaj)",1.0,gemini-3.8-flash
+8,agree,item_351,"dirati (dira, ne diraj)","dirati (dira, ne diraj)",1.0,gemini-3.8-flash
+8,agree,item_352,"doći (dođi, dođe)","doći (dođi, dođe)",1.0,gemini-3.8-flash
+8,agree,item_353,donijeti (donese),donijeti (donese),1.0,gemini-3.8-flash
+8,agree,item_354,"gledati (gleda, gledaj)","gledati (gleda, gledaj)",1.0,gemini-3.8-flash
+8,agree,item_355,hodati (hoda),hodati (hoda),1.0,gemini-3.8-flash
+8,agree,item_356,"ići (ide, idem)","ići (ide, idem)",1.0,gemini-3.8-flash
+8,agree,item_357,igrati (se) (igra (se)),igrati (se) (igra (se)),1.0,gemini-3.8-flash
+8,agree,item_358,imati (ima),imati (ima),1.0,gemini-3.8-flash
+8,agree,item_359,"izaći (izađi, izađe)","izaći (izađi, izađe)",1.0,gemini-3.8-flash
+8,agree,item_360,jesti (jede),jesti (jede),1.0,gemini-3.8-flash
+8,agree,item_361,kakiti (kaki),kakiti (kaki),1.0,gemini-3.8-flash
+8,agree,item_362,"kazati, reći, pričati (kaže, rek’o, priča)","kazati, reći, pričati (kaže, rek'o, priča)",1.0,gemini-3.8-flash
+8,agree,item_363,kucati (kuca),kucati (kuca),1.0,gemini-3.8-flash
+8,agree,item_364,kupati (kupa),kupati (kupa),1.0,gemini-3.8-flash
+8,agree,item_365,kupiti (kupi),kupiti (kupi),1.0,gemini-3.8-flash
+8,agree,item_366,"leći, ležati (lezi, leži, legne)","leći, ležati (lezi, leži, legne)",1.0,gemini-3.8-flash
+8,agree,item_367,ljuljati se (ljulja),ljuljati se (ljulja),1.0,gemini-3.8-flash
+8,agree,item_368,"ljubiti, poljubiti (ljubi)","ljubiti, poljubiti (ljubi)",1.0,gemini-3.8-flash
+8,agree,item_369,maziti (mazi),maziti (mazi),1.0,gemini-3.8-flash
+8,agree,item_370,"naći (nađi, naš’o)","naći (nađi, naš'o)",1.0,gemini-3.8-flash
+8,agree,item_371,nositi (nosi),nositi (nosi),1.0,gemini-3.8-flash
+8,agree,item_372,odnijeti (odnese),odnijeti (odnese),1.0,gemini-3.8-flash
+8,agree,item_373,ostaviti (ostavi),ostaviti (ostavi),1.0,gemini-3.8-flash
+8,agree,item_374,otvoriti (otvori),otvoriti (otvori),1.0,gemini-3.8-flash
+8,agree,item_375,paziti (pazi),paziti (pazi),1.0,gemini-3.8-flash
+8,agree,item_376,pjevati (peva),pjevati (peva),1.0,gemini-3.8-flash
+8,agree,item_377,"pisati (piše, pisao)","pisati (piše, pisao)",1.0,gemini-3.8-flash
+8,agree,item_378,piškiti (piški),piškiti (piški),1.0,gemini-3.8-flash
+8,agree,item_379,"piti, popiti (pije, popio)","piti, popiti (pije, popio)",1.0,gemini-3.8-flash
+8,agree,item_380,pokazati (pokaži),pokazati (pokaži),1.0,gemini-3.8-flash
+8,agree,item_381,"popeti se (popne, popni)","popeti se (popne, popni)",1.0,gemini-3.8-flash
+8,agree,item_382,popraviti (popravi),popraviti (popravi),1.0,gemini-3.8-flash
+8,agree,item_383,prati (pere),prati (pere),1.0,gemini-3.8-flash
+8,agree,item_384,"prosuti (prospe, pros’o)","prosuti (prospe, pros'o)",1.0,gemini-3.8-flash
+8,agree,item_385,raditi (radi),raditi (radi),1.0,gemini-3.8-flash
+8,agree,item_386,ručati (ruča),ručati (ruča),1.0,gemini-3.8-flash
+8,agree,item_387,"sjediti (sjedi, sjede)","sjediti (sjedi, sjede)",1.0,gemini-3.8-flash
+8,agree,item_388,"sipati (sipa, sipaj)","sipati (sipa, sipaj)",1.0,gemini-3.8-flash
+8,agree,item_389,"sići (siđe, siđi)","sići (siđe, siđi)",1.0,gemini-3.8-flash
+8,agree,item_390,"sisati, sikiti (sisa, siki)","sisati, sikiti (sisa, siki)",1.0,gemini-3.8-flash
+8,agree,item_391,"skakati, skočiti (skoči)","skakati, skočiti (skoči)",1.0,gemini-3.8-flash
+8,agree,item_392,"skinuti (skine, skini)","skinuti (skine, skini)",1.0,gemini-3.8-flash
+8,agree,item_393,stati (stani),stati (stani),1.0,gemini-3.8-flash
+8,agree,item_394,staviti (stavi),staviti (stavi),1.0,gemini-3.8-flash
+8,agree,item_395,šetati (se) (šeta),šetati (se) (šeta),1.0,gemini-3.8-flash
+8,agree,item_396,tražiti (traži),tražiti (traži),1.0,gemini-3.8-flash
+8,agree,item_397,trčati (trči),trčati (trči),1.0,gemini-3.8-flash
+8,agree,item_398,"ući (uđi, uđe)","ući (uđi, uđe)",1.0,gemini-3.8-flash
+8,agree,item_399,udariti (udari),udariti (udari),1.0,gemini-3.8-flash
+8,agree,item_400,ustati (ustani),ustati (ustani),1.0,gemini-3.8-flash
+8,agree,item_401,"uzeti (uzmi, uzme)","uzeti (uzmi, uzme)",1.0,gemini-3.8-flash
+8,agree,item_402,vidjeti (vidi),vidjeti (vidi),1.0,gemini-3.8-flash
+8,agree,item_403,voljeti (voli),voljeti (voli),1.0,gemini-3.8-flash
+8,agree,item_404,voziti (vozi),voziti (vozi),1.0,gemini-3.8-flash
+8,agree,item_405,"vući (vuče, vuk’o)","vući (vuče, vuk'o)",1.0,gemini-3.8-flash
+8,agree,item_406,zatvoriti (zatvori),zatvoriti (zatvori),1.0,gemini-3.8-flash
+8,agree,item_407,"znati (zna, znam)","znati (zna, znam)",1.0,gemini-3.8-flash
+9,agree,item_408,bijel,bijel,1.0,gemini-3.8-flash
+9,agree,item_409,bolestan,bolestan,1.0,gemini-3.8-flash
+9,agree,item_410,bos,bos,1.0,gemini-3.8-flash
+9,agree,item_411,"brz, brzo","brz, brzo",1.0,gemini-3.8-flash
+9,agree,item_412,"čist, čisto","čist, čisto",1.0,gemini-3.8-flash
+9,agree,item_413,crven,crven,1.0,gemini-3.8-flash
+9,agree,item_414,"dobar, dobro","dobar, dobro",1.0,gemini-3.8-flash
+9,agree,item_415,drag,drag,1.0,gemini-3.8-flash
+9,agree,item_416,"fin, fino","fin, fino",1.0,gemini-3.8-flash
+9,agree,item_417,gladan,gladan,1.0,gemini-3.8-flash
+9,agree,item_418,go,go,1.0,gemini-3.8-flash
+9,agree,item_419,"hladan, hladno","hladan, hladno",1.0,gemini-3.8-flash
+9,agree,item_420,"jak, jako","jak, jako",1.0,gemini-3.8-flash
+9,agree,item_421,lijep,lijep,1.0,gemini-3.8-flash
+9,agree,item_422,ljut,ljut,1.0,gemini-3.8-flash
+9,agree,item_423,loš,loš,1.0,gemini-3.8-flash
+9,agree,item_424,mali,mali,1.0,gemini-3.8-flash
+9,agree,item_425,"mekan, mek","mekan, mek",1.0,gemini-3.8-flash
+9,agree,item_426,miran,miran,1.0,gemini-3.8-flash
+9,agree,item_427,mokar,mokar,1.0,gemini-3.8-flash
+9,agree,item_428,mrak,mrak,1.0,gemini-3.8-flash
+9,agree,item_429,"nevaljao, bezobrazan, zločest","nevaljao, bezobrazan, zločest",1.0,gemini-3.8-flash
+9,agree,item_430,ovako,ovako,1.0,gemini-3.8-flash
+9,agree,item_431,plav,plav,1.0,gemini-3.8-flash
+9,agree,item_432,"pokvaren (ne radi, slomljen)","pokvaren (ne radi, slomljen)",1.0,gemini-3.8-flash
+9,agree,item_433,polako,polako,1.0,gemini-3.8-flash
+9,agree,item_434,prazan,prazan,1.0,gemini-3.8-flash
+9,agree,item_435,prljav,prljav,1.0,gemini-3.8-flash
+9,agree,item_436,ružan,ružan,1.0,gemini-3.8-flash
+9,agree,item_437,sladak,sladak,1.0,gemini-3.8-flash
+9,agree,item_438,smiješan,smiješan,1.0,gemini-3.8-flash
+9,agree,item_439,srećan,srećan,1.0,gemini-3.8-flash
+9,agree,item_440,star,star,1.0,gemini-3.8-flash
+9,agree,item_441,strašan,strašan,1.0,gemini-3.8-flash
+9,agree,item_442,suv,suv,1.0,gemini-3.8-flash
+9,agree,item_443,tako,tako,1.0,gemini-3.8-flash
+9,agree,item_444,teško,teško,1.0,gemini-3.8-flash
+9,agree,item_445,"topao, toplo","topao, toplo",1.0,gemini-3.8-flash
+9,agree,item_446,tužan,tužan,1.0,gemini-3.8-flash
+9,agree,item_447,umoran,umoran,1.0,gemini-3.8-flash
+9,agree,item_448,veliki,veliki,1.0,gemini-3.8-flash
+9,agree,item_449,"vruće, vruć","vruće, vruć",1.0,gemini-3.8-flash
+9,agree,item_450,žedan,žedan,1.0,gemini-3.8-flash
+9,agree,item_451,zima,zima,1.0,gemini-3.8-flash
+9,agree,item_452,"znojav, oznojen","znojav, oznojen",1.0,gemini-3.8-flash
+9,agree,item_453,daleko,daleko,1.0,gemini-3.8-flash
+9,agree,item_454,dolje,dolje,1.0,gemini-3.8-flash
+9,agree,item_455,gore,gore,1.0,gemini-3.8-flash
+9,agree,item_456,"napolje, vani","napolje, vani",1.0,gemini-3.8-flash
+9,agree,item_457,okolo,okolo,1.0,gemini-3.8-flash
+9,agree,item_458,ovdje,ovdje,1.0,gemini-3.8-flash
+9,agree,item_459,tamo,tamo,1.0,gemini-3.8-flash
+9,agree,item_460,tu,tu,1.0,gemini-3.8-flash
+9,agree,item_461,unutra,unutra,1.0,gemini-3.8-flash
+9,agree,item_462,dan,dan,1.0,gemini-3.8-flash
+9,agree,item_463,"poslije, kasnije","poslije, kasnije",1.0,gemini-3.8-flash
+9,agree,item_464,ujutro,ujutro,1.0,gemini-3.8-flash
+9,agree,item_465,noć,noć,1.0,gemini-3.8-flash
+9,agree,item_466,sad,sad,1.0,gemini-3.8-flash
+9,agree,item_467,danas,danas,1.0,gemini-3.8-flash
+9,agree,item_468,sutra,sutra,1.0,gemini-3.8-flash
+9,agree,item_469,večeras,večeras,1.0,gemini-3.8-flash
+9,agree,item_470,"opet, ponovo","opet, ponovo",1.0,gemini-3.8-flash
+9,agree,item_471,juče,juče,1.0,gemini-3.8-flash
+9,agree,item_472,odmah,odmah,1.0,gemini-3.8-flash
+9,agree,item_473,nikad,nikad,1.0,gemini-3.8-flash
+9,agree,item_474,"svi, sve","svi, sve",1.0,gemini-3.8-flash
+9,agree,item_475,još,još,1.0,gemini-3.8-flash
+9,agree,item_476,nema,nema,1.0,gemini-3.8-flash
+9,agree,item_477,ništa,ništa,1.0,gemini-3.8-flash
+9,agree,item_478,isto,isto,1.0,gemini-3.8-flash
+9,agree,item_479,malo,malo,1.0,gemini-3.8-flash
+9,agree,item_480,jedan,jedan,1.0,gemini-3.8-flash
+9,agree,item_481,"puno, mnogo","puno, mnogo",1.0,gemini-3.8-flash
+9,agree,item_482,dosta,dosta,1.0,gemini-3.8-flash
+9,agree,item_483,više,više,1.0,gemini-3.8-flash
+10,agree,item_484,ja,ja,1.0,gemini-3.8-flash
+10,agree,item_485,ti,ti,1.0,gemini-3.8-flash
+10,agree,item_486,to,to,1.0,gemini-3.8-flash
+10,agree,item_487,"on, ona","on, ona",1.0,gemini-3.8-flash
+10,agree,item_488,ovo,ovo,1.0,gemini-3.8-flash
+10,agree,item_489,ono,ono,1.0,gemini-3.8-flash
+10,agree,item_490,mene (me),mene (me),1.0,gemini-3.8-flash
+10,agree,item_491,meni (mi),meni (mi),1.0,gemini-3.8-flash
+10,agree,item_492,tebe (te),tebe (te),1.0,gemini-3.8-flash
+10,agree,item_493,tebi (ti),tebi (ti),1.0,gemini-3.8-flash
+10,agree,item_494,"moj, moja, moje","moj, moja, moje",1.0,gemini-3.8-flash
+10,agree,item_495,"tvoj, tvoja, tvoje","tvoj, tvoja, tvoje",1.0,gemini-3.8-flash
+10,agree,item_496,"njen, njegov","njen, njegov",1.0,gemini-3.8-flash
+10,agree,item_497,"drugi, drugo","drugi, drugo",1.0,gemini-3.8-flash
+10,agree,item_498,čiji,čiji,1.0,gemini-3.8-flash
+10,agree,item_499,gdje,gdje,1.0,gemini-3.8-flash
+10,agree,item_500,kada,kada,1.0,gemini-3.8-flash
+10,agree,item_501,kako,kako,1.0,gemini-3.8-flash
+10,agree,item_502,koliko,koliko,1.0,gemini-3.8-flash
+10,agree,item_503,šta,šta,1.0,gemini-3.8-flash
+10,agree,item_504,zašto,zašto,1.0,gemini-3.8-flash
+10,agree,item_505,Kod mame. Kod tebe. Kod dede.,Kod mame. Kod tebe. Kod dede.,1.0,gemini-3.8-flash
+10,agree,item_506,U sobi. U kutiji.,U sobi. U kutiji.,1.0,gemini-3.8-flash
+10,agree,item_507,Na sto. Na pod.,Na sto. Na pod.,1.0,gemini-3.8-flash
+10,agree,item_508,Sa bakom. Sa mamom.,Sa bakom. Sa mamom.,1.0,gemini-3.8-flash
+10,agree,item_509,Za batu. Za mamu.,Za batu. Za mamu.,1.0,gemini-3.8-flash
+10,agree,item_510,iza,iza,1.0,gemini-3.8-flash
+10,agree,item_511,oko,oko,1.0,gemini-3.8-flash
+10,agree,item_512,o,o,1.0,gemini-3.8-flash
+10,agree,item_513,"pod, ispod","pod, ispod",1.0,gemini-3.8-flash
+10,agree,item_514,"pred, ispred","pred, ispred",1.0,gemini-3.8-flash
+10,agree,item_515,preko,preko,1.0,gemini-3.8-flash
+10,agree,item_516,"nad, iznad","nad, iznad",1.0,gemini-3.8-flash
+11,agree,item_517,"Kada želi da mu se nešto da, pruža ruku i otvara i zatvara dlan.","Kada želi da mu se nešto da, pruža ruku i otvara i zatvara dlan.",1.0,gemini-3.8-flash
+11,agree,item_518,"Pokazuje Vama (ili nekoj drugoj osobi) predmet koji drži u ruci u značenju ""Vidi šta imam"".","Pokazuje Vama (ili nekoj drugoj osobi) predmet koji drži u ruci u značenju ""Vidi šta imam"".",1.0,gemini-3.8-flash
+11,agree,item_519,"Pokazuje rukom ili prstom ka zanimljivom objektu (ili osobi, događaju).","Pokazuje rukom ili prstom ka zanimljivom objektu (ili osobi, događaju).",1.0,gemini-3.8-flash
+11,agree,item_520,Pruža neki predmet Vama (ili nekoj drugoj osobi).,Pruža neki predmet Vama (ili nekoj drugoj osobi).,1.0,gemini-3.8-flash
+11,agree,item_521,Maše pa-pa kada neko odlazi.,Maše pa-pa kada neko odlazi.,1.0,gemini-3.8-flash
+11,agree,item_522,Podiže ruke kada želi da ga neko uzme.,Podiže ruke kada želi da ga neko uzme.,1.0,gemini-3.8-flash
+11,agree,item_523,Odmahuje glavom u značenju „ne“.,Odmahuje glavom u značenju „ne“.,1.0,gemini-3.8-flash
+11,agree,item_524,Klima glavom u značenju „da“.,Klima glavom u značenju „da“.,1.0,gemini-3.8-flash
+11,agree,item_525,Stavlja prst na usta u značenju „tiše!“.,Stavlja prst na usta u značenju „tiše!“.,1.0,gemini-3.8-flash
+11,agree,item_526,Šalje poljubac u daljinu.,Šalje poljubac u daljinu.,1.0,gemini-3.8-flash
+11,agree,item_527,Mljacka da bi pokazao/-la da je jelo ukusno.,Mljacka da bi pokazao/-la da je jelo ukusno.,1.0,gemini-3.8-flash
+11,agree,item_528,Pokazuje prazne dlanove ili sliježe ramenima u značenju „nema“ i „nestalo“.,Pokazuje prazne dlanove ili sliježe ramenima u značenju „nema“ i „nestalo“.,1.0,gemini-3.8-flash
+11,agree,item_529,Pruža ruku ka željenom predmetu i kaže „Daj“.,Pruža ruku ka željenom predmetu i kaže „Daj“.,1.0,gemini-3.8-flash
+11,agree,item_530,"Pruža Vam predmet i kaže „To“, „Ovo“ ili „Šta to“.","Pruža Vam predmet i kaže „To“, „Ovo“ ili „Šta to“.",1.0,gemini-3.8-flash
+11,agree,item_531,Pokazuje objekat i imenuje ga (npr. pokaže macu i kaže „Maca“).,Pokazuje objekat i imenuje ga (npr. pokaže macu i kaže „Maca“).,1.0,gemini-3.8-flash
+11,agree,item_532,Pokazuje na predmet i imenuje osobu kojoj taj predmet pripada (npr. pokaže na tatine papuče i kaže „Tata“).,Pokazuje na predmet i imenuje osobu kojoj taj predmet pripada (npr. pokaže na tatine papuče i kaže „Tata“).,1.0,gemini-3.8-flash
+11,agree,item_533,Pokazuje neko mjesto ili udaljeni predmet i kaže „Tamo“.,Pokazuje neko mjesto ili udaljeni predmet i kaže „Tamo“.,1.0,gemini-3.8-flash
+11,agree,item_534,Pokazuje prazne dlanove (ili sliježe ramenima) i kaže „Nema“.,Pokazuje prazne dlanove (ili sliježe ramenima) i kaže „Nema“.,1.0,gemini-3.8-flash
+11,agree,item_535,Igra se skrivanja/žmire.,Igra se skrivanja/žmire.,1.0,gemini-3.8-flash
+11,agree,item_536,Igra se ringe ringe raja.,Igra se ringe ringe raja.,1.0,gemini-3.8-flash
+11,agree,item_537,Igra se ganje (šuge/ ledenog čiče).,Igra se ganje (šuge/ ledenog čiče).,1.0,gemini-3.8-flash
+11,agree,item_538,Pokušava da recituje ili pjeva pjesmicu.,Pokušava da recituje ili pjeva pjesmicu.,1.0,gemini-3.8-flash
+11,agree,item_539,Igra ili cupka uz ritam i muziku.,Igra ili cupka uz ritam i muziku.,1.0,gemini-3.8-flash
+11,agree,item_540,Gdje zeko pije vodu?,Gdje zeko pije vodu?,1.0,gemini-3.8-flash
+11,agree,item_541,"Gdje je pametna glava (oko, nos, uvo)?","Gdje je pametna glava (oko, nos, uvo)?",1.0,gemini-3.8-flash
+12,agree,item_542,Jede kašikom ili viljuškom.,Jede kašikom ili viljuškom.,1.0,gemini-3.8-flash
+12,agree,item_543,Pije iz čaše koja sadrži tečnost.,Pije iz čaše koja sadrži tečnost.,1.0,gemini-3.8-flash
+12,agree,item_544,Češlja se.,Češlja se.,1.0,gemini-3.8-flash
+12,agree,item_545,Briše lice ili ruke peškirom.,Briše lice ili ruke peškirom.,1.0,gemini-3.8-flash
+12,agree,item_546,Stavlja kapu.,Stavlja kapu.,1.0,gemini-3.8-flash
+12,agree,item_547,Obuva cipelu ili čarapu.,Obuva cipelu ili čarapu.,1.0,gemini-3.8-flash
+12,agree,item_548,Uključuje TV daljinskim upravljačem.,Uključuje TV daljinskim upravljačem.,1.0,gemini-3.8-flash
+12,agree,item_549,Spušta glavu na jastuk i zatvara oči praveći se da spava.,Spušta glavu na jastuk i zatvara oči praveći se da spava.,1.0,gemini-3.8-flash
+12,agree,item_550,Duva da bi pokazao/-la da je nešto vruće.,Duva da bi pokazao/-la da je nešto vruće.,1.0,gemini-3.8-flash
+12,agree,item_551,Drži avion visoko i pokazuje kako leti.,Drži avion visoko i pokazuje kako leti.,1.0,gemini-3.8-flash
+12,agree,item_552,Stavlja telefon na uvo i „priča“.,Stavlja telefon na uvo i „priča“.,1.0,gemini-3.8-flash
+12,agree,item_553,Miriše cvijeće.,Miriše cvijeće.,1.0,gemini-3.8-flash
+12,agree,item_554,Gura ili vuče autić ili kamion.,Gura ili vuče autić ili kamion.,1.0,gemini-3.8-flash
+12,agree,item_555,Baca loptu.,Baca loptu.,1.0,gemini-3.8-flash
+12,agree,item_556,Sipa tečnost iz jedne posude u drugu.,Sipa tečnost iz jedne posude u drugu.,1.0,gemini-3.8-flash
+12,agree,item_557,Kašikom miješa nešto u čaši ili šerpi.,Kašikom miješa nešto u čaši ili šerpi.,1.0,gemini-3.8-flash
+12,agree,item_558,Stavlja lutku u krevet.,Stavlja lutku u krevet.,1.0,gemini-3.8-flash
+12,agree,item_559,Pokriva je ćebetom.,Pokriva je ćebetom.,1.0,gemini-3.8-flash
+12,agree,item_560,Hrani je iz flašice.,Hrani je iz flašice.,1.0,gemini-3.8-flash
+12,agree,item_561,Hrani je kašikom.,Hrani je kašikom.,1.0,gemini-3.8-flash
+12,agree,item_562,Češlja joj kosu.,Češlja joj kosu.,1.0,gemini-3.8-flash
+12,agree,item_563,Kupa je.,Kupa je.,1.0,gemini-3.8-flash
+12,agree,item_564,Gura je u kolicima.,Gura je u kolicima.,1.0,gemini-3.8-flash
+12,agree,item_565,Ljulja je.,Ljulja je.,1.0,gemini-3.8-flash
+12,agree,item_566,Ljubi je ili grli.,Ljubi je ili grli.,1.0,gemini-3.8-flash
+12,agree,item_567,Pokušava da joj obuje cipelu ili čarapu.,Pokušava da joj obuje cipelu ili čarapu.,1.0,gemini-3.8-flash
+12,agree,item_568,Briše lutkino lice ili ruke.,Briše lutkino lice ili ruke.,1.0,gemini-3.8-flash
+12,agree,item_569,Priča joj.,Priča joj.,1.0,gemini-3.8-flash
+12,agree,item_570,Pokušava da presvuče lutku ili da joj stavi pelenu.,Pokušava da presvuče lutku ili da joj stavi pelenu.,1.0,gemini-3.8-flash
+12,agree,item_571,„Čisti“ metlom.,„Čisti“ metlom.,1.0,gemini-3.8-flash
+12,agree,item_572,"Pokušava da stavi ključ u bravu, „zaključava“.","Pokušava da stavi ključ u bravu, „zaključava“.",1.0,gemini-3.8-flash
+12,agree,item_573,Udara „čekićem“.,Udara „čekićem“.,1.0,gemini-3.8-flash
+12,agree,item_574,Pokušava da koristi „nož“ (predmet koji liči na nož),Pokušava da koristi „nož“ (predmet koji liči na nož),1.0,gemini-3.8-flash
+12,agree,item_575,„Kuca“ na tastaturi kompjutera ili mobilnog telefona.,„Kuca“ na tastaturi kompjutera ili mobilnog telefona.,1.0,gemini-3.8-flash
+12,agree,item_576,"„Čita“ (otvara knjigu, lista je).","„Čita“ (otvara knjigu, lista je).",1.0,gemini-3.8-flash
+12,agree,item_577,„Usisava“ sobu.,„Usisava“ sobu.,1.0,gemini-3.8-flash
+12,agree,item_578,„Zaliva“ biljke.,„Zaliva“ biljke.,1.0,gemini-3.8-flash
+12,agree,item_579,"Pokušava da svira na „muzičkom instrumentu“ (npr. klavir, bubanj, frula, truba).","Pokušava da svira na „muzičkom instrumentu“ (npr. klavir, bubanj, frula, truba).",1.0,gemini-3.8-flash
+12,agree,item_580,„Vozi“ kola tako što vrti volan.,„Vozi“ kola tako što vrti volan.,1.0,gemini-3.8-flash
+13,agree,item_581,„Pere“ suđe.,„Pere“ suđe.,1.0,gemini-3.8-flash
+13,agree,item_582,„Briše“ krpom ili spužvicom.,„Briše“ krpom ili spužvicom.,1.0,gemini-3.8-flash
+13,agree,item_583,Pokušava da „piše“ olovkom.,Pokušava da „piše“ olovkom.,1.0,gemini-3.8-flash
+13,agree,item_584,„Kopa“ lopaticom.,„Kopa“ lopaticom.,1.0,gemini-3.8-flash
+13,agree,item_585,„Stavlja“ naočale.,„Stavlja“ naočale.,1.0,gemini-3.8-flash

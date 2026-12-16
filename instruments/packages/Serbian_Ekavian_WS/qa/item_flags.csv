@@ -1,0 +1,4 @@
+itemID,source_ref,definition,issue,confidence,models,explanation,suggested_fix
+item_293,p5 #8 c3 r12,"torba, tašna, tobica",misspelling,high,gemini-3.8-flash+gemini-3.1-pro-preview,"'tobica' is a transcription typo for 'torbica', the standard diminutive of 'torba'.","torba, tašna, torbica"
+item_435,p7 #13a c2 r2,Nazdravlje! Pis maco!,merged_items,high,gemini-3.1-pro-preview,"""Nazdravlje!"" (Bless you! / Cheers!) and ""Pis maco!"" (Shoo, cat!) are two completely unrelated routines that appear to have been merged into a single item.",Nazdravlje!
+item_540,p8 #14 c3 r13,pričati (priča),duplicate,high,gemini-3.1-pro-preview,"The verb ""pričati (priča)"" is already included in item_495 (""kazati, reći, pričati (kaže, rek’o, priča)"").",
