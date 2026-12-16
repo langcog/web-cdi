@@ -9,88 +9,18 @@
                         "field": "birth_order"
                     },
                     {
+                        "field": "sibling_count",
+                        "label": "Koliko braće i sestara ima Vaše dete?"
+                    },
+                    {
                         "field": "multi_birth_boolean",
                         "div": [
                             "multi_birth"
                         ]
                     },
                     {
-                        "field": "birth_weight_lb",
-                        "widget_type": "Select",
-                        "choices": [
-                            {
-                                "key": "",
-                                "value": "--------"
-                            },
-                            {
-                                "key": "1.0",
-                                "value": "Manje od 3 lb 0 oz"
-                            },
-                            {
-                                "key": "3.0",
-                                "value": "3 lb 0 oz – 3 lb 7 oz"
-                            },
-                            {
-                                "key": "3.5",
-                                "value": "3 lb 8 oz – 3 lb 15 oz"
-                            },
-                            {
-                                "key": "4.0",
-                                "value": "4 lb 0 oz – 4 lb 7 oz"
-                            },
-                            {
-                                "key": "4.5",
-                                "value": "4 lb 8 oz – 4 lb 15 oz"
-                            },
-                            {
-                                "key": "5.0",
-                                "value": "5 lb 0 oz – 5 lb 7 oz"
-                            },
-                            {
-                                "key": "5.5",
-                                "value": "5 lb 8 oz – 5 lb 15 oz"
-                            },
-                            {
-                                "key": "6.0",
-                                "value": "6 lb 0 oz – 6 lb 7 oz"
-                            },
-                            {
-                                "key": "6.5",
-                                "value": "6 lb 8 oz – 6 lb 15 oz"
-                            },
-                            {
-                                "key": "7.0",
-                                "value": "7 lb 0 oz – 7 lb 7 oz"
-                            },
-                            {
-                                "key": "7.5",
-                                "value": "7 lb 8 oz – 7 lb 15 oz"
-                            },
-                            {
-                                "key": "8.0",
-                                "value": "8 lb 0 oz – 8 lb 7 oz"
-                            },
-                            {
-                                "key": "8.5",
-                                "value": "8 lb 8 oz – 8 lb 15 oz"
-                            },
-                            {
-                                "key": "9.0",
-                                "value": "9 lb 0 oz – 9 lb 7 oz"
-                            },
-                            {
-                                "key": "9.5",
-                                "value": "9 lb 8 oz – 9 lb 15 oz"
-                            },
-                            {
-                                "key": "10.0",
-                                "value": "10 lb 0 oz ili više"
-                            },
-                            {
-                                "key": "0.0",
-                                "value": "Ne želim da odgovorim"
-                            }
-                        ]
+                        "field": "birth_weight_kg",
+                        "widget_type": "Select"
                     },
                     {
                         "field": "born_on_due_date",
@@ -105,6 +35,10 @@
                 "fieldset": "Porodica",
                 "fields": [
                     {
+                        "field": "place_of_residence",
+                        "label": "Mesto stanovanja (grad)"
+                    },
+                    {
                         "field": "primary_caregiver",
                         "div": [
                             "primary_caregiver_other"
@@ -116,6 +50,11 @@
                     {
                         "field": "mother_education",
                         "help": "Izaberite najviši završeni razred (12 = završena srednja škola; 16 = završen fakultet; 18 = master ili doktorat)"
+                    },
+                    {
+                        "field": "primary_caregiver_occupation",
+                        "label": "Zanimanje primarnog staratelja",
+                        "help": "Navedite tačno čime se bavite (npr. učitelj, radnik, lekar, računovođa)."
                     },
                     {
                         "field": "secondary_caregiver",
@@ -131,7 +70,13 @@
                         "help": "Izaberite najviši završeni razred (12 = završena srednja škola; 16 = završen fakultet; 18 = master ili doktorat)"
                     },
                     {
+                        "field": "secondary_caregiver_occupation",
+                        "label": "Zanimanje sekundarnog staratelja",
+                        "help": "Navedite tačno čime se bavite (npr. učitelj, radnik, lekar, računovođa)."
+                    },
+                    {
                         "field": "annual_income",
+                        "label": "Procenjeni godišnji prihod domaćinstva (u dinarima)",
                         "widget_type": "Select",
                         "choices": [
                             {
@@ -139,86 +84,32 @@
                                 "value": "--------"
                             },
                             {
-                                "key": "<25000",
-                                "value": "Manje od 25.000 $"
+                                "key": "<600000",
+                                "value": "Manje od 600.000 din"
                             },
                             {
-                                "key": "25000-50000",
-                                "value": "25.000–50.000 $"
+                                "key": "600000-1200000",
+                                "value": "600.000–1.200.000 din"
                             },
                             {
-                                "key": "50000-75000",
-                                "value": "50.000–75.000 $"
+                                "key": "1200000-1800000",
+                                "value": "1.200.000–1.800.000 din"
                             },
                             {
-                                "key": "75000-100000",
-                                "value": "75.000–100.000 $"
+                                "key": "1800000-2400000",
+                                "value": "1.800.000–2.400.000 din"
                             },
                             {
-                                "key": "100000-125000",
-                                "value": "100.000–125.000 $"
+                                "key": "2400000-3600000",
+                                "value": "2.400.000–3.600.000 din"
                             },
                             {
-                                "key": "125000-150000",
-                                "value": "125.000–150.000 $"
-                            },
-                            {
-                                "key": "150000-175000",
-                                "value": "150.000–175.000 $"
-                            },
-                            {
-                                "key": "175000-200000",
-                                "value": "175.000–200.000 $"
-                            },
-                            {
-                                "key": ">200000",
-                                "value": "Više od 200.000 $"
+                                "key": ">3600000",
+                                "value": "Više od 3.600.000 din"
                             },
                             {
                                 "key": "Prefer not to disclose",
                                 "value": "Ne želim da odgovorim"
-                            }
-                        ]
-                    }
-                ]
-            },
-            {
-                "fieldset": "Etničko poreklo deteta",
-                "fields": [
-                    {
-                        "html": "<p>Sledeće podatke prikupljamo isključivo radi izveštavanja ustanove koja finansira naše istraživanje, tj. NIH (Nacionalni institut za zdravlje SAD). NIH zahteva ove podatke kako bi osigurao kvalitet i inkluzivnost našeg istraživanja. Zahvaljujemo na saradnji, ali odgovaranje nije obavezno.</p>"
-                    },
-                    {
-                        "field": "child_hispanic_latino",
-                        "label": "Da li je Vaše dete hispanskog ili latinoameričkog porekla?:"
-                    },
-                    {
-                        "field": "child_ethnicity",
-                        "widget_type": "CheckboxSelectMultiple",
-                        "choices": [
-                            {
-                                "key": "N",
-                                "value": "Američki Indijanci / starosedeoci Aljaske"
-                            },
-                            {
-                                "key": "A",
-                                "value": "Azijati (Daleki istok, jugoistočna Azija, indijski potkontinent)"
-                            },
-                            {
-                                "key": "H",
-                                "value": "Starosedeoci Havaja ili drugih pacifičkih ostrva"
-                            },
-                            {
-                                "key": "B",
-                                "value": "Crnci ili Afroamerikanci"
-                            },
-                            {
-                                "key": "W",
-                                "value": "Belci"
-                            },
-                            {
-                                "key": "O",
-                                "value": "Drugo"
                             }
                         ]
                     }
@@ -325,16 +216,13 @@
                         "field": "sex"
                     },
                     {
-                        "field": "country",
-                        "div": [
-                            "zip_code"
-                        ]
+                        "field": "country"
                     },
                     {
                         "field": "mother_yob_confirmation"
                     },
                     {
-                        "field": "birth_weight_confirmation_lb",
+                        "field": "birth_weight_confirmation_kg",
                         "widget_type": "Select"
                     }
                 ]
