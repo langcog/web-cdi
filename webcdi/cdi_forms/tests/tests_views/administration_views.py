@@ -902,6 +902,18 @@ class AdministrationUpdateViewTest(TestCase):
         self.assertEqual(content.count("You can submit in"), 1)
         self.assertIn(f"You can submit in {self.study.timing} minutes", content)
 
+    def test_question_with_answer_sentences_shows_only_the_question(self):
+        # complexity/pronoun_usage items whose answers are printed sentences
+        # ("<b>question</b><br />answer\\answer", Dutch WS and Serbian WS) used
+        # to show the answers again under the question, joined by a backslash
+        self.study.instrument = Instrument.objects.get(language="Dutch", form="WS")
+        self.study.save()
+        response = self.client.get(self.section_url(33))
+        item = next(o for o in response.context["data"]["objects"] if o["itemID"] == "item_804")
+        self.assertEqual(item["text"], "<b>praten over iets dat nu gebeurt</b>")
+        self.assertEqual([c[0].strip() for c in item["choices"]], ["Poes slapen.", "Poes slaapt."])
+        self.assertNotIn("Poes slapen. \\ Poes slaapt.", response.content.decode())
+
     def test_wait_message_is_translated(self):
         self.study.instrument = Instrument.objects.get(language="Spanish", form="WS")
         self.study.save()

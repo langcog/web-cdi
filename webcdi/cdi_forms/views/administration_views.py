@@ -490,6 +490,8 @@ class AdministrationUpdateView(AdministrationByHashMixin, UpdateView):
                         obj_choices = obj["definition"].split(
                             instruction.group(1) + "</b><br />"
                         )[1]
+                        # the answers are the choices; show only the question
+                        obj["text"] = "<b>" + instruction.group(1) + "</b>"
                     else:
                         obj_choices = obj["definition"]
                     # split_definition = map(str.strip, obj_choices.split('\\'))
