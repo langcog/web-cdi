@@ -48,8 +48,11 @@ decisions:
 - GRAMATIČKE REČI (printed before category 18) heads categories 18-20 on paper; it is a group
   (heading + instructions shared by those sections), not part of the pronouns text.
 - Comma spacing is normalised (" ," and ",x" become ", ") for display.
-- Gestures A and B print NE / PONEKAD / ČESTO; they use the app's "not yet; sometimes; often" set
-  for scoring parity with English. Its Serbian labels are set at publish time.
+- Gestures A and B print NE / PONEKAD / ČESTO; they use a "no; sometimes; often" set labelled
+  "ne; ponekad; često" (the app's "not yet" set is "još ne", as WS prints). Scoring counts
+  sometimes/often, as English does; only the stored value of the first answer differs ("no").
+- Section B underlines the word part of each item (kaže „Daj“, imenuje ga, ...); item_markup
+  keeps it as <u>, since the B items otherwise read like the A gestures.
 - Section B of part II (POJAVA REČI UZ GEST, word with gesture) has no English counterpart; it is
   scored on its own (gestures_word) and is not in the gesture totals.
 - 'Item names (export column headers): words are the Ekavian word in ASCII (č,ć→c, ž→z, š→s, đ→dj),
@@ -69,6 +72,19 @@ corrections:
   from: igrati (se) (igra /se)
   to: igrati (se) (igra (se))
   reason: stray slash in the printed form; the Ijekavian form prints (igra (se))
+item_markup:
+- source_ref: p11 B.1
+  underline: kaže „Daj“
+- source_ref: p11 B.2
+  underline: kaže „To“, „Ovo“ ili „Šta to?“
+- source_ref: p11 B.3
+  underline: imenuje ga
+- source_ref: p11 B.4
+  underline: imenuje osobu
+- source_ref: p11 B.5
+  underline: kaže „Tamo“
+- source_ref: p11 B.6
+  underline: kaže „Nema“
 instruction_edits:
 - id: phrases
   from: Molimo Vas da u koloni *R označite

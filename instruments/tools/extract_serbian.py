@@ -44,6 +44,7 @@ COL_HEADER = re.compile(r"^(\*?R(iK)?|\*?RiK)(\s+\*?R(iK)?)*$")
 LABELS = re.compile(r"\s*\b(DA\s+NE|NE\s+PONEKAD\s+ČESTO|NIKADA\s+PONEKAD\s+ČESTO|JOŠ\s+NE\s*PONEKAD\s*ČESTO)\s*$")
 
 NO_YES, NSO, NYSO = "no; yes", "never; sometimes; often", "not yet; sometimes; often"
+NSO_NE = "no; sometimes; often"  # printed NE / PONEKAD / ČESTO (WG gestures); WS prints JOŠ NE
 
 # vocabulary categories by their printed number (names differ between the dialects)
 CATEGORIES = {
@@ -98,9 +99,9 @@ SECTIONS = {
         ]),
         (2, r"^DRUGI DIO|^DRUGI DEO", [
             dict(kind="questions", type="gestures", cat="gestures_first", scoring="gestures_first",
-                 choices=NYSO, pages=(11, 11), start=r"^A\. PRVI KOMUNIKACIJSKI", end=r"^B\. POJAVA"),
+                 choices=NSO_NE, pages=(11, 11), start=r"^A\. PRVI KOMUNIKACIJSKI", end=r"^B\. POJAVA"),
             dict(kind="questions", type="gestures", cat="gestures_word", scoring="gestures_word",
-                 choices=NYSO, pages=(11, 11), start=r"^B\. POJAVA", end=r"^C\. IGRE"),
+                 choices=NSO_NE, pages=(11, 11), start=r"^B\. POJAVA", end=r"^C\. IGRE"),
             dict(kind="questions", type="gestures", cat="gestures_games", scoring="gestures_games",
                  choices=NO_YES, pages=(11, 11), start=r"^C\. IGRE", end=None),
             dict(kind="questions", type="gestures", cat="gestures_objects", scoring="gestures_objects",
@@ -720,6 +721,19 @@ def apply_instruction_edits(parts, edits):
         hits[0]["text"] = re.sub(r"\s+", " ", hits[0]["text"].replace(e["from"], e["to"])).strip()
 
 
+def apply_item_markup(rows, markup):
+    """Underline the parts of items the printed form underlines (manifest item_markup).
+
+    Item text is shown as HTML (as the WS items' <b> already are); each span must occur
+    exactly once in its item."""
+    by_ref = {r["source_ref"]: r for r in rows}
+    for m in markup or []:
+        r = by_ref[m["source_ref"]]
+        assert r["definition"].count(m["underline"]) == 1, (
+            f"{m['source_ref']}: {m['underline']!r} must occur exactly once in {r['definition']!r}")
+        r["definition"] = r["definition"].replace(m["underline"], f"<u>{m['underline']}</u>")
+
+
 def apply_groups(parts, groups):
     """Give several sections a shared heading and instructions (the "group" key).
 
@@ -815,6 +829,7 @@ def extract(package):
             parts.append({"id": part_id, "title": part_title, "types": list(types.values())})
 
     apply_corrections(rows, manifest.get("corrections"))
+    apply_item_markup(rows, manifest.get("item_markup"))
 
     # page numbers: one page per section, in order (as the English forms do)
     page = 0
