@@ -41,9 +41,10 @@ decisions:
 - Category 13 opens with a table of 7 verbs, each shown with a situation and the child's typical
   utterance. Each item is "verb (utterance)", the same shape as the verbs that follow ("verb (forms)");
   the situation is kept in the note column.
-- Starred words (baka*, mama*, polni organ*) keep the star; the footnote asking parents to write
-  in their family's word is in the category's text. There is no write-in box, and the blank rows
-  at the end of each table are not on the web form.
+- Starred words (baka*, mama*, polni organ*) keep the star and the footnote explaining it, minus
+  "(dopisati reč)". There is no write-in box, and the blank rows at the end of each table are not on
+  the web form; instruction_edits drops the wording that refers to them and to the paper's R/RiK
+  columns.
 - Comma spacing is normalised (" ," and ",x" become ", ") for display.
 - Gestures A and B print NE / PONEKAD / ČESTO; they use the app's "not yet; sometimes; often" set
   for scoring parity with English. Its Serbian labels are set at publish time.
@@ -66,6 +67,81 @@ corrections:
   from: igrati (se) (igra /se)
   to: igrati (se) (igra (se))
   reason: stray slash in the printed form; the Ijekavian form prints (igra (se))
+instruction_edits:
+- id: phrases
+  from: Molimo Vas da u koloni *R označite
+  to: Molimo Vas da označite
+  reason: the web form has answer buttons, not paper columns
+- id: word
+  from: 'VAŽNA NAPOMENA: Ukoliko se u Vašoj okolini koristi neka druga reč, molimo Vas da dopišete tu
+    drugu reč (npr. nana pored baka, ili ker ili av-av pored pas).'
+  to: ''
+  reason: the web form has no write-in fields
+- id: word
+  from: obeležite prvu kolonu (razume R).
+  to: označite „razume“.
+  reason: the web form has answer buttons, not paper columns
+- id: word
+  from: obeležite drugu kolonu (razume i kaže RiK).
+  to: označite „razume i kaže“.
+  reason: the web form has answer buttons, not paper columns
+- id: word
+  from: '*R=Razume *RiK=Razume i kaže'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: word
+  from: NA KRAJU SVAKE TABELE MOŽETE NAĆI PRAZNA POLJA U KOJA MOŽETE UNETI JOŠ REČI KOJE VAŠE DETE RAZUME
+    I/ILI KAŽE, A KOJE OVDE NISU NAVEDENE.
+  to: ''
+  reason: the web form has no write-in fields
+- id: games_routines
+  from: ' (*R)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: games_routines
+  from: ' (*RiK)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: action_words
+  from: označite kolonu *R, a ukoliko razume i kaže označite kolonu *RiK.
+  to: označite „razume“, a ukoliko razume i kaže, označite „razume i kaže“.
+  reason: the web form has answer buttons, not paper columns
+- id: action_words
+  from: to označite u koloni *R, a ukoliko razume i kaže označite u koloni *RiK.
+  to: označite „razume“, a ukoliko razume i kaže, označite „razume i kaže“.
+  reason: the web form has answer buttons, not paper columns
+- id: pronouns
+  from: ' (*R)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: pronouns
+  from: ' (*RiK)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: question_words
+  from: ' (*R)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: question_words
+  from: ' (*RiK)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: prepositions
+  from: ' (*R)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: prepositions
+  from: ' (*RiK)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: body_parts
+  from: ' (dopisati reč)'
+  to: ''
+  reason: the web form has no write-in fields
+- id: people
+  from: ' (dopisati reč)'
+  to: ''
+  reason: the web form has no write-in fields
 todo:
 - citation, permission details
 - background questionnaire and interface language (see STATUS.md questions)

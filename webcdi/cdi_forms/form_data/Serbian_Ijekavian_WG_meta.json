@@ -16,7 +16,7 @@
      "type": "checkbox",
      "title": "B. IZRAZI",
      "page": 2,
-     "text": "Djeca tokom razvoja počinju da shvataju naloge koje im upućuju odrasli i adekvatno na njih reaguju. Nas interesuje šta Vaše dijete može da razumije. Molimo Vas da u koloni *R označite one izraze za koje mislite da ih Vaše dijete razumije (ili slične izraze sa istim značenjem)."
+     "text": "Djeca tokom razvoja počinju da shvataju naloge koje im upućuju odrasli i adekvatno na njih reaguju. Nas interesuje šta Vaše dijete može da razumije. Molimo Vas da označite one izraze za koje mislite da ih Vaše dijete razumije (ili slične izraze sa istim značenjem)."
     },
     {
      "id": "starting_to_talk",
@@ -29,7 +29,7 @@
      "id": "word",
      "type": "modified_checkbox",
      "title": "D. DJEČJI RJEČNIK",
-     "text": "U nastavku slijedi spisak riječi koje se mogu pronaći u dječjem rječniku. Djeca se međusobno razlikuju prema broju riječi koje razumiju i koriste. U narednom periodu, većinu ovih riječi pronaći ćete i kod vašeg djeteta. Sada nas, međutim, interesuju riječi koje je Vaše dijete do sada usvojilo. Molimo Vas da u tabelama koje slijede označite one riječi koje Vaše dijete razumije i/ili koristi. Ukoliko Vaše dijete izgovara riječ na malo drugačiji način (npr. kaže jabu umjesto jabuka ili jota umjesto lopta), obilježite odgovarajuću kućicu i u tom slučaju, jer smatramo da je tu riječ dijete usvojilo. Isto tako, ukoliko Vaše dijete neku riječ koristi na malo drugačiji način, npr. kaže maca za sve četvoronožne životinje, obilježite odgovarajuću kućicu uz riječ maca, jer i u tom slučaju smatramo da je dijete usvojilo riječ. VAŽNA NAPOMENA: Ukoliko se u Vašoj okolini koristi neka druga riječ, molimo Vas da pored nje obavezno dopišete tu drugu riječ (npr. nana pored baka, ili ker ili av-av pored pas). Za riječi koje Vaše dijete razumije, ali ih još uvijek ne koristi, molimo Vas da obilježite prvu kolonu (razumije – R). Za reči koje Vaše dijete i razumije i koristi/kaže, molimo Vas da obilježite drugu kolonu (razumije i kaže –RiK). *R=Razumije *RiK=Razumije i kaže NA KRAJU SVAKE TABELE MOŽETE NAĆI PRAZNA POLJA U KOJA MOŽETE UNIJETI JOŠ RIJEČI KOJE VAŠE DIJETE RAZUMIJE I/ILI KAŽE, A KOJE OVDJE NISU NAVEDENE.",
+     "text": "U nastavku slijedi spisak riječi koje se mogu pronaći u dječjem rječniku. Djeca se međusobno razlikuju prema broju riječi koje razumiju i koriste. U narednom periodu, većinu ovih riječi pronaći ćete i kod vašeg djeteta. Sada nas, međutim, interesuju riječi koje je Vaše dijete do sada usvojilo. Molimo Vas da u tabelama koje slijede označite one riječi koje Vaše dijete razumije i/ili koristi. Ukoliko Vaše dijete izgovara riječ na malo drugačiji način (npr. kaže jabu umjesto jabuka ili jota umjesto lopta), obilježite odgovarajuću kućicu i u tom slučaju, jer smatramo da je tu riječ dijete usvojilo. Isto tako, ukoliko Vaše dijete neku riječ koristi na malo drugačiji način, npr. kaže maca za sve četvoronožne životinje, obilježite odgovarajuću kućicu uz riječ maca, jer i u tom slučaju smatramo da je dijete usvojilo riječ. Za riječi koje Vaše dijete razumije, ali ih još uvijek ne koristi, molimo Vas da označite „razumije“. Za reči koje Vaše dijete i razumije i koristi/kaže, molimo Vas da označite „razumije i kaže“.",
      "sections": [
       {
        "id": "sounds",
@@ -70,7 +70,7 @@
       {
        "id": "body_parts",
        "title": "7. DIJELOVI TIJELA",
-       "text": "* bilo koja riječ koja se koristi u porodici da označi polni organ, npr. piša, koka i sl. (dopisati riječ)",
+       "text": "* bilo koja riječ koja se koristi u porodici da označi polni organ, npr. piša, koka i sl.",
        "page": 10
       },
       {
@@ -94,19 +94,19 @@
       {
        "id": "people",
        "title": "11. OSOBE",
-       "text": "*ili riječ koja se upotrebljava u porodici (dopisati riječ)",
+       "text": "*ili riječ koja se upotrebljava u porodici",
        "page": 14
       },
       {
        "id": "games_routines",
        "title": "12. KOMUNIKACIJA, SVAKODNEVNE RADNJE, IGRE",
-       "text": "U ovom dijelu upitnika data su tri tipa situacija u kojima se obraćate svome djetetu (svakodnevne radnje, igre, komunikacijski izrazi). Molimo Vas da označite koje od ovih iskaza Vaše dijete razumije (R), a koje razumije i koristi (RiK) (nije neophodno da iskazi budu doslovce isti kao ponuđeni):",
+       "text": "U ovom dijelu upitnika data su tri tipa situacija u kojima se obraćate svome djetetu (svakodnevne radnje, igre, komunikacijski izrazi). Molimo Vas da označite koje od ovih iskaza Vaše dijete razumije, a koje razumije i koristi (nije neophodno da iskazi budu doslovce isti kao ponuđeni):",
        "page": 15
       },
       {
        "id": "action_words",
        "title": "13. RADNJE, STANJA, ZBIVANJA (GLAGOLI)",
-       "text": "U ovom dijelu upitnika interesuje nas upotreba glagola, tj. riječi koje se odnose na radnje, stanja, zbivanja. U priloženim primjerima provjerite da li Vaše dijete koristi glagole i koji su to glagoli. Ukoliko mislite da Vaše dijete razumije neku riječ, molimo Vas da označite kolonu *R, a ukoliko razumije i kaže, označite kolonu *RiK. U priloženoj tabeli naći ćete još glagola. Ukoliko mislite da Vaše dijete razumije još neki glagol, molimo Vas da to označite u koloni *R, a ukoliko razumije i kaže, označite u koloni *RiK. U zagradama su glagoli dati u onim oblicima u kojima ćete ih lakše prepoznati.",
+       "text": "U ovom dijelu upitnika interesuje nas upotreba glagola, tj. riječi koje se odnose na radnje, stanja, zbivanja. U priloženim primjerima provjerite da li Vaše dijete koristi glagole i koji su to glagoli. Ukoliko mislite da Vaše dijete razumije neku riječ, molimo Vas da označite „razumije“, a ukoliko razumije i kaže, označite „razumije i kaže“. U priloženoj tabeli naći ćete još glagola. Ukoliko mislite da Vaše dijete razumije još neki glagol, molimo Vas da označite „razumije“, a ukoliko razumije i kaže, označite „razumije i kaže“. U zagradama su glagoli dati u onim oblicima u kojima ćete ih lakše prepoznati.",
        "page": 16
       },
       {
@@ -136,19 +136,19 @@
       {
        "id": "pronouns",
        "title": "18. ZAMJENICE",
-       "text": "GRAMATIČKE RIJEČI U ovom dijelu upitnika želimo da saznamo da li je Vaše dijete počelo da usvaja gramatiku maternjeg jezika. Zbog toga Vam postavljamo detaljnija pitanja o tome KAKO dijete razumije i koristi jezik. Obratite pažnju na to da li Vaše dijete razumije i koristi gramatičke riječi ili ne. U jeziku umjesto imena neke osobe ili naziva predmeta možemo koristiti riječi koje se zovu zamjenice, kao što su ja, ti, on, mi, vi, moj, tvoj, njega i slično. Takve riječi imamo u iskazima kao što su: Ja pišem, Ona sjedi, Moja lopta, Vidi ga, i sl. Da li Vaše dijete razumije i koristi takve riječi? U ponuđenoj tabeli pronađite one zamjenice koje Vaše dijete razumije (*R) i one koje razumije i kaže (*RiK).",
+       "text": "GRAMATIČKE RIJEČI U ovom dijelu upitnika želimo da saznamo da li je Vaše dijete počelo da usvaja gramatiku maternjeg jezika. Zbog toga Vam postavljamo detaljnija pitanja o tome KAKO dijete razumije i koristi jezik. Obratite pažnju na to da li Vaše dijete razumije i koristi gramatičke riječi ili ne. U jeziku umjesto imena neke osobe ili naziva predmeta možemo koristiti riječi koje se zovu zamjenice, kao što su ja, ti, on, mi, vi, moj, tvoj, njega i slično. Takve riječi imamo u iskazima kao što su: Ja pišem, Ona sjedi, Moja lopta, Vidi ga, i sl. Da li Vaše dijete razumije i koristi takve riječi? U ponuđenoj tabeli pronađite one zamjenice koje Vaše dijete razumije i one koje razumije i kaže.",
        "page": 21
       },
       {
        "id": "question_words",
        "title": "19. UPITNE RIJEČI",
-       "text": "Da li Vaše dijete koristi neke od upitnih riječi kao što su npr. šta ili gdje? U ponuđenoj tabeli označite one riječi koje Vaše dijete razumije (*R) ili razumije i kaže (*RiK).",
+       "text": "Da li Vaše dijete koristi neke od upitnih riječi kao što su npr. šta ili gdje? U ponuđenoj tabeli označite one riječi koje Vaše dijete razumije ili razumije i kaže.",
        "page": 22
       },
       {
        "id": "prepositions",
        "title": "20. PRIJEDLOZI",
-       "text": "Prijedlozi su riječi koje označavaju odnose među osobama ili predmetima. Da li Vaše dijete razumije (*R) ili razumije i kaže (*RiK) prijedloge kao u dolje navedenim primjerima? (prijedloga):",
+       "text": "Prijedlozi su riječi koje označavaju odnose među osobama ili predmetima. Da li Vaše dijete razumije ili razumije i kaže prijedloge kao u dolje navedenim primjerima? (prijedloga):",
        "page": 23
       }
      ]

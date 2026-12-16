@@ -46,9 +46,10 @@ decisions:
 - Category 14 opens with a table of 7 verbs, each shown with a situation and the child's
   typical utterance. Each item is "verb (utterance)", the same shape as the verbs
   that follow ("verb (forms)"); the situation is kept in the note column.
-- Starred words (baka*, mama*, džamija*) keep the star; the footnote asking parents
-  to write in their family's word is in the category's text. There is no write-in
-  box, and the blank rows at the end of each table are not on the web form.
+- Starred words (baka*, mama*, džamija*) keep the star and the footnote explaining it,
+  minus "(dopisati reč)". There is no write-in box, and the blank rows at the end of
+  each table are not on the web form; instruction_edits drops the wording that refers
+  to them.
 - Comma spacing is normalised (" ," and ",x" become ", ") for display.
 - Part II (grammar) follows the printed sections, none of which has an English counterpart.
   Questions answered JOŠ NE / PONEKAD / ČESTO use "not yet; sometimes; often"; their
@@ -74,6 +75,29 @@ corrections:
   from: torba, tašna, tobica
   to: torba, tašna, torbica
   reason: printed typo; torbica is the diminutive of torba (the Ijekavian form prints torbica)
+instruction_edits:
+- id: word
+  from: 'VAŽNA NAPOMENA: Ukoliko se u Vašoj kući umesto navedene reči koristi neka druga reč, molimo da
+    pored nje upišete tu drugu reč. Na primer, nana pored baka, ker pored pas, i slično.'
+  to: ''
+  reason: the web form has no write-in fields
+- id: word
+  from: NA KRAJU SVAKE TABELE MOŽETE NAĆI PRAZNA POLJA U KOJA MOŽETE UNETI JOŠ REČI KOJE VAŠE DETE KORISTI,
+    A KOJE OVDE NISU NAVEDENE.
+  to: ''
+  reason: the web form has no write-in fields
+- id: body_parts
+  from: ' (dopisati reč)'
+  to: ''
+  reason: the web form has no write-in fields
+- id: places
+  from: ' (dopisati reč)'
+  to: ''
+  reason: the web form has no write-in fields
+- id: people
+  from: ' (dopisati reč)'
+  to: ''
+  reason: the web form has no write-in fields
 todo:
 - citation, permission details
 - background questionnaire and interface language (see STATUS.md questions)

@@ -703,6 +703,23 @@ def apply_corrections(rows, corrections):
     assert not fixes, f"corrections for items not extracted: {list(fixes)}"
 
 
+def apply_instruction_edits(parts, edits):
+    """Apply the manifest's instruction_edits (paper-only wording adapted for the web form).
+
+    Each edit names a type or section id and an exact substring of its text, which must
+    occur exactly once there."""
+    nodes = {}
+    for p in parts:
+        for t in p["types"]:
+            for node in [t] + t.get("sections", []):
+                nodes.setdefault(node["id"], []).append(node)
+    for e in edits or []:
+        hits = [n for n in nodes.get(e["id"], []) if e["from"] in n.get("text", "")]
+        assert len(hits) == 1 and hits[0]["text"].count(e["from"]) == 1, (
+            f"instruction edit for {e['id']!r}: {e['from']!r} must occur exactly once")
+        hits[0]["text"] = re.sub(r"\s+", " ", hits[0]["text"].replace(e["from"], e["to"])).strip()
+
+
 def form_of(package):
     return package.rsplit("_", 1)[1]
 
@@ -781,6 +798,7 @@ def extract(package):
                 t["text"] = s.get("text", "")
             if not t.get("sections"):
                 t.pop("sections", None)
+    apply_instruction_edits(parts, manifest.get("instruction_edits"))
     return manifest, rows, parts
 
 

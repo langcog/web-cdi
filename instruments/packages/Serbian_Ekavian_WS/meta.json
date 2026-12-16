@@ -8,7 +8,7 @@
      "id": "word",
      "type": "checkbox",
      "title": "A. DEČIJI REČNIK",
-     "text": "Deca razumeju mnogo više reči nego što mogu da kažu. Pri tome se međusobno razlikuju prema broju reči koje razumeju i koriste. U narednom periodu, većinu ovih reči pronaći ćete i kod Vašeg deteta. U ovom trenutku smo posebno zainteresovani za reči koje Vaše dete govori. Molimo Vas da pročitate spisak koji sledi i obeležite one reči koje ste čuli da Vaše dete kaže. Ukoliko Vaše dete izgovara reč na malo drugačiji način (npr. kaže jabu umesto jabuka ili jota umesto lopta), obeležite odgovarajuću kućicu i u tom slučaju, jer smatramo da je tu reč dete usvojilo. Isto tako, ukoliko Vaše dete neku reč koristi na malo drugačiji način, npr. kaže maca za sve četvoronožne životinje, obeležite odgovarajuću kućicu uz reč maca, jer i u tom slučaju smatramo da je dete usvojilo reč. VAŽNA NAPOMENA: Ukoliko se u Vašoj kući umesto navedene reči koristi neka druga reč, molimo da pored nje upišete tu drugu reč. Na primer, nana pored baka, ker pored pas, i slično. NA KRAJU SVAKE TABELE MOŽETE NAĆI PRAZNA POLJA U KOJA MOŽETE UNETI JOŠ REČI KOJE VAŠE DETE KORISTI, A KOJE OVDE NISU NAVEDENE.",
+     "text": "Deca razumeju mnogo više reči nego što mogu da kažu. Pri tome se međusobno razlikuju prema broju reči koje razumeju i koriste. U narednom periodu, većinu ovih reči pronaći ćete i kod Vašeg deteta. U ovom trenutku smo posebno zainteresovani za reči koje Vaše dete govori. Molimo Vas da pročitate spisak koji sledi i obeležite one reči koje ste čuli da Vaše dete kaže. Ukoliko Vaše dete izgovara reč na malo drugačiji način (npr. kaže jabu umesto jabuka ili jota umesto lopta), obeležite odgovarajuću kućicu i u tom slučaju, jer smatramo da je tu reč dete usvojilo. Isto tako, ukoliko Vaše dete neku reč koristi na malo drugačiji način, npr. kaže maca za sve četvoronožne životinje, obeležite odgovarajuću kućicu uz reč maca, jer i u tom slučaju smatramo da je dete usvojilo reč.",
      "sections": [
       {
        "id": "sounds",
@@ -49,7 +49,7 @@
       {
        "id": "body_parts",
        "title": "7. DELOVI TELA",
-       "text": "* bilo koja reč koja se koristi u porodici da označi polni organ, npr. piša, koka i sl. (dopisati reč)",
+       "text": "* bilo koja reč koja se koristi u porodici da označi polni organ, npr. piša, koka i sl.",
        "page": 7
       },
       {
@@ -73,13 +73,13 @@
       {
        "id": "places",
        "title": "11. MESTA GDE SE MOŽE IĆI",
-       "text": "* ili reč koja se upotrebljava u porodici (dopisati reč)",
+       "text": "* ili reč koja se upotrebljava u porodici",
        "page": 11
       },
       {
        "id": "people",
        "title": "12. OSOBE",
-       "text": "* ili reč koja se upotrebljava u porodici (dopisati reč)",
+       "text": "* ili reč koja se upotrebljava u porodici",
        "page": 12
       },
       {

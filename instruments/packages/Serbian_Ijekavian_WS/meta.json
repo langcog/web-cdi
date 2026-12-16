@@ -8,7 +8,7 @@
      "id": "word",
      "type": "checkbox",
      "title": "A. DJEČJI RJEČNIK",
-     "text": "Djeca razumiju mnogo više riječi nego što mogu da kažu. Pri tome se međusobno razlikuju prema broju riječi koje razumiju i koriste. U narednom periodu, većinu ovih riječi pronaći ćete i kod Vašeg djeteta. U ovom trenutku smo posebno zainteresovani za riječi koje Vaše dijete govori. Molimo Vas da pročitate spisak koji slijedi i obilježite one riječi koje ste čuli da Vaše dijete kaže. Ukoliko Vaše dijete izgovara riječ na malo drugačiji način (npr. kaže jabu umjesto jabuka ili jota umjesto lopta), obilježite odgovarajuću kućicu i u tom slučaju, jer smatramo da je tu riječ dijete usvojilo. Isto tako, ukoliko Vaše dijete neku riječ koristi na malo drugačiji način, npr. kaže maca za sve četvoronožne životinje, obilježite odgovarajuću kućicu uz riječ maca, jer i u tom slučaju smatramo da je dijete usvojilo riječ. VAŽNA NAPOMENA: Ukoliko se u Vašoj kući umjesto navedene riječi koristi neka druga riječ, molimo Vas da pored nje obavezno upišete tu drugu riječ. Na primjer, nana pored baka, ker ili av-av pored pas, i slično. NA KRAJU SVAKE TABELE MOŽETE NAĆI PRAZNA POLJA U KOJA MOŽETE UNIJETI JOŠ RIJEČI KOJE VAŠE DIJETE KORISTI, A KOJE OVDJE NISU NAVEDENE.",
+     "text": "Djeca razumiju mnogo više riječi nego što mogu da kažu. Pri tome se međusobno razlikuju prema broju riječi koje razumiju i koriste. U narednom periodu, većinu ovih riječi pronaći ćete i kod Vašeg djeteta. U ovom trenutku smo posebno zainteresovani za riječi koje Vaše dijete govori. Molimo Vas da pročitate spisak koji slijedi i obilježite one riječi koje ste čuli da Vaše dijete kaže. Ukoliko Vaše dijete izgovara riječ na malo drugačiji način (npr. kaže jabu umjesto jabuka ili jota umjesto lopta), obilježite odgovarajuću kućicu i u tom slučaju, jer smatramo da je tu riječ dijete usvojilo. Isto tako, ukoliko Vaše dijete neku riječ koristi na malo drugačiji način, npr. kaže maca za sve četvoronožne životinje, obilježite odgovarajuću kućicu uz riječ maca, jer i u tom slučaju smatramo da je dijete usvojilo riječ.",
      "sections": [
       {
        "id": "sounds",
@@ -49,7 +49,7 @@
       {
        "id": "body_parts",
        "title": "7. DIJELOVI TIJELA",
-       "text": "* bilo koja riječ koja se koristi u porodici da označi polni organ, npr. piša, koka i sl. (dopisati riječ)",
+       "text": "* bilo koja riječ koja se koristi u porodici da označi polni organ, npr. piša, koka i sl.",
        "page": 7
       },
       {
@@ -73,13 +73,13 @@
       {
        "id": "places",
        "title": "11. MJESTA GDJE SE MOŽE IĆI",
-       "text": "* ili riječ koja se upotrebljava u porodici (dopisati riječ)",
+       "text": "* ili riječ koja se upotrebljava u porodici",
        "page": 11
       },
       {
        "id": "people",
        "title": "12. OSOBE",
-       "text": "* ili riječ koja se upotrebljava u porodici (dopisati riječ)",
+       "text": "* ili riječ koja se upotrebljava u porodici",
        "page": 12
       },
       {
