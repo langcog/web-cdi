@@ -121,7 +121,7 @@
     if ("{{ language_code }}" == 'fr-ca') {
         language_code = "fr"
     }
-    if ("{{ language_code }}" == 'sr-latn') {
+    if (["sr-latn", "sr-latn-ijekavsk"].includes("{{ language_code }}")) {
         language_code = "sr-latin"
     }
     

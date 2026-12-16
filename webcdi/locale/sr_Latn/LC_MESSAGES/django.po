@@ -1,5 +1,6 @@
-# Serbian (Latin script) translation of Web-CDI, shared by the Ekavian and Ijekavian forms.
-# Parent-facing strings (cdi_forms) drafted 2026-12-16 in Ekavian and NOT yet reviewed by a
+# Serbian (Latin script, Ekavian) translation of Web-CDI, used by the Serbian Ekavian forms.
+# The Ijekavian forms use locale/sr_Latn@ijekavsk; keep the two catalogs in step.
+# Parent-facing strings (cdi_forms) drafted 2026-12-16 and NOT yet reviewed by a
 # Serbian speaker; researcher-facing strings and language names are untranslated.
 msgid ""
 msgstr ""

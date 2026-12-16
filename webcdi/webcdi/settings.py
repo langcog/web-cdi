@@ -1,6 +1,7 @@
 # Build paths inside the project like this: os.path.join(BASE_DIR, ...)
 import ast
 import json
+import locale
 import os
 import socket
 
@@ -466,6 +467,13 @@ AXES_BEHIND_REVERSE_PROXY = True
 
 LOCALE_PATHS = (os.path.join(BASE_DIR, "locale"),)
 
+# Serbian Ijekavian: Django turns "sr-latn-ijekavsk" into the locale
+# "sr_Latn-ijekavsk", which gettext would fall back from straight to "sr"
+# (Cyrillic), so Django's own messages ("This field is required.") came out
+# in Cyrillic. Aliasing it to the variant locale sr_Latn@ijekavsk makes gettext
+# look in locale/sr_Latn@ijekavsk, then sr_Latn (Latin), then sr.
+locale.locale_alias["sr_latn-ijekavsk"] = "sr_Latn@ijekavsk"
+
 LANGUAGES = [
     ("en", _("English")),
     ("es", _("Spanish")),
@@ -478,6 +486,7 @@ LANGUAGES = [
     ("ko", _("Korean")),
     ("ja", _("Japanese")),
     ("sr-latn", _("Serbian")),
+    ("sr-latn-ijekavsk", _("Serbian (Ijekavian)")),
 ]
 
 # this is used to find the right choices etc for a language
@@ -492,9 +501,10 @@ LANGUAGE_DICT = {
     "Korean": "ko",
     "Argentine Spanish": "es_ar",
     "Japanese": "ja",
-    # both dialects share one interface language (Serbian, Latin script)
+    # one interface language per dialect (Serbian, Latin script); the
+    # Ijekavian code is BCP 47 sr-Latn-ijekavsk, locale dir sr_Latn@ijekavsk
     "Serbian Ekavian": "sr_latn",
-    "Serbian Ijekavian": "sr_latn",
+    "Serbian Ijekavian": "sr_latn_ijekavsk",
 }
 
 LANGUAGE_TO_COUNTRY_DICT = {
