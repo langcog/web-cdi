@@ -6,7 +6,8 @@ instrument:
   min_age: 8
   max_age: 18
   script: latin
-  demographics: []
+  demographics:
+  - Serbian_Ijekavian_Split.json
 sources:
 - path: Web-CDI Updates 2026/Ready to go/Serbian (Ijekavian)/CDI I Serbian PILOT 6B Ijekavian 100515
     lektorisan_FINAL.pdf

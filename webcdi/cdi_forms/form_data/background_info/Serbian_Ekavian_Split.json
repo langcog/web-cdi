@@ -1,0 +1,344 @@
+[
+    {
+        "page": "back",
+        "contents": [
+            {
+                "fieldset": "Osnovni podaci",
+                "fields": [
+                    {
+                        "field": "birth_order"
+                    },
+                    {
+                        "field": "multi_birth_boolean",
+                        "div": [
+                            "multi_birth"
+                        ]
+                    },
+                    {
+                        "field": "birth_weight_lb",
+                        "widget_type": "Select",
+                        "choices": [
+                            {
+                                "key": "",
+                                "value": "--------"
+                            },
+                            {
+                                "key": "1.0",
+                                "value": "Manje od 3 lb 0 oz"
+                            },
+                            {
+                                "key": "3.0",
+                                "value": "3 lb 0 oz – 3 lb 7 oz"
+                            },
+                            {
+                                "key": "3.5",
+                                "value": "3 lb 8 oz – 3 lb 15 oz"
+                            },
+                            {
+                                "key": "4.0",
+                                "value": "4 lb 0 oz – 4 lb 7 oz"
+                            },
+                            {
+                                "key": "4.5",
+                                "value": "4 lb 8 oz – 4 lb 15 oz"
+                            },
+                            {
+                                "key": "5.0",
+                                "value": "5 lb 0 oz – 5 lb 7 oz"
+                            },
+                            {
+                                "key": "5.5",
+                                "value": "5 lb 8 oz – 5 lb 15 oz"
+                            },
+                            {
+                                "key": "6.0",
+                                "value": "6 lb 0 oz – 6 lb 7 oz"
+                            },
+                            {
+                                "key": "6.5",
+                                "value": "6 lb 8 oz – 6 lb 15 oz"
+                            },
+                            {
+                                "key": "7.0",
+                                "value": "7 lb 0 oz – 7 lb 7 oz"
+                            },
+                            {
+                                "key": "7.5",
+                                "value": "7 lb 8 oz – 7 lb 15 oz"
+                            },
+                            {
+                                "key": "8.0",
+                                "value": "8 lb 0 oz – 8 lb 7 oz"
+                            },
+                            {
+                                "key": "8.5",
+                                "value": "8 lb 8 oz – 8 lb 15 oz"
+                            },
+                            {
+                                "key": "9.0",
+                                "value": "9 lb 0 oz – 9 lb 7 oz"
+                            },
+                            {
+                                "key": "9.5",
+                                "value": "9 lb 8 oz – 9 lb 15 oz"
+                            },
+                            {
+                                "key": "10.0",
+                                "value": "10 lb 0 oz ili više"
+                            },
+                            {
+                                "key": "0.0",
+                                "value": "Ne želim da odgovorim"
+                            }
+                        ]
+                    },
+                    {
+                        "field": "born_on_due_date",
+                        "div": [
+                            "early_or_late",
+                            "due_date_diff"
+                        ]
+                    }
+                ]
+            },
+            {
+                "fieldset": "Porodica",
+                "fields": [
+                    {
+                        "field": "primary_caregiver",
+                        "div": [
+                            "primary_caregiver_other"
+                        ]
+                    },
+                    {
+                        "field": "mother_yob"
+                    },
+                    {
+                        "field": "mother_education",
+                        "help": "Izaberite najviši završeni razred (12 = završena srednja škola; 16 = završen fakultet; 18 = master ili doktorat)"
+                    },
+                    {
+                        "field": "secondary_caregiver",
+                        "div": [
+                            "secondary_caregiver_other"
+                        ]
+                    },
+                    {
+                        "field": "father_yob"
+                    },
+                    {
+                        "field": "father_education",
+                        "help": "Izaberite najviši završeni razred (12 = završena srednja škola; 16 = završen fakultet; 18 = master ili doktorat)"
+                    },
+                    {
+                        "field": "annual_income",
+                        "widget_type": "Select",
+                        "choices": [
+                            {
+                                "key": "",
+                                "value": "--------"
+                            },
+                            {
+                                "key": "<25000",
+                                "value": "Manje od 25.000 $"
+                            },
+                            {
+                                "key": "25000-50000",
+                                "value": "25.000–50.000 $"
+                            },
+                            {
+                                "key": "50000-75000",
+                                "value": "50.000–75.000 $"
+                            },
+                            {
+                                "key": "75000-100000",
+                                "value": "75.000–100.000 $"
+                            },
+                            {
+                                "key": "100000-125000",
+                                "value": "100.000–125.000 $"
+                            },
+                            {
+                                "key": "125000-150000",
+                                "value": "125.000–150.000 $"
+                            },
+                            {
+                                "key": "150000-175000",
+                                "value": "150.000–175.000 $"
+                            },
+                            {
+                                "key": "175000-200000",
+                                "value": "175.000–200.000 $"
+                            },
+                            {
+                                "key": ">200000",
+                                "value": "Više od 200.000 $"
+                            },
+                            {
+                                "key": "Prefer not to disclose",
+                                "value": "Ne želim da odgovorim"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "fieldset": "Etničko poreklo deteta",
+                "fields": [
+                    {
+                        "html": "<p>Sledeće podatke prikupljamo isključivo radi izveštavanja ustanove koja finansira naše istraživanje, tj. NIH (Nacionalni institut za zdravlje SAD). NIH zahteva ove podatke kako bi osigurao kvalitet i inkluzivnost našeg istraživanja. Zahvaljujemo na saradnji, ali odgovaranje nije obavezno.</p>"
+                    },
+                    {
+                        "field": "child_hispanic_latino",
+                        "label": "Da li je Vaše dete hispanskog ili latinoameričkog porekla?:"
+                    },
+                    {
+                        "field": "child_ethnicity",
+                        "widget_type": "CheckboxSelectMultiple",
+                        "choices": [
+                            {
+                                "key": "N",
+                                "value": "Američki Indijanci / starosedeoci Aljaske"
+                            },
+                            {
+                                "key": "A",
+                                "value": "Azijati (Daleki istok, jugoistočna Azija, indijski potkontinent)"
+                            },
+                            {
+                                "key": "H",
+                                "value": "Starosedeoci Havaja ili drugih pacifičkih ostrva"
+                            },
+                            {
+                                "key": "B",
+                                "value": "Crnci ili Afroamerikanci"
+                            },
+                            {
+                                "key": "W",
+                                "value": "Belci"
+                            },
+                            {
+                                "key": "O",
+                                "value": "Drugo"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "fieldset": "Podaci o staratelju",
+                "fields": [
+                    {
+                        "field": "caregiver_info"
+                    }
+                ]
+            },
+            {
+                "fieldset": "Izloženost jeziku",
+                "fields": [
+                    {
+                        "field": "other_languages_boolean",
+                        "divs": [
+                            {
+                                "field": "other_languages",
+                                "css": "make-selectize",
+                                "div": [
+                                    "language_from",
+                                    "language_days_per_week",
+                                    "language_hours_per_day"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "fieldset": "Zdravlje",
+                "fields": [
+                    {
+                        "field": "ear_infections_boolean",
+                        "div": [
+                            "ear_infections"
+                        ]
+                    },
+                    {
+                        "field": "hearing_loss_boolean",
+                        "div": [
+                            "hearing_loss"
+                        ]
+                    },
+                    {
+                        "field": "vision_problems_boolean",
+                        "div": [
+                            "vision_problems"
+                        ]
+                    },
+                    {
+                        "field": "illnesses_boolean",
+                        "div": [
+                            "illnesses"
+                        ]
+                    },
+                    {
+                        "field": "services_boolean",
+                        "div": [
+                            "services"
+                        ]
+                    },
+                    {
+                        "field": "worried_boolean",
+                        "div": [
+                            "worried"
+                        ]
+                    },
+                    {
+                        "field": "learning_disability_boolean",
+                        "div": [
+                            "learning_disability"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "page": "front",
+        "contents": [
+            {
+                "fieldset": "Osnovni podaci",
+                "fields": [
+                    {
+                        "field": "form_filler",
+                        "div": [
+                            "form_filler_other"
+                        ]
+                    },
+                    {
+                        "field": "source_id"
+                    },
+                    {
+                        "field": "child_dob"
+                    },
+                    {
+                        "field": "age"
+                    },
+                    {
+                        "field": "sex"
+                    },
+                    {
+                        "field": "country",
+                        "div": [
+                            "zip_code"
+                        ]
+                    },
+                    {
+                        "field": "mother_yob_confirmation"
+                    },
+                    {
+                        "field": "birth_weight_confirmation_lb",
+                        "widget_type": "Select"
+                    }
+                ]
+            }
+        ]
+    }
+]

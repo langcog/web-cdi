@@ -6,7 +6,8 @@ instrument:
   min_age: 16
   max_age: 30
   script: latin
-  demographics: []
+  demographics:
+  - Serbian_Ekavian_Split.json
 sources:
 - path: Web-CDI Updates 2026/Ready to go/Serbian (Ekavian)/CDI II Serbian PILOT 6A
     Ekavian 100515_FINAL.pdf
