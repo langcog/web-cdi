@@ -720,6 +720,28 @@ def apply_instruction_edits(parts, edits):
         hits[0]["text"] = re.sub(r"\s+", " ", hits[0]["text"].replace(e["from"], e["to"])).strip()
 
 
+def apply_groups(parts, groups):
+    """Give several sections a shared heading and instructions (the "group" key).
+
+    The printed form puts a heading and its instructions (e.g. GRAMATIČKE REČI) before
+    the first section they cover; the parser reads them into that section's text.
+    Each group names its title, the sections it covers, and where in the first
+    section's text its own instructions end (text_until)."""
+    nodes = {n["id"]: n for p in parts for t in p["types"] for n in t.get("sections", [])}
+    for g in groups or []:
+        first = nodes[g["sections"][0]]
+        text = first["text"]
+        assert text.startswith(g["title"] + " "), (
+            f"group {g['id']!r}: {g['sections'][0]!r} text must start with {g['title']!r}")
+        assert text.count(g["text_until"]) == 1, (
+            f"group {g['id']!r}: {g['text_until']!r} must occur exactly once")
+        end = text.index(g["text_until"])
+        group = {"id": g["id"], "title": g["title"], "text": text[len(g["title"]):end].strip()}
+        first["text"] = text[end:]
+        for sid in g["sections"]:
+            nodes[sid]["group"] = group
+
+
 def apply_paragraphs(parts, paragraphs):
     """Start a new paragraph (blank line) before each listed text, as the printed form does.
 
@@ -811,6 +833,7 @@ def extract(package):
             if not t.get("sections"):
                 t.pop("sections", None)
     apply_instruction_edits(parts, manifest.get("instruction_edits"))
+    apply_groups(parts, manifest.get("groups"))
     apply_paragraphs(parts, manifest.get("paragraphs"))
     return manifest, rows, parts
 

@@ -46,6 +46,8 @@ decisions:
   "(dopisati reč)". There is no write-in box, and the blank rows at the end of each table are not on
   the web form; instruction_edits drops the wording that refers to them and to the paper's R/RiK
   columns.
+- GRAMATIČKE RIJEČI (printed before category 18) heads categories 18-20 on paper; it is a group
+  (heading + instructions shared by those sections), not part of the pronouns text.
 - Comma spacing is normalised (" ," and ",x" become ", ") for display.
 - Gestures A and B print NE / PONEKAD / ČESTO; they use the app's "not yet; sometimes; often" set
   for scoring parity with English. Its Serbian labels are set at publish time.
@@ -145,11 +147,15 @@ paragraphs:
 - id: word
   before: Za riječi koje Vaše dijete razumije, ali
 - id: pronouns
-  before: U ovom dijelu upitnika želimo
-- id: pronouns
-  before: U jeziku umjesto
-- id: pronouns
   before: Da li Vaše dijete razumije i koristi takve
+groups:
+- id: grammatical_words
+  title: GRAMATIČKE RIJEČI
+  sections:
+  - pronouns
+  - question_words
+  - prepositions
+  text_until: U jeziku umjesto
 todo:
 - citation, permission details
 - background questionnaire and interface language (see STATUS.md questions)

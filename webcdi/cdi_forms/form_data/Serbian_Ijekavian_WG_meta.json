@@ -136,20 +136,35 @@
       {
        "id": "pronouns",
        "title": "18. ZAMJENICE",
-       "text": "GRAMATIČKE RIJEČI\n\nU ovom dijelu upitnika želimo da saznamo da li je Vaše dijete počelo da usvaja gramatiku maternjeg jezika. Zbog toga Vam postavljamo detaljnija pitanja o tome KAKO dijete razumije i koristi jezik. Obratite pažnju na to da li Vaše dijete razumije i koristi gramatičke riječi ili ne.\n\nU jeziku umjesto imena neke osobe ili naziva predmeta možemo koristiti riječi koje se zovu zamjenice, kao što su ja, ti, on, mi, vi, moj, tvoj, njega i slično. Takve riječi imamo u iskazima kao što su: Ja pišem, Ona sjedi, Moja lopta, Vidi ga, i sl.\n\nDa li Vaše dijete razumije i koristi takve riječi? U ponuđenoj tabeli pronađite one zamjenice koje Vaše dijete razumije i one koje razumije i kaže.",
-       "page": 21
+       "text": "U jeziku umjesto imena neke osobe ili naziva predmeta možemo koristiti riječi koje se zovu zamjenice, kao što su ja, ti, on, mi, vi, moj, tvoj, njega i slično. Takve riječi imamo u iskazima kao što su: Ja pišem, Ona sjedi, Moja lopta, Vidi ga, i sl.\n\nDa li Vaše dijete razumije i koristi takve riječi? U ponuđenoj tabeli pronađite one zamjenice koje Vaše dijete razumije i one koje razumije i kaže.",
+       "page": 21,
+       "group": {
+        "id": "grammatical_words",
+        "title": "GRAMATIČKE RIJEČI",
+        "text": "U ovom dijelu upitnika želimo da saznamo da li je Vaše dijete počelo da usvaja gramatiku maternjeg jezika. Zbog toga Vam postavljamo detaljnija pitanja o tome KAKO dijete razumije i koristi jezik. Obratite pažnju na to da li Vaše dijete razumije i koristi gramatičke riječi ili ne."
+       }
       },
       {
        "id": "question_words",
        "title": "19. UPITNE RIJEČI",
        "text": "Da li Vaše dijete koristi neke od upitnih riječi kao što su npr. šta ili gdje? U ponuđenoj tabeli označite one riječi koje Vaše dijete razumije ili razumije i kaže.",
-       "page": 22
+       "page": 22,
+       "group": {
+        "id": "grammatical_words",
+        "title": "GRAMATIČKE RIJEČI",
+        "text": "U ovom dijelu upitnika želimo da saznamo da li je Vaše dijete počelo da usvaja gramatiku maternjeg jezika. Zbog toga Vam postavljamo detaljnija pitanja o tome KAKO dijete razumije i koristi jezik. Obratite pažnju na to da li Vaše dijete razumije i koristi gramatičke riječi ili ne."
+       }
       },
       {
        "id": "prepositions",
        "title": "20. PRIJEDLOZI",
        "text": "Prijedlozi su riječi koje označavaju odnose među osobama ili predmetima. Da li Vaše dijete razumije ili razumije i kaže prijedloge kao u dolje navedenim primjerima? (prijedloga):",
-       "page": 23
+       "page": 23,
+       "group": {
+        "id": "grammatical_words",
+        "title": "GRAMATIČKE RIJEČI",
+        "text": "U ovom dijelu upitnika želimo da saznamo da li je Vaše dijete počelo da usvaja gramatiku maternjeg jezika. Zbog toga Vam postavljamo detaljnija pitanja o tome KAKO dijete razumije i koristi jezik. Obratite pažnju na to da li Vaše dijete razumije i koristi gramatičke riječi ili ne."
+       }
       }
      ]
     }
