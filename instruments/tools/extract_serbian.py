@@ -718,7 +718,7 @@ def apply_instruction_edits(parts, edits):
         hits = [n for n in nodes.get(e["id"], []) if e["from"] in n.get("text", "")]
         assert len(hits) == 1 and hits[0]["text"].count(e["from"]) == 1, (
             f"instruction edit for {e['id']!r}: {e['from']!r} must occur exactly once")
-        hits[0]["text"] = re.sub(r"\s+", " ", hits[0]["text"].replace(e["from"], e["to"])).strip()
+        hits[0]["text"] = re.sub(r"[ \t]+", " ", hits[0]["text"].replace(e["from"], e["to"])).strip()
 
 
 def apply_item_markup(rows, markup):
@@ -785,8 +785,13 @@ def extract(package):
             nxt_line = all_lines[pi + 1]["text"]
             if nxt_line.isupper() and not LETTERED.match(nxt_line):
                 title.append(nxt_line)
+            n_title = len(title)  # heading lines
             title = re.sub(r"^(PRVI|DRUGI) (DEO|DIO)\s*", r"\1 \2: ", " ".join(title)).rstrip(": ")
             part_title = clean(title)
+            # text printed between the part heading and its first section (WS part II)
+            first = next(i for i, L in enumerate(all_lines)
+                         if i > pi and re.match(specs[0]["start"], L["text"]))
+            part_intro = join(L["text"] for L in all_lines[pi + n_title:first])
             types = collections.OrderedDict()
             for spec in specs:
                 if spec["kind"] == "vocabulary":
@@ -826,7 +831,8 @@ def extract(package):
                 else:  # starts mid-section at an instruction: no title of its own
                     section = {"id": spec["cat"], "title": "", "text": join([strip_labels(head["text"]), intro])}
                 t["sections"].append(section)
-            parts.append({"id": part_id, "title": part_title, "types": list(types.values())})
+            parts.append({"id": part_id, "title": part_title, "types": list(types.values()),
+                          "intro": part_intro})
 
     apply_corrections(rows, manifest.get("corrections"))
     apply_item_markup(rows, manifest.get("item_markup"))
@@ -847,6 +853,11 @@ def extract(package):
                 t["text"] = s.get("text", "")
             if not t.get("sections"):
                 t.pop("sections", None)
+        # the part's intro opens its first page, as on paper (parts have no text of their own)
+        intro = p.pop("intro")
+        if intro:
+            t0 = p["types"][0]
+            t0["text"] = intro + ("\n\n" + t0["text"] if t0.get("text") else "")
     apply_instruction_edits(parts, manifest.get("instruction_edits"))
     apply_groups(parts, manifest.get("groups"))
     apply_paragraphs(parts, manifest.get("paragraphs"))
