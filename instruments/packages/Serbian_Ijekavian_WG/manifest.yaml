@@ -139,6 +139,17 @@ instruction_edits:
   from: ' (dopisati riječ)'
   to: ''
   reason: the web form has no write-in fields
+paragraphs:
+- id: word
+  before: Ukoliko Vaše dijete izgovara
+- id: word
+  before: Za riječi koje Vaše dijete razumije, ali
+- id: pronouns
+  before: U ovom dijelu upitnika želimo
+- id: pronouns
+  before: U jeziku umjesto
+- id: pronouns
+  before: Da li Vaše dijete razumije i koristi takve
 todo:
 - citation, permission details
 - background questionnaire and interface language (see STATUS.md questions)

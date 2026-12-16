@@ -8,7 +8,7 @@
      "id": "word",
      "type": "checkbox",
      "title": "A. DJEČJI RJEČNIK",
-     "text": "Djeca razumiju mnogo više riječi nego što mogu da kažu. Pri tome se međusobno razlikuju prema broju riječi koje razumiju i koriste. U narednom periodu, većinu ovih riječi pronaći ćete i kod Vašeg djeteta. U ovom trenutku smo posebno zainteresovani za riječi koje Vaše dijete govori. Molimo Vas da pročitate spisak koji slijedi i obilježite one riječi koje ste čuli da Vaše dijete kaže. Ukoliko Vaše dijete izgovara riječ na malo drugačiji način (npr. kaže jabu umjesto jabuka ili jota umjesto lopta), obilježite odgovarajuću kućicu i u tom slučaju, jer smatramo da je tu riječ dijete usvojilo. Isto tako, ukoliko Vaše dijete neku riječ koristi na malo drugačiji način, npr. kaže maca za sve četvoronožne životinje, obilježite odgovarajuću kućicu uz riječ maca, jer i u tom slučaju smatramo da je dijete usvojilo riječ.",
+     "text": "Djeca razumiju mnogo više riječi nego što mogu da kažu. Pri tome se međusobno razlikuju prema broju riječi koje razumiju i koriste. U narednom periodu, većinu ovih riječi pronaći ćete i kod Vašeg djeteta. U ovom trenutku smo posebno zainteresovani za riječi koje Vaše dijete govori. Molimo Vas da pročitate spisak koji slijedi i obilježite one riječi koje ste čuli da Vaše dijete kaže.\n\nUkoliko Vaše dijete izgovara riječ na malo drugačiji način (npr. kaže jabu umjesto jabuka ili jota umjesto lopta), obilježite odgovarajuću kućicu i u tom slučaju, jer smatramo da je tu riječ dijete usvojilo. Isto tako, ukoliko Vaše dijete neku riječ koristi na malo drugačiji način, npr. kaže maca za sve četvoronožne životinje, obilježite odgovarajuću kućicu uz riječ maca, jer i u tom slučaju smatramo da je dijete usvojilo riječ.",
      "sections": [
       {
        "id": "sounds",
@@ -230,7 +230,7 @@
      "type": "checkbox",
      "title": "5. POMOĆNI GLAGOLI I ODRIČNI OBLICI GLAGOLA",
      "page": 32,
-     "text": "Ranije smo Vas pitali o tome koje glagole Vaše dijete koristi. U srpskom jeziku služimo se i takozvanim pomoćnim glagolima i odričnim oblicima glagola. Označite koje riječi koristi Vaše dijete oslanjajući se na primjere ponuđene u tabeli. OBLICI GLAGOLA PRIMERI"
+     "text": "Ranije smo Vas pitali o tome koje glagole Vaše dijete koristi. U srpskom jeziku služimo se i takozvanim pomoćnim glagolima i odričnim oblicima glagola. Označite koje riječi koristi Vaše dijete oslanjajući se na primjere ponuđene u tabeli."
     },
     {
      "id": "verb_form",
@@ -240,7 +240,7 @@
       {
        "id": "person",
        "title": "6. OSTALI OBLICI GLAGOLA: LICE I VRIJEME",
-       "text": "6a. LICE U jeziku možemo razlikovati ko obavlja neku aktivnost, na primjer čitam, čitaš, čita, čitamo, čitate, čitaju. Da li se u govoru Vašeg djeteta može razlikovati ko obavlja neku aktivnost? Na primjer:",
+       "text": "6a. LICE\n\nU jeziku možemo razlikovati ko obavlja neku aktivnost, na primjer čitam, čitaš, čita, čitamo, čitate, čitaju. Da li se u govoru Vašeg djeteta može razlikovati ko obavlja neku aktivnost? Na primjer:",
        "page": 33
       },
       {
@@ -262,7 +262,7 @@
      "type": "radiobutton",
      "title": "7. “RIJEČI SA GREŠKOM” (UOPŠTAVANJA)",
      "page": 36,
-     "text": "Djeca često drugačije označavaju završetak riječi, npr. Oni skačeju po krevetu, To su pasulji, Spavaju mali zecovi. Takve “greške” su tipične za djecu i u stvari pokazuju da njihov jezički razvoj dobro napreduje. Molimo Vas da među navedenim “riječima sa greškom” označite da li ih koristi Vaše dijete. U zagradi je naveden standardni oblik te riječi."
+     "text": "Djeca često drugačije označavaju završetak riječi, npr. Oni skačeju po krevetu, To su pasulji, Spavaju mali zecovi. Takve “greške” su tipične za djecu i u stvari pokazuju da njihov jezički razvoj dobro napreduje.\n\nMolimo Vas da među navedenim “riječima sa greškom” označite da li ih koristi Vaše dijete. U zagradi je naveden standardni oblik te riječi."
     },
     {
      "id": "overgeneralization_examples",
@@ -283,7 +283,7 @@
      "type": "radiobutton",
      "title": "9. SLOŽENOST",
      "page": 39,
-     "text": "U ovom poglavlju opisujemo situacije u kojima se vidi da djeca raspolažu iskazima različite složenosti. Molimo Vas da pročitate opise situacija i da pokušate da odredite kakve iskaze izgovara Vaše dijete, tj. koliko su oni složeni. Razmotrite to na sljedećim primjerima:"
+     "text": "U ovom poglavlju opisujemo situacije u kojima se vidi da djeca raspolažu iskazima različite složenosti. Molimo Vas da pročitate opise situacija i da pokušate da odredite kakve iskaze izgovara Vaše dijete, tj. koliko su oni složeni.\n\nRazmotrite to na sljedećim primjerima:"
     },
     {
      "id": "sentence_examples",

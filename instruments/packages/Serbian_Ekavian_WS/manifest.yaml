@@ -98,6 +98,19 @@ instruction_edits:
   from: ' (dopisati reč)'
   to: ''
   reason: the web form has no write-in fields
+- id: helping_verb
+  from: ' OBLICI GLAGOLA PRIMERI'
+  to: ''
+  reason: column headers of the paper table, not instructions
+paragraphs:
+- id: word
+  before: Ukoliko Vaše dete izgovara
+- id: person
+  before: U jeziku možemo razlikovati
+- id: overgeneralization
+  before: Molimo Vas da među navedenim
+- id: complexity
+  before: Razmotrite to na sledećim
 todo:
 - citation, permission details
 - background questionnaire and interface language (see STATUS.md questions)

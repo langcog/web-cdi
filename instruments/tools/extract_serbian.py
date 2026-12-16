@@ -720,6 +720,18 @@ def apply_instruction_edits(parts, edits):
         hits[0]["text"] = re.sub(r"\s+", " ", hits[0]["text"].replace(e["from"], e["to"])).strip()
 
 
+def apply_paragraphs(parts, paragraphs):
+    """Start a new paragraph (blank line) before each listed text, as the printed form does.
+
+    The PDF's paragraph gaps are not kept by the parsers; the manifest lists them."""
+    nodes = {n["id"]: n for p in parts for t in p["types"] for n in [t] + t.get("sections", [])}
+    for e in paragraphs or []:
+        text = nodes[e["id"]]["text"]
+        assert text.count(" " + e["before"]) == 1, (
+            f"paragraph break for {e['id']!r}: {e['before']!r} must occur exactly once, mid-text")
+        nodes[e["id"]]["text"] = text.replace(" " + e["before"], "\n\n" + e["before"])
+
+
 def form_of(package):
     return package.rsplit("_", 1)[1]
 
@@ -799,6 +811,7 @@ def extract(package):
             if not t.get("sections"):
                 t.pop("sections", None)
     apply_instruction_edits(parts, manifest.get("instruction_edits"))
+    apply_paragraphs(parts, manifest.get("paragraphs"))
     return manifest, rows, parts
 
 

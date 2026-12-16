@@ -8,7 +8,7 @@
      "id": "word",
      "type": "checkbox",
      "title": "A. DEČIJI REČNIK",
-     "text": "Deca razumeju mnogo više reči nego što mogu da kažu. Pri tome se međusobno razlikuju prema broju reči koje razumeju i koriste. U narednom periodu, većinu ovih reči pronaći ćete i kod Vašeg deteta. U ovom trenutku smo posebno zainteresovani za reči koje Vaše dete govori. Molimo Vas da pročitate spisak koji sledi i obeležite one reči koje ste čuli da Vaše dete kaže. Ukoliko Vaše dete izgovara reč na malo drugačiji način (npr. kaže jabu umesto jabuka ili jota umesto lopta), obeležite odgovarajuću kućicu i u tom slučaju, jer smatramo da je tu reč dete usvojilo. Isto tako, ukoliko Vaše dete neku reč koristi na malo drugačiji način, npr. kaže maca za sve četvoronožne životinje, obeležite odgovarajuću kućicu uz reč maca, jer i u tom slučaju smatramo da je dete usvojilo reč.",
+     "text": "Deca razumeju mnogo više reči nego što mogu da kažu. Pri tome se međusobno razlikuju prema broju reči koje razumeju i koriste. U narednom periodu, većinu ovih reči pronaći ćete i kod Vašeg deteta. U ovom trenutku smo posebno zainteresovani za reči koje Vaše dete govori. Molimo Vas da pročitate spisak koji sledi i obeležite one reči koje ste čuli da Vaše dete kaže.\n\nUkoliko Vaše dete izgovara reč na malo drugačiji način (npr. kaže jabu umesto jabuka ili jota umesto lopta), obeležite odgovarajuću kućicu i u tom slučaju, jer smatramo da je tu reč dete usvojilo. Isto tako, ukoliko Vaše dete neku reč koristi na malo drugačiji način, npr. kaže maca za sve četvoronožne životinje, obeležite odgovarajuću kućicu uz reč maca, jer i u tom slučaju smatramo da je dete usvojilo reč.",
      "sections": [
       {
        "id": "sounds",
@@ -230,7 +230,7 @@
      "type": "checkbox",
      "title": "5. POMOĆNI GLAGOLI I ODRIČNI OBLICI GLAGOLA",
      "page": 32,
-     "text": "Prethodno smo Vas pitali koje glagole Vaše dete koristi. U srpskom jeziku služimo se i takozvanim pomoćnim glagolima i odričnim oblicima glagola. Označite koje reči koristi Vaše dete oslanjajući se na primere ponuđene u tabeli. OBLICI GLAGOLA PRIMERI"
+     "text": "Prethodno smo Vas pitali koje glagole Vaše dete koristi. U srpskom jeziku služimo se i takozvanim pomoćnim glagolima i odričnim oblicima glagola. Označite koje reči koristi Vaše dete oslanjajući se na primere ponuđene u tabeli."
     },
     {
      "id": "verb_form",
@@ -240,7 +240,7 @@
       {
        "id": "person",
        "title": "6. OSTALI OBLICI GLAGOLA: LICE I VREME",
-       "text": "6a. LICE U jeziku možemo razlikovati ko obavlja neku aktivnost, na primer čitam, čitaš, čita, čitamo, čitate, čitaju. Da li se u govoru Vašeg deteta može razlikovati ko obavlja neku aktivnost? Na primer:",
+       "text": "6a. LICE\n\nU jeziku možemo razlikovati ko obavlja neku aktivnost, na primer čitam, čitaš, čita, čitamo, čitate, čitaju. Da li se u govoru Vašeg deteta može razlikovati ko obavlja neku aktivnost? Na primer:",
        "page": 33
       },
       {
@@ -262,7 +262,7 @@
      "type": "radiobutton",
      "title": "7. “REČI SA GREŠKOM” (UOPŠTAVANJA)",
      "page": 36,
-     "text": "Deca često drugačije označavaju završetak reči, npr. Oni skačeju po krevetu, To su pasulji, Spavaju mali zecovi. Takve \"greške\" su tipične za decu i u stvari pokazuju da njihov jezički razvoj dobro napreduje. Molimo Vas da među navedenim “rečima sa greškom” označite one koje koristi Vaše dete. U zagradi je naveden standardni oblik te reči."
+     "text": "Deca često drugačije označavaju završetak reči, npr. Oni skačeju po krevetu, To su pasulji, Spavaju mali zecovi. Takve \"greške\" su tipične za decu i u stvari pokazuju da njihov jezički razvoj dobro napreduje.\n\nMolimo Vas da među navedenim “rečima sa greškom” označite one koje koristi Vaše dete. U zagradi je naveden standardni oblik te reči."
     },
     {
      "id": "overgeneralization_examples",
@@ -283,7 +283,7 @@
      "type": "radiobutton",
      "title": "9. SLOŽENOST",
      "page": 39,
-     "text": "U ovom poglavlju opisujemo situacije u kojima se vidi da deca raspolažu iskazima različite složenosti. Molimo Vas da pročitate opise situacija i da pokušate da odredite kakve iskaze izgovara Vaše dete, tj. koliko su oni složeni. Razmotrite to na sledećim primerima:"
+     "text": "U ovom poglavlju opisujemo situacije u kojima se vidi da deca raspolažu iskazima različite složenosti. Molimo Vas da pročitate opise situacija i da pokušate da odredite kakve iskaze izgovara Vaše dete, tj. koliko su oni složeni.\n\nRazmotrite to na sledećim primerima:"
     },
     {
      "id": "sentence_examples",
