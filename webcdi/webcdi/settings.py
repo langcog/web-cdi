@@ -278,7 +278,11 @@ MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
     "webcdi.middleware.AdminLocaleMiddleware",
+    "webcdi.middleware.TestSiteMiddleware",
 ]
+
+# Public test site (staging with synthetic data): banner on every page, no indexing
+TEST_SITE = is_true(os.environ.get("TEST_SITE", False))
 
 # Log in with username or email (#722). ModelBackend stays listed so sessions
 # created before the change remain valid; it only matches exact usernames,
@@ -430,6 +434,9 @@ JSON_LOGGING = {
         "debug": {"level": "DEBUG"},
         "weasyprint": {"level": "WARNING"},
         "fontTools": {"level": "WARNING"},
+        # requests for another host (scanners using the load balancer's IP)
+        # still get a 400 in the request log, but are not errors worth an alert
+        "django.security.DisallowedHost": {"level": "CRITICAL"},
     },
 }
 if os.environ.get("LOG_FORMAT") == "json":

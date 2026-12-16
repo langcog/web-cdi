@@ -5,7 +5,7 @@ description: Orientation for developing and operating Web-CDI (webcdi.org — th
 
 # Web-CDI
 
-Snapshot **2026-11-28**, after the move to Google Cloud (2026-11-19).
+Snapshot **2026-12-10**, after the move to Google Cloud (2026-11-19).
 Consolidates Henry Mehta's wiki (github.com/langcog/web-cdi/wiki), the 2026
 modernization, QA and cutover sessions, and the new-instruments campaign. Branch/PR/issue facts go stale — check
 `gh pr list` / `gh issue list` before relying on them. Setup basics live in
@@ -42,7 +42,7 @@ and Spanish Long + CAT forms require a paid Brookes Publishing code.
 | Env | Where | Notes |
 |---|---|---|
 | GCP production | webcdi.org; Cloud Run `webcdi-production`, project `hs-langcog-webcdi-prod` | **live since 2026-11-19**; each merge to master deploys here after approval (mcfrank or mikabr) |
-| GCP staging | Cloud Run `webcdi-staging`, project `hs-langcog-webcdi` | merges to master deploy here automatically, before production; private (Google sign-in), scrubbed copy of production |
+| GCP staging | Cloud Run `webcdi-staging`, project `hs-langcog-webcdi` | merges to master deploy here automatically, before production; **public test site with synthetic data only** (since 2026-12-10) |
 | AWS `Webcdi-env-2` | — (DNS no longer points to it) | **retired, read-only** (writes stopped at the cutover); kept until decommissioning (#689, from about 2026-12-19) |
 
 Details, operations and what needs Google Cloud roles:

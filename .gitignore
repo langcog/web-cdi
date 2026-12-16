@@ -46,6 +46,7 @@ forms/
 
 # OpenTofu working files (lock file is committed)
 **/.terraform/
+**/.terraform-*/
 *.tfstate
 *.tfstate.backup
 *.tfplan

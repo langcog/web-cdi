@@ -41,7 +41,7 @@
                     <p class="lead"> {{ data.type.instructions|capfirst|linebreaksbr }}</p>
                 </div>
                 {% if data.type.instructions|length > 0 %}
-                    <a href="#sectionInstructions{{data.type.id}}" data-toggle="collapse" id="section_instructions_title">
+                    <a href="#sectionInstructions{{data.type.id}}" data-toggle="collapse" id="section_instructions_title" aria-controls="sectionInstructions{{data.type.id}}" aria-expanded="false">
                         {% trans "Hide/Show Instructions: " %} <i class="material-icons">arrow_drop_up</i>
                     </a>
                 {% endif %}
@@ -163,51 +163,33 @@
     {% endif %}
 
     <script>
-        // Scripts to set state of instructions (show/hide)
-        function setCookie(name,value,days) {
-            console.log(name, value, days)
-            var expires = "";
-            if (days) {
-                var date = new Date();
-                date.setTime(date.getTime() + (days*24*60*60*1000));
-                expires = "; expires=" + date.toUTCString();
+        // Instructions open the first time a parent sees them and stay closed on
+        // later pages that repeat the same text, until the text changes. A parent's
+        // own Hide/Show choice for that text wins. Remembered per administration.
+        $(function() {
+            var box = $("#sectionInstructions{{ data.type.id }}");
+            var toggle = $("#section_instructions_title");
+            if (!box.length || !toggle.length) return;
+            var text = $.trim(box.text()), hash = 5381;
+            for (var i = 0; i < text.length; i++) hash = (hash * 33 + text.charCodeAt(i)) | 0;
+            var key = "webcdi-instructions:{{ object.url_hash }}:" + (hash >>> 0).toString(36);
+            var state = null;  // null: never shown; "seen": shown once; "shown"/"hidden": parent's choice
+            try { state = window.localStorage.getItem(key); } catch (e) {}
+            function mark(open) {
+                toggle.attr("aria-expanded", open ? "true" : "false");
+                toggle.find(".material-icons").text(open ? "arrow_drop_up" : "arrow_drop_down");
             }
-            document.cookie = name + "=" + (value || "")  + expires + "; path=/;SameSite=Strict";
-        }
-        function getCookie(name) {
-            var nameEQ = name + "=";
-            var ca = document.cookie.split(';');
-            for(var i=0;i < ca.length;i++) {
-                var c = ca[i];
-                while (c.charAt(0)==' ') c = c.substring(1,c.length);
-                if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length,c.length);
-            }
-            return null;
-        }
-        function eraseCookie(name) {   
-            document.cookie = name +'=; Path=/; Expires=Thu, 01 Jan 1970 00:00:01 GMT;';
-        }
-        window.onload = function() {
-            state = getCookie('sectionInstructions{{data.type.id}}')
-            console.log('State onload: ', state)
-            if (state == 1) {
-                $("#sectionInstructions{{data.type.id}}").collapse('hide');
-                $('#section_instructions_title').addClass("collaped");
-                $("#section_instructions_title").attr("aria-expanded","false");
-            } else {
-                $("#sectionInstructions{{data.type.id}}").collapse('show');
-                $('#section_instructions_title').addClass("collaped");
-                $("#section_instructions_title").attr("aria-expanded","true");
-               
-            }
-            state = getCookie('sectionInstructions{{data.type.id}}')
-            console.log('State onload 2: ', state)
-        }
-        $("#section_instructions_title").click(function(){
-            $("#sectionInstructions{{data.type.id}}").collapse('toggle');
-            state = state % 2 + 1
-            console.log('State setting: ', state)
-            setCookie('sectionInstructions{{data.type.id}}',state,1) 
+            var open = state === null || state === "shown";
+            box.toggleClass("show", open);
+            mark(open);
+            try { if (state === null) window.localStorage.setItem(key, "seen"); } catch (e) {}
+            // Bootstrap's data-toggle opens and closes the box; record the parent's
+            // choice as the click happens, not after the animation
+            box.on("show.bs.collapse hide.bs.collapse", function(e) {
+                var opening = e.type === "show";
+                mark(opening);
+                try { window.localStorage.setItem(key, opening ? "shown" : "hidden"); } catch (e) {}
+            });
         });
     </script>
     <script>

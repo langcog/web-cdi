@@ -2,7 +2,7 @@ import logging
 from unittest import mock
 
 from django.conf import settings
-from django.test import SimpleTestCase, override_settings, tag
+from django.test import SimpleTestCase, TestCase, override_settings, tag
 from django.utils.log import AdminEmailHandler, configure_logging
 
 from webcdi.settings import (JSON_LOGGING, _csrf_trusted_origins,
@@ -26,6 +26,31 @@ class JsonLoggingTest(SimpleTestCase):
         ):
             logging.getLogger("django.request").error("Internal Server Error: /x/")
         emit.assert_not_called()
+
+
+@tag("settings")
+class DisallowedHostLoggingTest(SimpleTestCase):
+    """Requests for an unknown host (scanners hitting the load balancer's IP)
+    get a 400 but must not log at ERROR: each one fired the "errors logged"
+    alert (2026-12-07)."""
+
+    def tearDown(self):
+        configure_logging(settings.LOGGING_CONFIG, settings.LOGGING)
+
+    def test_unknown_host_is_refused_without_an_error_log(self):
+        configure_logging(settings.LOGGING_CONFIG, JSON_LOGGING)
+        logger = logging.getLogger("django.security.DisallowedHost")
+        self.assertFalse(logger.isEnabledFor(logging.ERROR))
+        with override_settings(ALLOWED_HOSTS=["webcdi.org"]):
+            self.assertEqual(
+                self.client.get("/", HTTP_HOST="136.110.158.67").status_code, 400
+            )
+
+    def test_other_security_errors_still_log(self):
+        configure_logging(settings.LOGGING_CONFIG, JSON_LOGGING)
+        self.assertTrue(
+            logging.getLogger("django.security.csrf").isEnabledFor(logging.WARNING)
+        )
 
 
 @tag("settings")
@@ -93,3 +118,20 @@ class SpanishIncomeLabelsTest(SimpleTestCase):
             with self.subTest(language=language), translation.override(language):
                 self.assertEqual(translation.gettext("Under $25,000"), "Menos de $25,000")
                 self.assertEqual(translation.gettext("Over $200,000"), "Más de $200,000")
+
+
+@override_settings(TEST_SITE=True)
+class TestSiteBannerTest(TestCase):
+    """Staging as a public test site (#810): banner on every page, not indexed."""
+
+    def test_banner_and_noindex(self):
+        response = self.client.get("/accounts/login/")
+        self.assertContains(response, 'id="test-site-banner"', count=1)
+        self.assertEqual(response["X-Robots-Tag"], "noindex, nofollow")
+        self.assertEqual(int(response["Content-Length"]), len(response.content))
+
+    @override_settings(TEST_SITE=False)
+    def test_off_by_default(self):
+        response = self.client.get("/accounts/login/")
+        self.assertNotContains(response, "test-site-banner")
+        self.assertNotIn("X-Robots-Tag", response)

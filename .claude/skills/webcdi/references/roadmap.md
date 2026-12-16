@@ -8,7 +8,6 @@ The move to Google Cloud is done (2026-11-19). What's left is collected in
 | Item | Waiting on |
 |---|---|
 | Delete the AWS password secret and `load-from-aws` job in the production project | Mike's OK |
-| Staging: reload synthetic data, or a fresh scrubbed copy of production | Mike's choice |
 | Account cleanup: about 5,300 accounts never created a group (#722) — mark inactive, never delete | Mike's OK on the criteria |
 | #802: groups with no background form get the built-in US form; mixed currency codes in income answers | decision (Mike / Virginia) |
 | Raise `HSTS_SECONDS` | a week without HTTPS problems (from about 2026-11-26) |

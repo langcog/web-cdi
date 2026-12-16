@@ -61,7 +61,8 @@
   `scoring-and-cat.md`) — change them only with her.
 - Subject IDs are integers; zero-padded IDs are rejected at entry (#718).
 - Staging with real data is private (Google sign-in) and scrubbed; QA testers
-  get fresh test accounts.
+  get fresh test accounts. Since 2026-12-10 staging holds only synthetic data
+  and is public (Mike's decision, #831).
 
 ## Known bugs and debts (as of 2026-11-28)
 

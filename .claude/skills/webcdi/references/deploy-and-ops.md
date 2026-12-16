@@ -10,7 +10,7 @@ until decommissioning (#689, from about 2026-12-19). Infrastructure is code:
 
 | Piece | Production (`hs-langcog-webcdi-prod`) | Staging (`hs-langcog-webcdi`) |
 |---|---|---|
-| Address | https://webcdi.org via a global HTTPS load balancer (IP 136.110.158.67, Google-managed certificate); `www` and `http` redirect to `https://webcdi.org` | https://webcdi-staging-qiqpffb23q-uw.a.run.app (Google sign-in) |
+| Address | https://webcdi.org via a global HTTPS load balancer (IP 136.110.158.67, Google-managed certificate); `www` and `http` redirect to `https://webcdi.org` | https://webcdi-staging-qiqpffb23q-uw.a.run.app (public test site, synthetic data) |
 | Web service | `webcdi-production` (1 CPU, 2 GiB, one instance always warm, up to 5) | `webcdi-staging` |
 | Database | Cloud SQL `webcdi-production-db`, Postgres 16, dedicated core, backups + PITR, deletion protection | `webcdi-staging-db` |
 | Jobs (same image) | `webcdi-production-{migrate,load-instruments,scoring,monthly-report,weekly-reminder}` | `webcdi-staging-…` |
@@ -91,18 +91,28 @@ authenticates with Workload Identity Federation — no stored keys.
   credentials may still work meanwhile).
 - zsh: `$R:w`-style expansions are mangled by modifiers; write `${R}`.
 
-### Staging access
+### Staging: public test site (since 2026-12-10)
 
-Staging holds a **scrubbed copy of production**, so it is private:
-- **Browser:** Google sign-in (Identity-Aware Proxy, #725). Allowed accounts
-  are `iap_members` in the gitignored `deploy/terraform/staging.local.tfvars`
-  (never commit personal addresses). Only Stanford Google accounts get
-  through. Then log into Web-CDI normally.
-- **Scrubbed** so test clicks can't reach the outside world: completion-flag
-  URLs and redirect URLs blanked, gift-card codes replaced with
-  `STAGING-TEST-<id>`. Redo after every fresh copy (`deploy/rehearsal/`). A
-  refresh from production (or a reload of synthetic data) is pending (#810).
-- QA testers get **fresh test researcher accounts**, never real ones.
+Staging holds **only synthetic data** (`seed_synthetic_data`, #831) and is
+**public**, with a red "TEST SITE" banner on every page and `X-Robots-Tag:
+noindex` (`TEST_SITE`, Terraform `test_site`). The scrubbed production copy
+was wiped; staging no longer holds anything derived from real participants.
+- **Accounts:** `demo-researcher` (owns one demo group per instrument) and
+  `staging-admin` (superuser). Passwords are in the gitignored
+  `.claude/qa-test-logins.txt`, never in chat or the repo. Staging email goes
+  to the console log, so a tester who registers can't activate by email:
+  activate them in `/wcadmin/` as `staging-admin`, or give them the demo login.
+- **Reset** to fresh synthetic data: `deploy/README.md` ("Staging: the public
+  test site"). `cutover/day-of/runjob.py` is production-only; use
+  `gcloud run jobs execute ... --project hs-langcog-webcdi`.
+- **Checks from inside staging:** a `shell -c` with Django's test client
+  needs `HTTP_X_FORWARDED_PROTO="https"` (HTTPS_ONLY trusts the proxy
+  header), or every page is a 301.
+- `public`, `email_backend` and the old `iap_members` list live in the
+  gitignored `deploy/terraform/staging.local.tfvars`. Staging Terraform uses
+  `TF_DATA_DIR=.terraform-staging` with bucket `hs-langcog-webcdi-tfstate`.
+- Never copy production data back into a public staging. If real data is
+  ever needed again, set `public = false` (Google sign-in) first.
 
 ## Email (Postmark)
 
