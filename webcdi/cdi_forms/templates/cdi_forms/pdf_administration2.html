@@ -59,7 +59,7 @@
 
                         {% for section in type.sections %}
                             <tr><td colspan=2><h4>{{ section.title }}</h4></td></tr>
-                            <tr><td colspan=2>{{ section.text }}</td></tr>
+                            <tr><td colspan=2>{{ section.text|linebreaksbr }}</td></tr>
                             
                             {% for object in section.objects %}
                                 <tr>

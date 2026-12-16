@@ -1,4 +1,5 @@
 import datetime
+import json
 import logging
 import re
 from unittest import mock
@@ -942,6 +943,26 @@ class AdministrationUpdateViewTest(TestCase):
             with self.subTest(button=button):
                 self.client.post(self.section_url(4), payload)
                 self.assertEqual(self.resume_url(), self.section_url(resume_at))
+
+    def test_instruction_paragraphs_are_kept(self):
+        # meta "text" may hold blank lines between paragraphs (Serbian, Argentine
+        # Spanish); they used to run together. Markup in the text stays escaped.
+        real_loads = json.loads
+
+        def loads_with_paragraphs(s, *args, **kwargs):
+            data = real_loads(s, *args, **kwargs)
+            if isinstance(data, dict) and "parts" in data:
+                for part in data["parts"]:
+                    for item_type in part["types"]:
+                        item_type["text"] = "First <b>para</b>.\n\nSecond para."
+                        for section in item_type.get("sections", []):
+                            section["text"] = "Section one.\n\nSection two."
+            return data
+
+        with mock.patch("cdi_forms.views.administration_views.json.loads", loads_with_paragraphs):
+            content = self.client.get(self.section_url(1)).content.decode()
+        self.assertIn("First &lt;b&gt;para&lt;/b&gt;.<br><br>Second para.", content)
+        self.assertIn("Section one.<br><br>Section two.", content)
 
     def test_section_queries_do_not_grow_with_enablers(self):
         # the last English WS section's items are shown depending on item_760;

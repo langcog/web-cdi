@@ -38,7 +38,7 @@
             {% if data.type.subtitle %}<h3 > {{ data.type.subtitle }}</h3>{% endif %}
             {% if data.objects|length > 0 %}
                 <div id="sectionInstructions{{data.type.id}}" class="collapse" data-toggle="collapse" style="font-size: .85em;">
-                    <p class="lead"> {{ data.type.instructions | capfirst }}</p>
+                    <p class="lead"> {{ data.type.instructions|capfirst|linebreaksbr }}</p>
                 </div>
                 {% if data.type.instructions|length > 0 %}
                     <a href="#sectionInstructions{{data.type.id}}" data-toggle="collapse" id="section_instructions_title">
@@ -50,7 +50,7 @@
                     <h4 id ="{{ section.id }}" >{{ data.section.title }}</h4>
                 {% endif %}
                 {% if data.section.text %}
-                    <div class="col-md-12">{{ data.section.text }}</div>
+                    <div class="col-md-12">{{ data.section.text|linebreaksbr }}</div>
                 {% endif %}
             {% endif %}
 
