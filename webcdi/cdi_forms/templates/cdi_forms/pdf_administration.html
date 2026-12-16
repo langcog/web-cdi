@@ -57,6 +57,10 @@
                     
 
                         {% for section in type.sections %}
+                            {% ifchanged section.group.id %}{% if section.group %}
+                            <tr><td colspan=2><h4>{{ section.group.title }}</h4></td></tr>
+                            <tr><td colspan=2>{{ section.group.text|linebreaksbr }}</td></tr>
+                            {% endif %}{% endifchanged %}
                             <tr><td colspan=2><h4>{{ section.title }}</h4></td></tr>
                             <tr><td colspan=2>{{ section.text|linebreaksbr }}</td></tr>
                             

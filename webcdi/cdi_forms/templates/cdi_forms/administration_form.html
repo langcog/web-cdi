@@ -41,10 +41,21 @@
                     <p class="lead"> {{ data.type.instructions|capfirst|linebreaksbr }}</p>
                 </div>
                 {% if data.type.instructions|length > 0 %}
-                    <a href="#sectionInstructions{{data.type.id}}" data-toggle="collapse" id="section_instructions_title" aria-controls="sectionInstructions{{data.type.id}}" aria-expanded="false">
+                    <a href="#sectionInstructions{{data.type.id}}" data-toggle="collapse" id="section_instructions_title" class="instructions-toggle" aria-controls="sectionInstructions{{data.type.id}}" aria-expanded="false">
                         {% trans "Hide/Show Instructions: " %} <i class="material-icons">arrow_drop_up</i>
                     </a>
                 {% endif %}
+                {% with group=data.section.group %}{% if group %}
+                    <h4 class="instructions-group-title">{{ group.title }}</h4>
+                    {% if group.text %}
+                        <div id="groupInstructions{{ group.id }}" class="collapse" style="font-size: .85em;">
+                            <p class="lead">{{ group.text|linebreaksbr }}</p>
+                        </div>
+                        <a href="#groupInstructions{{ group.id }}" data-toggle="collapse" class="instructions-toggle" aria-controls="groupInstructions{{ group.id }}" aria-expanded="false">
+                            {% trans "Hide/Show Instructions: " %} <i class="material-icons">arrow_drop_up</i>
+                        </a>
+                    {% endif %}
+                {% endif %}{% endwith %}
            
                 {% if data.section.title %}
                     <h4 id ="{{ section.id }}" >{{ data.section.title }}</h4>
@@ -166,10 +177,11 @@
         // Instructions open the first time a parent sees them and stay closed on
         // later pages that repeat the same text, until the text changes. A parent's
         // own Hide/Show choice for that text wins. Remembered per administration.
-        $(function() {
-            var box = $("#sectionInstructions{{ data.type.id }}");
-            var toggle = $("#section_instructions_title");
-            if (!box.length || !toggle.length) return;
+        // Each box (the section's, and a group's shared by several sections) on its own.
+        $(".instructions-toggle").each(function() {
+            var toggle = $(this);
+            var box = $(toggle.attr("href"));
+            if (!box.length) return;
             var text = $.trim(box.text()), hash = 5381;
             for (var i = 0; i < text.length; i++) hash = (hash * 33 + text.charCodeAt(i)) | 0;
             var key = "webcdi-instructions:{{ object.url_hash }}:" + (hash >>> 0).toString(36);

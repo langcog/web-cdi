@@ -1,4 +1,6 @@
 import datetime
+import json
+from unittest import mock
 
 from django.contrib.auth.models import User
 from django.test import LiveServerTestCase, tag
@@ -80,8 +82,8 @@ class InstructionsCollapseTest(LiveServerFixturesMixin, LiveServerTestCase):
             and d.execute_script("return document.readyState") == "complete"
         )
 
-    def instructions_open(self):
-        box = self.selenium.find_element(By.CSS_SELECTOR, "[id^=sectionInstructions]")
+    def instructions_open(self, selector="[id^=sectionInstructions]"):
+        box = self.selenium.find_element(By.CSS_SELECTOR, selector)
         return "show" in box.get_attribute("class").split()
 
     def click_toggle(self):
@@ -118,3 +120,26 @@ class InstructionsCollapseTest(LiveServerFixturesMixin, LiveServerTestCase):
         # another administration in the same browser starts afresh
         second = self.new_administration(2)
         self.assertOpen(second, 2, True)
+
+    def test_group_instructions_collapse_on_their_own(self):
+        # a group (heading + instructions shared by sections 3-4) has its own box
+        real_loads = json.loads
+        group = {"id": "grammar", "title": "GRAMMAR WORDS", "text": "About grammar."}
+
+        def loads_with_group(text, *args, **kwargs):
+            data = real_loads(text, *args, **kwargs)
+            if isinstance(data, dict) and "parts" in data:
+                for section in data["parts"][0]["types"][0]["sections"][2:4]:
+                    section["group"] = group
+            return data
+
+        administration = self.new_administration(3)
+        group_box = "#groupInstructionsgrammar"
+        with mock.patch("cdi_forms.views.administration_views.json.loads", loads_with_group):
+            self.assertOpen(administration, 1, True)
+            self.open_section(administration, 3)
+            self.assertFalse(self.instructions_open())  # the section's, seen on 1
+            self.assertTrue(self.instructions_open(group_box))  # the group's, first time
+            self.open_section(administration, 4)
+            self.assertFalse(self.instructions_open())
+            self.assertFalse(self.instructions_open(group_box))

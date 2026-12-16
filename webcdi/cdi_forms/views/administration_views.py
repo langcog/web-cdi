@@ -535,6 +535,8 @@ class AdministrationUpdateView(AdministrationByHashMixin, UpdateView):
                 "title": None if "title" not in section else section["title"],
                 "text": "" if "text" not in section else section["text"],
                 "footnote": "" if "footnote" not in section else section["footnote"],
+                # a heading and instructions shared by several sections (meta "group")
+                "group": section.get("group"),
             }
 
         elif target == "item_type":

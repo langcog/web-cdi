@@ -964,6 +964,29 @@ class AdministrationUpdateViewTest(TestCase):
         self.assertIn("First &lt;b&gt;para&lt;/b&gt;.<br><br>Second para.", content)
         self.assertIn("Section one.<br><br>Section two.", content)
 
+    def test_section_group_heading_and_instructions(self):
+        # a meta "group" (heading + instructions shared by several sections, as
+        # Serbian's GRAMATIČKE REČI over categories 18-20) shows on each of them,
+        # in its own Hide/Show box
+        real_loads = json.loads
+        group = {"id": "grammar", "title": "GRAMMAR WORDS", "text": "About <i>grammar</i>.\n\nMore."}
+
+        def loads_with_group(s, *args, **kwargs):
+            data = real_loads(s, *args, **kwargs)
+            if isinstance(data, dict) and "parts" in data:
+                sections = data["parts"][0]["types"][0]["sections"]
+                for section in sections[1:3]:  # sections 2 and 3
+                    section["group"] = group
+            return data
+
+        with mock.patch("cdi_forms.views.administration_views.json.loads", loads_with_group):
+            pages = {n: self.client.get(self.section_url(n)).content.decode() for n in (1, 2, 3)}
+        self.assertNotIn("GRAMMAR WORDS", pages[1])
+        for n in (2, 3):
+            self.assertIn('<h4 class="instructions-group-title">GRAMMAR WORDS</h4>', pages[n])
+            self.assertIn("About &lt;i&gt;grammar&lt;/i&gt;.<br><br>More.", pages[n])
+            self.assertIn('href="#groupInstructionsgrammar" data-toggle="collapse" class="instructions-toggle"', pages[n])
+
     def test_section_queries_do_not_grow_with_enablers(self):
         # the last English WS section's items are shown depending on item_760;
         # each one's dependency used to be looked up in the database (91 queries)

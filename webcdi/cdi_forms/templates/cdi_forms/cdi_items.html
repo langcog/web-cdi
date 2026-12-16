@@ -97,6 +97,10 @@
             {% for section in type.sections %}
             <div id = "{{ section.id }}_div"  class = "page_div collapse">
 
+                {% if section.group %}
+                    <h4 class="instructions-group-title">{{ section.group.title }}</h4>
+                    {% ifchanged section.group.id %}<div class="col-md-12">{{ section.group.text|linebreaksbr }}</div>{% endifchanged %}
+                {% endif %}
                 <h4 id ="{{ section.id }}" >{{ section.title }}</h4>
                 <div class="col-md-12">{{ section.text|linebreaksbr }}</div>
                 <div class="row ">
