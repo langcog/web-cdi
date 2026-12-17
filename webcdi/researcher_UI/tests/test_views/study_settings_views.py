@@ -60,6 +60,17 @@ class AddStudyViewTest(TestCase):
         response = self.screen.as_view()(request)
         self.assertEqual(response.status_code, 200)
 
+    def test_age_slider_starts_at_instrument_ages(self):
+        # the slider default came from the instrument's name ("WS" = 16-30),
+        # which was wrong for forms normed on other ages (Turkish WS: 16-36)
+        self.client.force_login(self.user)
+        response = self.client.get(self.url)
+        self.assertEqual(response.context["instrument_ages"], {"lion": [3, 15]})
+        page = response.content.decode()
+        self.assertIn('<script id="instrument-ages" type="application/json">{"lion": [3, 15]}</script>', page)
+        self.assertIn("This form was designed for children", page)
+        self.assertNotIn("indexOf('WS')", page)
+
     def test_post_isInvalid(self):
         self.client.force_login(self.user)
         response = self.client.post(self.url, self.invalid_payload)
@@ -171,6 +182,16 @@ class UpdateStudyTest(TestCase):
         self.client.force_login(self.user)
         response = self.client.get(self.url)
         self.assertEqual(response.status_code, 200)
+
+    def test_shows_instrument_designed_ages(self):
+        self.client.force_login(self.user)
+        response = self.client.get(self.url)
+        instrument = self.study.instrument
+        self.assertEqual(
+            response.context["instrument_ages"],
+            {instrument.name: [instrument.min_age, instrument.max_age]},
+        )
+        self.assertIn("This form was designed for children", response.content.decode())
 
     def test_post_non_chargeable(self):
         self.client.force_login(self.user)
