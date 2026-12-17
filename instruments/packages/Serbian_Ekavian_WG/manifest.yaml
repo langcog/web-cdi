@@ -98,8 +98,8 @@ instruction_edits:
 - id: word
   from: 'VAŽNA NAPOMENA: Ukoliko se u Vašoj okolini koristi neka druga reč, molimo Vas da dopišete tu
     drugu reč (npr. nana pored baka, ili ker ili av-av pored pas).'
-  to: ''
-  reason: the web form has no write-in fields
+  to: 'VAŽNA NAPOMENA: Ukoliko se u Vašoj okolini koristi neka druga reč, slobodno označite navedenu reč (npr. označite baka ako kažete nana, ili pas ako kažete ker ili av-av).'
+  reason: the web form has no write-in fields; the parent checks the listed word instead (team decision 2026-12-17)
 - id: word
   from: obeležite prvu kolonu (razume R).
   to: označite „razume“.
@@ -166,6 +166,8 @@ instruction_edits:
   to: ''
   reason: the web form has no write-in fields
 paragraphs:
+- id: word
+  before: 'VAŽNA NAPOMENA:'
 - id: action_words
   before: U priloženoj tabeli naći ćete još glagola
 - id: word

@@ -63,9 +63,13 @@ decisions:
   verbs are "forms (example)". The form prints 9 helping and negative verbs; the
   2017 paper's 12 describes an earlier version (all other counts match its Table 3).
 - The two pronoun questions (a/b) and the 14 complexity items (2 to 5 printed answers
-  each) are "<b>question</b><br />answer\answer..." with the choice set (a)...(f),
-  the format the app reads for pronoun_usage and complexity items; the printed letters
-  are dropped.
+  each) are "<b>question</b><br />answer\answer...", the format the app reads for
+  pronoun_usage and complexity items; the printed letters are dropped. The pronoun
+  questions use the choice set (a)...(f). Each complexity item has its own choice set,
+  so the download records the level chosen (team decision 2026-12-17). The answers run
+  from simplest (1) to most complex, then "Još ne ..." (doesn't say these yet), e.g.
+  "1; 2; 3; not yet"; items 13-14 (can't / can continue a sentence with jer or zato
+  što, što or koji) are "no; yes".
 - Section 8 (three longest sentences) is three text boxes, as in English WS. The write-in
   lines of section 7, "other typical sentences" (p17) and "other comments" are one
   text box each.
@@ -78,8 +82,9 @@ decisions:
   helping-verb checklists (788), as English WS counts those word types; each grammar
   section has its own score. "Pronoun Usage" counts the "Zna da kaže ..." (knows how to
   say it) answers to the two pronoun questions, 0-2, following French (Quebec) WS''s
-  pronoun_usage scores. The 14 complexity items are not scored yet (question for the
-  team); the text boxes are not scored.'
+  pronoun_usage scores. "Complexity" counts the complexity items answered beyond the
+  first (simplest) answer, 0-14: levels 2-4, or "yes" on items 13-14 (team decision
+  2026-12-17); the text boxes are not scored.'
 corrections:
 - source_ref: 'p5 #8 c3 r12'
   from: torba, tašna, tobica
@@ -89,8 +94,8 @@ instruction_edits:
 - id: word
   from: 'VAŽNA NAPOMENA: Ukoliko se u Vašoj kući umesto navedene reči koristi neka druga reč, molimo da
     pored nje upišete tu drugu reč. Na primer, nana pored baka, ker pored pas, i slično.'
-  to: ''
-  reason: the web form has no write-in fields
+  to: 'VAŽNA NAPOMENA: Ukoliko se u Vašoj kući umesto navedene reči koristi neka druga reč, slobodno označite navedenu reč. Na primer, označite baka ako kažete nana, ili pas ako kažete ker.'
+  reason: the web form has no write-in fields; the parent checks the listed word instead (team decision 2026-12-17)
 - id: word
   from: NA KRAJU SVAKE TABELE MOŽETE NAĆI PRAZNA POLJA U KOJA MOŽETE UNETI JOŠ REČI KOJE VAŠE DETE KORISTI,
     A KOJE OVDE NISU NAVEDENE.
@@ -113,6 +118,8 @@ instruction_edits:
   to: ''
   reason: column headers of the paper table, not instructions
 paragraphs:
+- id: word
+  before: 'VAŽNA NAPOMENA:'
 - id: action_words
   before: U priloženoj tabeli naći ćete još glagola
 - id: word

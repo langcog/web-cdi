@@ -63,11 +63,11 @@ class CommandsTestCase(TestCase):
         call_command("03_populate_scoring", *args, **opts)
 
         scores = InstrumentScore.objects.all()
-        self.assertEqual(len(scores), 265)
+        self.assertEqual(len(scores), 267)
 
         # re-running updates in place (instrument + title are unique, #675)
         call_command("03_populate_scoring", *args, **opts)
-        self.assertEqual(InstrumentScore.objects.count(), 265)
+        self.assertEqual(InstrumentScore.objects.count(), 267)
 
     def test_populate_benchmark(self):
         args = []
@@ -99,7 +99,7 @@ class CommandsTestCase(TestCase):
         call_command("05_populate_choices", *args, **opts)
 
         items = Choices.objects.all()
-        self.assertEqual(len(items), 15)
+        self.assertEqual(len(items), 18)
 
     def test_populate_items(self):
         args = []

@@ -72,30 +72,36 @@
         "order": 12
     },
     {
+        "title": "Complexity",
+        "category": "complexity",
+        "measure": "2;3;4;yes",
+        "order": 13
+    },
+    {
         "title": "Combination Example 1",
         "category": "combination_example1",
         "measure": "complex",
-        "order": 13,
+        "order": 14,
         "kind": "list"
     },
     {
         "title": "Combination Example 2",
         "category": "combination_example2",
         "measure": "complex",
-        "order": 14,
+        "order": 15,
         "kind": "list"
     },
     {
         "title": "Combination Example 3",
         "category": "combination_example3",
         "measure": "complex",
-        "order": 15,
+        "order": 16,
         "kind": "list"
     },
     {
         "title": "Pronoun Usage",
         "category": "pronoun_usage",
         "measure": "(b)",
-        "order": 16
+        "order": 17
     }
 ]

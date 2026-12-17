@@ -170,7 +170,7 @@ SECTIONS = {
                  scoring=["combination_example1", "combination_example2", "combination_example3"],
                  pages=(15, 15), start=r"^8\. DUŽINA", end=None, titled=True),
             dict(kind="complexity", type="complexity", cat="complexity",
-                 choices="(a); (b); (c); (d); (e); (f)", pages=(16, 16),
+                 choices=lambda text: complexity_choices(text), pages=(16, 16),
                  start=r"^9\. SLOŽENOST", end=None),
             dict(kind="textbox", type="sentence_examples", cat="sentence_examples",
                  pages=(17, 17), start=r"^Ako možete", end=r"^OSTALE NAPOMENE"),
@@ -539,6 +539,20 @@ def parse_complexity(pdf, spec):
                                for n, it in sorted(items.items())]
 
 
+def complexity_choices(text):
+    """Choice set for one complexity item, so the download records the level chosen.
+
+    The printed answers run from simplest (level 1) to most complex, then "Još ne ..."
+    (doesn't say these yet): "1; 2; 3; not yet". Items 13-14 instead answer
+    "Ne može ... / Može ..." (can't / can): "no; yes". The Complexity score counts
+    every answer beyond the first (team decision 2026-12-17)."""
+    answers = text.split("<br />", 1)[1].split("\\")
+    if answers[-1].startswith("Još ne"):
+        return "; ".join(str(n) for n in range(1, len(answers))) + "; not yet"
+    assert len(answers) == 2 and answers[0].startswith("Ne može"), answers
+    return "no; yes"
+
+
 def parse_single(pdf, spec):
     head, lines = slice_lines(pdf, spec)
     body = [strip_labels(L["text"]) for L in lines]
@@ -821,8 +835,10 @@ def extract(package):
                     continue
                 head, intro, items = PARSERS[spec["kind"]](pdf, spec)
                 for k, (ref, text) in enumerate(items, start=1):
+                    choices = spec.get("choices", "")
                     rows.append({"item_type": spec["type"], "category": spec["cat"],
-                                 "choices": spec.get("choices", ""), "definition": text,
+                                 "choices": choices(text) if callable(choices) else choices,
+                                 "definition": text,
                                  "source_ref": ref, "k": k,
                                  "scoring_category": (spec["scoring"][k - 1] if isinstance(spec.get("scoring"), list)
                                                       else spec.get("scoring", "")),
