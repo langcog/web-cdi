@@ -56,7 +56,9 @@ those fixes are merged (#666). A few more are waiting on native speakers.
 [README.md](README.md) describes the pipeline. For each instrument:
 extract → validate → LLM QA → native-speaker and Advisory Board review →
 publish into the app → test → pull request → staging. One instrument per pull
-request. Record decisions in STATUS.md in the same pull request, with the
+request. New families start with `"test_site_only": true` in
+`instrument_families.json`, so they reach staging for reviewers but not
+production; removing the flag publishes them. Record decisions in STATUS.md in the same pull request, with the
 date and who decided.
 
 Ground rules:

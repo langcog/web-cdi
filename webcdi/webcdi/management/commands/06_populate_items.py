@@ -6,6 +6,8 @@ from django.apps import apps
 from django.conf import settings
 from django.core.management.base import BaseCommand
 
+from webcdi import instrument_data
+
 from cdi_forms.models import *
 from researcher_UI.models import *
 
@@ -44,12 +46,7 @@ class Command(BaseCommand):
 
     def handle(self, *args, **options):
         PROJECT_ROOT = settings.BASE_DIR
-        instruments = json.load(
-            open(
-                os.path.realpath(PROJECT_ROOT + "/static/json/instruments.json"),
-                encoding="utf8",
-            )
-        )
+        instruments = instrument_data.instruments()
         if options["language"] and options["form"]:
             input_language, input_form = options["language"], options["form"]
             input_instruments = filter(

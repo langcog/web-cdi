@@ -283,6 +283,9 @@ MIDDLEWARE = [
 
 # Public test site (staging with synthetic data): banner on every page, no indexing
 TEST_SITE = is_true(os.environ.get("TEST_SITE", False))
+# Instrument families marked "test_site_only" (under review) are loaded on the
+# test site and in development, never on production (webcdi/instrument_data.py)
+INCLUDE_TEST_SITE_ONLY_INSTRUMENTS = TEST_SITE or DEBUG
 
 # Log in with username or email (#722). ModelBackend stays listed so sessions
 # created before the change remain valid; it only matches exact usernames,
