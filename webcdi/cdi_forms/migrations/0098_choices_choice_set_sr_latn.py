@@ -1,6 +1,5 @@
-"""Serbian (Latin, Ijekavian) choice labels: the modeltranslation column for
-"sr-latn-ijekavsk", filled from cdi_form_csv/choice_options.csv (same pattern
-as 0097 for the Ekavian "sr-latn")."""
+"""Serbian (Latin) choice labels: the modeltranslation column for "sr-latn",
+filled from cdi_form_csv/choice_options.csv (same pattern as 0056 for Dutch)."""
 
 import os
 
@@ -22,13 +21,13 @@ def update_choices(apps, schema_editor):
 class Migration(migrations.Migration):
 
     dependencies = [
-        ("cdi_forms", "0097_choices_choice_set_sr_latn"),
+        ("cdi_forms", "0097_choices_choice_set_tr"),
     ]
 
     operations = [
         migrations.AddField(
             model_name="choices",
-            name="choice_set_sr_latn_ijekavsk",
+            name="choice_set_sr_latn",
             field=models.CharField(max_length=101, null=True),
         ),
         migrations.RunPython(update_choices, migrations.RunPython.noop),

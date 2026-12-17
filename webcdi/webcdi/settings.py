@@ -492,6 +492,7 @@ LANGUAGES = [
     ("he", _("Hebrew")),
     ("ko", _("Korean")),
     ("ja", _("Japanese")),
+    ("tr", _("Turkish")),
     ("sr-latn", _("Serbian")),
     ("sr-latn-ijekavsk", _("Serbian (Ijekavian)")),
 ]
@@ -508,6 +509,7 @@ LANGUAGE_DICT = {
     "Korean": "ko",
     "Argentine Spanish": "es_ar",
     "Japanese": "ja",
+    "Turkish": "tr",
     # one interface language per dialect (Serbian, Latin script); the
     # Ijekavian code is BCP 47 sr-Latn-ijekavsk, locale dir sr_Latn@ijekavsk
     "Serbian Ekavian": "sr_latn",

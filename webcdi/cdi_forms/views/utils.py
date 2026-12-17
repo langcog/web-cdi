@@ -323,6 +323,9 @@ def cdi_items(object_group, item_type, prefilled_data, item_id):
             ):
                 instruction = re.search("<b>(.+?)</b>", obj["definition"])
                 if instruction:
+                    # the options are shown as the answer buttons, so the label is
+                    # only the question (Dutch WS, Turkish WS complexity items)
+                    obj["text"] = "<b>" + instruction.group(1) + "</b>"
                     obj_choices = obj["definition"].split(
                         instruction.group(1) + "</b><br />"
                     )[1]

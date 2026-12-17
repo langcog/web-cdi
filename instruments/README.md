@@ -48,11 +48,18 @@ Most steps run with `instruments/tools` as the working directory, e.g.
    files are present under `forms/` and pins (or verifies) their sha256.
 2. **Extract** — source-specific: deterministic parsers for spreadsheets;
    for PDFs, two independent extractions (text layer and page images) whose
-   disagreements go to a person.
+   disagreements go to a person. The first is the package's own extractor,
+   which writes each item's page first in `source_ref` (`p4 c2 r7`). The
+   second is generic: `tools/image_reading.py <Package>` has Gemini read
+   each page image without seeing `items.csv`, matches the two readings page
+   by page, and writes `qa/image_reading.csv` (agree / minor / differs /
+   missing / extra) for the reviewer.
 3. **Validate** — `tools/validate.py` (deterministic: schema, IDs, choice sets,
    meta.json consistency, duplicates, whitespace, Unicode normalization,
-   script). Cross-check counts and items against Wordbank where the
-   instrument exists there.
+   script). Where the instrument exists in Wordbank, `tools/wordbank_compare.py
+   <Package>` matches the vocabulary word by word and writes
+   `qa/wordbank_compare.csv` with Wordbank's gloss and uni_lemma (needs
+   REDIVIS_API_TOKEN in `~/.Renviron` or the shell; R doesn't read `.env`).
 4. **LLM QA** — `tools/qa_package.py <Package>` runs `qa_items.py` with both
    configured models and writes the union of flags to the package's
    `qa/item_flags.csv` (misspelling, wrong script, merged items, wrong

@@ -17,5 +17,6 @@ from .participant_guards import (NoBackpageFlowTest,  # noqa
 from .participant_links import (ParticipantFlowByLinkTest,  # noqa
                                 ParticipantPagesByLinkTest)
 from .participant_urls import ParticipantUrlTest  # noqa
+from .complexity_labels import ComplexityLabelTest  # noqa
 from .language_map import LanguageMapTest  # noqa
 from .demographic_filename import NoDemographicsFilenameTest  # noqa

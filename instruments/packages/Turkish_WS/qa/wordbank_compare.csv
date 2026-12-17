@@ -1,0 +1,713 @@
+status,itemID,definition,category,wordbank_item_id,wordbank_definition,wordbank_category,english_gloss,uni_lemma
+exact,item_1,Cee,sounds,item_1,Cee,sounds,peekaboo,peekaboo
+exact,item_2,Cıss,sounds,item_2,Cıss,sounds,don't-touch-it,don't
+exact,item_3,Çufçuf,sounds,item_3,Çufçuf,sounds,choo choo,choo choo
+exact,item_4,Düt,sounds,item_4,Düt,sounds,beep,vroom
+exact,item_5,Ham,sounds,item_5,Ham,sounds,yum yum,yum yum
+exact,item_6,Havhav,sounds,item_6,Havhav,sounds,woof woof,woof woof
+exact,item_7,Hop/Hoppa,sounds,item_7,Hop/Hoppa,sounds,up up,up
+exact,item_8,Mee,sounds,item_8,Mee,sounds,baa,baa baa
+exact,item_9,Pisi-pisi,sounds,item_9,Pisi-pisi,sounds,meow,meow
+exact,item_10,Şişt,sounds,item_10,Şişt,sounds,hush,shh
+exact,item_11,Uf,sounds,item_11,Uf,sounds,ouch,ouch
+exact,item_12,Vak vak,sounds,item_12,Vak vak,sounds,quack quack,quack quack
+exact,item_13,Vınn,sounds,item_13,Vınn,sounds,vroom,vroom
+exact,item_14,Arı,animals,item_14,Arı,animals,bee,bee
+exact,item_15,Aslan,animals,item_15,Aslan,animals,lion,lion
+disambiguation,item_16,At,animals,item_16,At (animal),animals,horse,horse
+exact,item_17,Ayı,animals,item_17,Ayı,animals,bear,bear
+disambiguation,item_18,Balık,animals,item_18,Balık (animal),animals,fish (animal),fish (animal)
+exact,item_19,Baykuş,animals,item_19,Baykuş,animals,owl,owl
+exact,item_20,Böcek,animals,item_20,Böcek,animals,bug,bug
+exact,item_21,Deve,animals,item_21,Deve,animals,camel,camel
+exact,item_22,Domuz,animals,item_22,Domuz,animals,pig,pig
+exact,item_23,Eşek,animals,item_23,Eşek,animals,donkey,donkey
+exact,item_24,Fare,animals,item_24,Fare,animals,mouse,mouse
+exact,item_25,Fil,animals,item_25,Fil,animals,elephant,elephant
+exact,item_26,Geyik,animals,item_26,Geyik,animals,deer,deer
+exact,item_27,Hayvan,animals,item_27,Hayvan,animals,animal,animal
+exact,item_28,Horoz,animals,item_28,Horoz,animals,rooster,rooster
+exact,item_29,İnek,animals,item_29,İnek,animals,cow,cow
+exact,item_30,Kaplan,animals,item_30,Kaplan,animals,tiger,tiger
+exact,item_31,Karga,animals,item_31,Karga,animals,crow,crow
+exact,item_32,Karınca,animals,item_32,Karınca,animals,ant,ant
+exact,item_33,Kartal,animals,item_33,Kartal,animals,eagle,eagle
+exact,item_34,Keçi,animals,item_34,Keçi,animals,goat,goat
+exact,item_35,Kedi,animals,item_35,Kedi,animals,cat,cat
+exact,item_36,Koyun,animals,item_36,Koyun,animals,sheep,sheep
+exact,item_37,Köpek,animals,item_37,Köpek,animals,dog,dog
+exact,item_38,Kurbağa,animals,item_38,Kurbağa,animals,frog,frog
+exact,item_39,Kuş,animals,item_39,Kuş,animals,bird,bird
+exact,item_40,Kurt,animals,item_40,Kurt,animals,wolf,wolf
+exact,item_41,Leylek,animals,item_41,Leylek,animals,stork,stork
+exact,item_42,Maymun,animals,item_42,Maymun,animals,monkey,monkey
+exact,item_43,Ördek,animals,item_43,Ördek,animals,duck,duck
+exact,item_44,Örümcek,animals,item_44,Örümcek,animals,spider,spider
+exact,item_45,Papağan,animals,item_45,Papağan,animals,parrot,parrot
+exact,item_46,Sincap,animals,item_46,Sincap,animals,squirrel,squirrel
+exact,item_47,Sinek,animals,item_47,Sinek,animals,fly (animal),fly (animal)
+exact,item_48,Tavşan,animals,item_48,Tavşan,animals,rabbit/bunny,bunny
+exact,item_49,Tavuk,animals,item_49,Tavuk,animals,chicken/hen,chicken (animal)
+exact,item_50,Timsah,animals,item_50,Timsah,animals,crocodile,crocodile
+exact,item_51,Yavru,animals,item_51,Yavru,animals,baby animal,NA
+exact,item_52,Zebra,animals,item_52,Zebra,animals,zebra,zebra
+exact,item_53,Zürafa,animals,item_53,Zürafa,animals,giraffe,giraffe
+exact,item_54,Kuzu,animals,item_54,Kuzu,animals,lamb,lamb
+exact,item_55,Ambulans,vehicles,item_55,Ambulans,vehicles,ambulance,ambulance
+exact,item_56,Araba,vehicles,item_56,Araba,vehicles,car,car
+exact,item_57,Bisiklet,vehicles,item_57,Bisiklet,vehicles,bicycle,bicycle
+exact,item_58,Gemi/Vapur,vehicles,item_58,Gemi/Vapur,vehicles,boat/ship,boat
+exact,item_59,Helikopter,vehicles,item_59,Helikopter,vehicles,helicopter,helicopter
+exact,item_60,İtfaiye,vehicles,item_60,İtfaiye,vehicles,firetruck,firetruck
+exact,item_61,Kamyon,vehicles,item_61,Kamyon,vehicles,truck,truck
+exact,item_62,Kayık,vehicles,item_62,Kayık,vehicles,rowing boat,kayak
+exact,item_63,Motosiklet,vehicles,item_63,Motosiklet,vehicles,motorcycle,motorcycle
+exact,item_64,Otobüs,vehicles,item_64,Otobüs,vehicles,bus,bus
+exact,item_65,Traktör,vehicles,item_65,Traktör,vehicles,tractor,tractor
+exact,item_66,Tren,vehicles,item_66,Tren,vehicles,train,train
+exact,item_67,Uçak,vehicles,item_67,Uçak,vehicles,airplane,airplane
+exact,item_68,Yelkenli,vehicles,item_68,Yelkenli,vehicles,sailing boat,sailboat
+exact,item_69,Balon,toys,item_69,Balon,toys,balloon,balloon
+disambiguation,item_70,Bebek,toys,item_70,Bebek (object),toys,doll,doll
+exact,item_71,Blok,toys,item_71,Blok,toys,block,blocks
+disambiguation,item_72,Boya,toys,item_72,Boya (object),toys,crayon,crayon
+exact,item_73,Davul,toys,item_73,Davul,toys,drum,drum (object)
+exact,item_74,Defter,toys,item_74,Defter,toys,notebook,notebook
+exact,item_75,Düdük,toys,item_75,Düdük,toys,whistle,whistle (object)
+exact,item_76,Kalem,toys,item_76,Kalem,toys,pencil,pen/pencil
+exact,item_77,Kitap,toys,item_77,Kitap,toys,book,book
+exact,item_78,Kova,toys,item_78,Kova,toys,bucket/pail,bucket
+exact,item_79,Kukla,toys,item_79,Kukla,toys,puppet,puppet
+exact,item_80,Kürek,toys,item_80,Kürek,toys,shovel,shovel
+exact,item_81,Lego,toys,item_81,Lego,toys,lego,blocks
+exact,item_82,Masal,toys,item_82,Masal,toys,story,story
+exact,item_83,Oyuncak,toys,item_83,Oyuncak,toys,toy,toy (object)
+exact,item_84,Pazıl/Yap-boz,toys,item_84,Pazıl/Yap-boz,toys,puzzle,puzzle
+exact,item_85,Robot,toys,item_85,Robot,toys,robot,robot
+exact,item_86,Top,toys,item_86,Top,toys,ball,ball
+exact,item_87,Tüfek,toys,item_87,Tüfek,toys,gun,gun
+exact,item_88,Uçurtma,toys,item_88,Uçurtma,toys,kite,kite
+exact,item_89,Armut,food_drink,item_89,Armut,food_drink,pear,pear
+exact,item_90,Ayran,food_drink,item_90,Ayran,food_drink,yoghurt drink,yogurt drink
+exact,item_91,Bal,food_drink,item_91,Bal,food_drink,honey,honey
+disambiguation,item_92,Balık,food_drink,item_92,Balık (food),food_drink,fish (food),fish (food)
+exact,item_93,Bisküvi,food_drink,item_93,Bisküvi,food_drink,biscuit,cracker
+exact,item_94,Börek,food_drink,item_94,Börek,food_drink,pastry,pastry
+exact,item_95,Cips,food_drink,item_95,Cips,food_drink,chips,chips
+exact,item_96,Çay,food_drink,item_96,Çay,food_drink,tea,tea
+exact,item_97,Çikolata,food_drink,item_97,Çikolata,food_drink,chocolate,chocolate
+exact,item_98,Çilek,food_drink,item_98,Çilek,food_drink,strawberry,strawberry
+exact,item_99,Çorba,food_drink,item_99,Çorba,food_drink,soup,soup
+exact,item_100,Dolma,food_drink,item_100,Dolma,food_drink,stuffed vegetable,NA
+exact,item_101,Domates,food_drink,item_101,Domates,food_drink,tomato,tomato
+exact,item_102,Dondurma,food_drink,item_102,Dondurma,food_drink,ice cream,ice cream
+exact,item_103,Ekmek,food_drink,item_103,Ekmek,food_drink,bread,bread
+exact,item_104,Elma,food_drink,item_104,Elma,food_drink,apple,apple
+exact,item_105,Et,food_drink,item_105,Et,food_drink,meat,meat
+exact,item_106,Fasulye,food_drink,item_106,Fasulye,food_drink,beans,beans
+exact,item_107,Fıstık,food_drink,item_107,Fıstık,food_drink,peanut,nut
+exact,item_108,Gazoz,food_drink,item_108,Gazoz,food_drink,soda,soda
+exact,item_109,Ispanak,food_drink,item_109,Ispanak,food_drink,spinach,spinach
+exact,item_110,Kahve,food_drink,item_110,Kahve,food_drink,coffee,coffee
+exact,item_111,Karpuz,food_drink,item_111,Karpuz,food_drink,watermelon,watermelon
+exact,item_112,Kayısı,food_drink,item_112,Kayısı,food_drink,apricot,apricot
+exact,item_113,Kek,food_drink,item_113,Kek,food_drink,cake,cake
+exact,item_114,Ketçap,food_drink,item_114,Ketçap,food_drink,ketchup,ketchup
+exact,item_115,Kiraz,food_drink,item_115,Kiraz,food_drink,cherry,cherry
+exact,item_116,Kola,food_drink,item_116,Kola,food_drink,coke,soda
+exact,item_117,Köfte,food_drink,item_117,Köfte,food_drink,meatball,meatball
+exact,item_118,Kurabiye,food_drink,item_118,Kurabiye,food_drink,cookie,cookie
+exact,item_119,Limon,food_drink,item_119,Limon,food_drink,lemon,lemon
+exact,item_120,Lokum,food_drink,item_120,Lokum,food_drink,turkish delight,NA
+exact,item_121,Makarna,food_drink,item_121,Makarna,food_drink,pasta/spaghetti,pasta
+exact,item_122,Mandalina,food_drink,item_122,Mandalina,food_drink,tangerine,tangerine
+exact,item_123,Meyve,food_drink,item_123,Meyve,food_drink,fruit,fruit
+exact,item_124,Mısır,food_drink,item_124,Mısır,food_drink,corn,corn
+exact,item_125,Muhallebi,food_drink,item_125,Muhallebi,food_drink,pudding,pudding
+exact,item_126,Muz,food_drink,item_126,Muz,food_drink,banana,banana
+exact,item_127,Nar,food_drink,item_127,Nar,food_drink,pomegranate,pomegranate
+exact,item_128,Nohut,food_drink,item_128,Nohut,food_drink,chickpea,chickpea
+exact,item_129,Pasta,food_drink,item_129,Pasta,food_drink,cake,cake
+exact,item_130,Patates,food_drink,item_130,Patates,food_drink,potato,potato
+exact,item_131,Peynir,food_drink,item_131,Peynir,food_drink,cheese,cheese
+exact,item_132,Pilav,food_drink,item_132,Pilav,food_drink,rice,rice
+exact,item_133,Pizza,food_drink,item_133,Pizza,food_drink,pizza,pizza
+exact,item_134,Poğaça,food_drink,item_134,Poğaça,food_drink,pastry,pastry
+exact,item_135,Portakal,food_drink,item_135,Portakal,food_drink,orange (food),orange (food)
+exact,item_136,Reçel,food_drink,item_136,Reçel,food_drink,jam,jam
+exact,item_137,Sakız/Çiklet,food_drink,item_137,Sakız/Çiklet,food_drink,chewing gum,gum
+exact,item_138,Salam,food_drink,item_138,Salam,food_drink,salami,salami
+exact,item_139,Salatalık,food_drink,item_139,Salatalık,food_drink,cucumber,cucumber
+exact,item_140,Simit,food_drink,item_140,Simit,food_drink,pretzel/common turkish snack,pretzel
+exact,item_141,Soğan,food_drink,item_141,Soğan,food_drink,onion,onion
+exact,item_142,Sosis,food_drink,item_142,Sosis,food_drink,sausage ,sausage
+exact,item_143,Su,food_drink,item_143,Su,food_drink,water,water (beverage)
+exact,item_144,Sucuk,food_drink,item_144,Sucuk,food_drink,spicy sausage,sausage
+exact,item_145,Süt,food_drink,item_145,Süt,food_drink,milk,milk
+exact,item_146,Şeker,food_drink,item_146,Şeker,food_drink,sugar /candy,candy
+exact,item_147,Tarhana,food_drink,item_147,Tarhana,food_drink,kind of soup,tarhana
+exact,item_148,Tost,food_drink,item_148,Tost,food_drink,toast,toast
+exact,item_149,Tuz,food_drink,item_149,Tuz,food_drink,salt,salt
+exact,item_150,Üzüm,food_drink,item_150,Üzüm,food_drink,grape,grapes
+exact,item_151,Yemek,food_drink,item_151,Yemek,food_drink,food,food
+exact,item_152,Yoğurt,food_drink,item_152,Yoğurt,food_drink,yogurt,yogurt
+exact,item_153,Yumurta,food_drink,item_153,Yumurta,food_drink,egg,egg
+exact,item_154,Zeytin,food_drink,item_154,Zeytin,food_drink,olive,olive
+exact,item_155,Ayakkabı/Pabuç,clothing,item_155,Ayakkabı/Pabuç,clothing,shoe,shoe
+exact,item_156,Bez (çocuk bezi),clothing,item_156,Bez (çocuk bezi),clothing,diaper,diaper
+exact,item_157,Bilezik,clothing,item_157,Bilezik,clothing,bracelet,bracelet
+exact,item_158,Bluz,clothing,item_158,Bluz,clothing,blouse,blouse
+exact,item_159,Bot,clothing,item_159,Bot,clothing,boots,boot
+exact,item_160,Ceket,clothing,item_160,Ceket,clothing,jacket,jacket
+exact,item_161,Cep,clothing,item_161,Cep,clothing,pocket,pocket
+exact,item_162,Çizme,clothing,item_162,Çizme,clothing,boots,boot
+exact,item_163,Çorap,clothing,item_163,Çorap,clothing,socks,sock
+exact,item_164,Don/Külot,clothing,item_164,Don/Külot,clothing,underpants,underpants
+exact,item_165,Elbise,clothing,item_165,Elbise,clothing,dress,dress (object)
+exact,item_166,Eldiven,clothing,item_166,Eldiven,clothing,gloves,glove
+exact,item_167,Eşofman,clothing,item_167,Eşofman,clothing,tracksuit,tracksuit
+exact,item_168,Etek,clothing,item_168,Etek,clothing,skirt,skirt
+exact,item_169,Fanila/Atlet,clothing,item_169,Fanila/Atlet,clothing,undershirt,NA
+exact,item_170,Gecelik,clothing,item_170,Gecelik,clothing,night gown,pajamas
+exact,item_171,Gözlük,clothing,item_171,Gözlük,clothing,eyeglasses,glasses
+exact,item_172,Kazak,clothing,item_172,Kazak,clothing,sweater,sweater
+exact,item_173,Kemer,clothing,item_173,Kemer,clothing,belt,belt
+exact,item_174,Küpe,clothing,item_174,Küpe,clothing,earring,earring
+exact,item_175,Mont,clothing,item_175,Mont,clothing,jacket,jacket
+exact,item_176,Önlük,clothing,item_176,Önlük,clothing,bib,bib
+exact,item_177,Palto,clothing,item_177,Palto,clothing,coat,coat
+exact,item_178,Pantolon,clothing,item_178,Pantolon,clothing,pants,pants
+exact,item_179,Pijama,clothing,item_179,Pijama,clothing,pyjamas,pajamas
+exact,item_180,Şapka,clothing,item_180,Şapka,clothing,hat,hat
+exact,item_181,Şort,clothing,item_181,Şort,clothing,shorts,shorts
+exact,item_182,Taç,clothing,item_182,Taç,clothing,headband,headband
+exact,item_183,Tayt,clothing,item_183,Tayt,clothing,tights,tights
+exact,item_184,Terlik,clothing,item_184,Terlik,clothing,slipper,slipper
+exact,item_185,Tişört,clothing,item_185,Tişört,clothing,t-shirt,t-shirt
+exact,item_186,Toka,clothing,item_186,Toka,clothing,hairpin,hair clip
+exact,item_187,Ağız,body_parts,item_187,Ağız,body_parts,mouth,mouth
+exact,item_188,Ayak,body_parts,item_188,Ayak,body_parts,foot,foot
+exact,item_189,Bacak,body_parts,item_189,Bacak,body_parts,leg,leg
+exact,item_190,Baş/Kafa,body_parts,item_190,Baş/Kafa,body_parts,head,head
+exact,item_191,Bıyık,body_parts,item_191,Bıyık,body_parts,mustache,mustache
+exact,item_192,Boğaz,body_parts,item_192,Boğaz,body_parts,throat,throat
+exact,item_193,Boyun,body_parts,item_193,Boyun,body_parts,neck,neck
+exact,item_194,Burun,body_parts,item_194,Burun,body_parts,nose,nose
+exact,item_195,Çene,body_parts,item_195,Çene,body_parts,chin,chin
+exact,item_196,Dil,body_parts,item_196,Dil,body_parts,tongue,tongue
+exact,item_197,Diş,body_parts,item_197,Diş,body_parts,tooth,tooth
+exact,item_198,Diz,body_parts,item_198,Diz,body_parts,knee,knee
+exact,item_199,El,body_parts,item_199,El,body_parts,hand,hand
+exact,item_200,Göbek,body_parts,item_200,Göbek,body_parts,belly,tummy
+exact,item_201,Göz,body_parts,item_201,Göz,body_parts,eye,eye
+exact,item_202,Kalp,body_parts,item_202,Kalp,body_parts,heart,heart
+exact,item_203,Karın,body_parts,item_203,Karın,body_parts,tummy,tummy
+exact,item_204,Kirpik,body_parts,item_204,Kirpik,body_parts,eyelash,eyelash
+exact,item_205,Kol,body_parts,item_205,Kol,body_parts,arm,arm
+exact,item_206,Kulak,body_parts,item_206,Kulak,body_parts,ear,ear
+exact,item_207,Parmak,body_parts,item_207,Parmak,body_parts,finger,finger
+exact,item_208,Popo,body_parts,item_208,Popo,body_parts,buttocks,butt
+exact,item_209,Saç,body_parts,item_209,Saç,body_parts,hair,hair
+exact,item_210,Tırnak,body_parts,item_210,Tırnak,body_parts,fingernail,fingernail
+exact,item_211,Vücut,body_parts,item_211,Vücut,body_parts,body,body
+exact,item_212,Yanak,body_parts,item_212,Yanak,body_parts,cheek,cheek
+exact,item_213,Yüz/Surat,body_parts,item_213,Yüz/Surat,body_parts,face,face
+exact,item_214,Anahtar,household,item_214,Anahtar,household,key,key
+exact,item_215,Ayna,household,item_215,Ayna,household,mirror,mirror
+exact,item_216,Bant (plaster),household,item_216,Bant (plaster),household,bandaid,bandaid
+exact,item_217,Bardak,household,item_217,Bardak,household,glass,glasses
+exact,item_218,Battaniye,household,item_218,Battaniye,household,blanket,blanket
+exact,item_219,Bıçak,household,item_219,Bıçak,household,knife,knife
+exact,item_220,Biberon,household,item_220,Biberon,household,baby bottle,bottle
+exact,item_221,Çanta,household,item_221,Çanta,household,purse/bag,purse
+exact,item_222,Çatal,household,item_222,Çatal,household,fork,fork
+exact,item_223,Çaydanlık,household,item_223,Çaydanlık,household,teapot,teapot
+exact,item_224,Çekiç,household,item_224,Çekiç,household,hammer,hammer
+exact,item_225,Çöp,household,item_225,Çöp,household,trash,trash
+exact,item_226,Emzik,household,item_226,Emzik,household,pacifier,pacifier
+exact,item_227,Havlu,household,item_227,Havlu,household,towel,towel
+exact,item_228,İlaç,household,item_228,İlaç,household,medicine,medicine
+exact,item_229,Kağıt,household,item_229,Kağıt,household,paper,paper
+exact,item_230,Kaşık,household,item_230,Kaşık,household,spoon,spoon
+exact,item_231,Kumanda,household,item_231,Kumanda,household,remote control,remote control
+exact,item_232,Lamba/Işık,household,item_232,Lamba/Işık,household,lamp/light,lamp
+exact,item_233,Mendil,household,item_233,Mendil,household,tissue/handkerchief,tissue
+exact,item_234,Pamuk,household,item_234,Pamuk,household,cotton,cotton
+exact,item_235,Peçete,household,item_235,Peçete,household,napkin,napkin
+exact,item_236,Perde,household,item_236,Perde,household,curtain,curtain
+exact,item_237,Radyo,household,item_237,Radyo,household,radio,radio
+exact,item_238,Resim,household,item_238,Resim,household,picture,picture
+exact,item_239,Saat,household,item_239,Saat,household,clock,clock
+exact,item_240,Sabun,household,item_240,Sabun,household,soap,soap
+exact,item_241,Süpürge,household,item_241,Süpürge,household,broom/vacuum cleaner,vacuum
+exact,item_242,Şemsiye,household,item_242,Şemsiye,household,umbrella,umbrella
+exact,item_243,Tabak,household,item_243,Tabak,household,plate,plate
+exact,item_244,Tarak,household,item_244,Tarak,household,comb (object),comb (object)
+exact,item_245,Telefon,household,item_245,Telefon,household,telephone,telephone
+exact,item_246,Ütü,household,item_246,Ütü,household,iron,iron (object)
+exact,item_247,Balkon,furniture_rooms,item_247,Balkon,furniture_rooms,balcony,porch
+disambiguation,item_248,Banyo,furniture_rooms,item_248,Banyo (object),furniture_rooms,bathroom,bathroom
+exact,item_249,Bilgisayar,furniture_rooms,item_249,Bilgisayar,furniture_rooms,computer,computer
+exact,item_250,Buzdolabı,furniture_rooms,item_250,Buzdolabı,furniture_rooms,refrigerator,refrigerator
+exact,item_251,Dolap,furniture_rooms,item_251,Dolap,furniture_rooms,cupboard,cupboard
+exact,item_252,Duş,furniture_rooms,item_252,Duş,furniture_rooms,shower,shower
+exact,item_253,Fırın,furniture_rooms,item_253,Fırın,furniture_rooms,oven,oven
+exact,item_254,Halı,furniture_rooms,item_255,Halı,furniture_rooms,carpet,carpet
+exact,item_255,Kalorifer,furniture_rooms,item_254,Kalorifer,furniture_rooms,radiator,radiator
+exact,item_256,Kapı,furniture_rooms,item_256,Kapı,furniture_rooms,door,door
+exact,item_257,Koltuk,furniture_rooms,item_257,Koltuk,furniture_rooms,armchair,armchair
+exact,item_258,Lazımlık/Oturak,furniture_rooms,item_258,Lazımlık/Oturak,furniture_rooms,potty,potty
+exact,item_259,Masa,furniture_rooms,item_259,Masa,furniture_rooms,table,table
+exact,item_260,Merdiven,furniture_rooms,item_260,Merdiven,furniture_rooms,stairs,stairs
+exact,item_261,Mutfak,furniture_rooms,item_261,Mutfak,furniture_rooms,kitchen,kitchen
+exact,item_262,Ocak,furniture_rooms,item_262,Ocak,furniture_rooms,oven/stove,stove
+exact,item_263,Oda,furniture_rooms,item_264,Oda,furniture_rooms,room,room
+exact,item_264,Pencere,furniture_rooms,item_263,Pencere,furniture_rooms,window,window
+exact,item_265,Salon,furniture_rooms,item_265,Salon,furniture_rooms,living room,living room
+exact,item_266,Sandalye/İskemle,furniture_rooms,item_266,Sandalye/İskemle,furniture_rooms,chair,chair
+exact,item_267,Sehpa,furniture_rooms,item_267,Sehpa,furniture_rooms,coffee table,coffee table
+exact,item_268,Televizyon/TV,furniture_rooms,item_268,Televizyon/TV,furniture_rooms,TV,TV
+exact,item_269,Tuvalet,furniture_rooms,item_269,Tuvalet,furniture_rooms,toilet,potty
+exact,item_270,Yatak,furniture_rooms,item_270,Yatak,furniture_rooms,bed,bed
+exact,item_271,Yastık,furniture_rooms,item_271,Yastık,furniture_rooms,pillow,pillow
+exact,item_272,Yorgan,furniture_rooms,item_273,Yorgan,furniture_rooms,comforter/quilt,NA
+exact,item_273,Zil,furniture_rooms,item_272,Zil,furniture_rooms,bell,bell
+exact,item_274,Ay/Aydede,outside,item_274,Ay/Aydede,outside,moon,moon
+exact,item_275,Ağaç,outside,item_275,Ağaç,outside,tree,tree
+exact,item_276,Ateş,outside,item_276,Ateş,outside,fire,fire
+exact,item_277,Bahçe,outside,item_277,Bahçe,outside,garden,garden
+exact,item_278,Bulut,outside,item_278,Bulut,outside,cloud,cloud
+exact,item_279,Bayrak,outside,item_279,Bayrak,outside,flag,flag
+exact,item_280,Çamur,outside,item_280,Çamur,outside,mud,mud
+exact,item_281,Çiçek,outside,item_281,Çiçek,outside,flower,flower
+exact,item_282,Çimen,outside,item_282,Çimen,outside,grass,yard
+exact,item_283,Dağ,outside,item_283,Dağ,outside,mountain,mountain
+exact,item_284,Dal,outside,item_284,Dal,outside,branch,stick
+exact,item_285,Duman,outside,item_285,Duman,outside,smoke,smoke
+exact,item_286,Duvar,outside,item_286,Duvar,outside,wall,wall
+exact,item_287,Dünya,outside,item_287,Dünya,outside,earth,earth
+exact,item_288,Fotoğraf,outside,item_288,Fotoğraf,outside,photograph,photo
+exact,item_289,Garaj,outside,item_289,Garaj,outside,garage,garage
+exact,item_290,Göl,outside,item_290,Göl,outside,lake,lake
+exact,item_291,Güneş,outside,item_291,Güneş,outside,sun,sun
+exact,item_292,Kar,outside,item_292,Kar,outside,snow,snow
+exact,item_293,Kaydırak,outside,item_293,Kaydırak,outside,slide (object),slide (object)
+exact,item_294,Kaza,outside,item_294,Kaza,outside,accident,accident
+exact,item_295,Kozalak,outside,item_295,Kozalak,outside,pine cone,pine cone
+exact,item_296,Köprü,outside,item_296,Köprü,outside,bridge,bridge
+exact,item_297,Kum,outside,item_297,Kum,outside,sand,sand
+exact,item_298,Odun,outside,item_298,Odun,outside,wood,wood
+exact,item_299,Ot,outside,item_299,Ot,outside,grass,grass
+exact,item_300,Salıncak,outside,item_300,Salıncak,outside,swing (object),swing (object)
+exact,item_301,Sokak,outside,item_301,Sokak,outside,street,street
+exact,item_302,Taş,outside,item_302,Taş,outside,stone/rock,rock (object)
+exact,item_303,Tekerlek,outside,item_303,Tekerlek,outside,wheel,wheel
+exact,item_304,Toprak,outside,item_304,Toprak,outside,ground/earth,soil
+exact,item_305,Toz,outside,item_305,Toz,outside,dust,dust
+exact,item_306,Trafik,outside,item_306,Trafik,outside,traffic,traffic
+exact,item_307,Yağmur,outside,item_307,Yağmur,outside,rain,rain (weather)
+exact,item_308,Yangın,outside,item_308,Yangın,outside,fire,fire
+exact,item_309,Yaprak,outside,item_309,Yaprak,outside,leaf,leaf
+exact,item_310,Yol,outside,item_310,Yol,outside,road/path,road
+exact,item_311,Atta,places,item_311,Atta,places,outing,outing
+exact,item_312,Bakkal,places,item_312,Bakkal,places,grocer,market
+exact,item_313,Cami,places,item_313,Cami,places,mosque,church
+exact,item_314,Çarşı,places,item_314,Çarşı,places,bazaar/market,market
+exact,item_315,Dışarı,places,item_315,Dışarı,places,outside,outside
+exact,item_316,Deniz,places,item_316,Deniz,places,sea,sea
+exact,item_317,Düğün,places,item_317,Düğün,places,wedding,wedding
+exact,item_318,Dükkan,places,item_318,Dükkan,places,shop/store,store
+exact,item_319,Ev,places,item_319,Ev,places,home/house,home
+exact,item_320,Hastane,places,item_320,Hastane,places,hospital,hospital
+exact,item_321,İş,places,item_321,İş,places,work (place),work (place)
+exact,item_322,Komşu,places,item_322,Komşu,places,neighbor,neighbor
+exact,item_323,Köy,places,item_323,Köy,places,village,town
+exact,item_324,Kreş/Yuva,places,item_324,Kreş/Yuva,places,daycare center,NA
+exact,item_325,Maç,places,item_325,Maç,places,match/game,game
+exact,item_326,Market,places,item_326,Market,places,market,market
+exact,item_327,Okul,places,item_327,Okul,places,school,school
+exact,item_328,Orman,places,item_328,Orman,places,forest,forest
+exact,item_329,Park,places,item_329,Park,places,park/playground,park
+exact,item_330,Pazar,places,item_330,Pazar,places,bazaar/marketplace,market
+exact,item_331,Piknik,places,item_331,Piknik,places,picnic,picnic
+exact,item_332,Plaj,places,item_332,Plaj,places,beach,beach
+exact,item_333,Sinema,places,item_333,Sinema,places,cinema/movie,movie
+exact,item_334,Sirk,places,item_334,Sirk,places,circus,circus
+exact,item_335,Tiyatro,places,item_335,Tiyatro,places,theater,theater
+exact,item_336,Abi,people,item_336,Abi,people,brother,brother
+exact,item_337,Abla,people,item_337,Abla,people,sister,sister
+exact,item_338,Adam,people,item_338,Adam,people,man,man
+exact,item_339,Amca,people,item_339,Amca,people,uncle (paternal),uncle
+exact,item_340,Anne,people,item_340,Anne,people,mommy/mother,mommy
+exact,item_341,Anneanne,people,item_341,Anneanne,people,grandma/grandmother,grandma
+exact,item_342,Arkadaş,people,item_342,Arkadaş,people,friend,friend
+exact,item_343,Asker,people,item_343,Asker,people,soldier,soldier
+exact,item_344,Baba,people,item_344,Baba,people,daddy/father,daddy
+exact,item_345,Babaanne,people,item_345,Babaanne,people,grandma/grandmother,grandma
+disambiguation,item_346,Bebek,people,item_346,Bebek (person),people,baby,baby
+exact,item_347,Berber/Kuaför,people,item_347,Berber/Kuaför,people,hair dresser,barber
+exact,item_348,Çocuk,people,item_348,Çocuk,people,child,child
+exact,item_349,Dede,people,item_349,Dede,people,grandpa/grandfather,grandpa
+exact,item_350,Doktor,people,item_350,Doktor,people,doctor,doctor
+exact,item_351,Erkek,people,item_351,Erkek,people,male/man,man
+exact,item_352,Gelin,people,item_352,Gelin,people,bride,bride
+exact,item_353,Hala,people,item_353,Hala,people,aunt (paternal),aunt
+exact,item_354,Kadın,people,item_354,Kadın,people,woman,woman
+exact,item_355,Kardeş,people,item_355,Kardeş,people,sibling,sibling
+exact,item_356,Kendi ismi,people,item_356,Kendi ismi,people,child´s own name,child's own name
+exact,item_357,Kız,people,item_357,Kız,people,girl,girl
+exact,item_358,Kral,people,item_358,Kral,people,king,king
+exact,item_359,Nine,people,item_359,Nine,people,grandma,grandma
+exact,item_360,Oğlan,people,item_360,Oğlan,people,boy,boy
+exact,item_361,Öğretmen,people,item_361,Öğretmen,people,teacher,teacher
+exact,item_362,Palyaço,people,item_362,Palyaço,people,clown,clown
+exact,item_363,Polis,people,item_363,Polis,people,policeman,police
+exact,item_364,Prenses,people,item_364,Prenses,people,princess,princess
+exact,item_365,Tamirci,people,item_365,Tamirci,people,repairman/serviceman,NA
+exact,item_366,Teyze,people,item_366,Teyze,people,aunt (maternal),aunt
+package_only,item_367,Yenge,people,,,,,
+exact,item_368,Aferin,games_routines,item_368,Aferin,games_routines,well done/bravo,bravo
+exact,item_369,Alkış,games_routines,item_369,Alkış,games_routines,hand clap,clap
+exact,item_370,Alo,games_routines,item_370,Alo,games_routines,hello (on the phone),hello
+exact,item_371,Ayıp,games_routines,item_371,Ayıp,games_routines,shameful,shame
+disambiguation,item_372,Banyo,games_routines,item_372,Banyo (routine),games_routines,bathroom,bath
+exact,item_373,Bay-bay,games_routines,item_373,Bay-bay,games_routines,bye,bye
+exact,item_374,Çiş,games_routines,item_374,Çiş,games_routines,pee,go potty
+exact,item_375,Dikkat,games_routines,item_375,Dikkat,games_routines,watch out/attention,watch out
+exact,item_376,Doğumgünü,games_routines,item_376,Doğumgünü,games_routines,birthday,birthday
+exact,item_377,Efendim,games_routines,item_377,Efendim,games_routines,I beg your pardon,excuse me
+exact,item_378,Evcilik,games_routines,item_378,Evcilik,games_routines,playing house,playhouse
+exact,item_379,Evet,games_routines,item_379,Evet,games_routines,yes,yes
+exact,item_380,Güle-güle,games_routines,item_380,Güle-güle,games_routines,goodbye,bye
+exact,item_381,Günaydın,games_routines,item_381,Günaydın,games_routines,good morning,good morning
+exact,item_382,Hadi,games_routines,item_382,Hadi,games_routines,come on,come on
+exact,item_383,Hayır,games_routines,item_383,Hayır,games_routines,no/don´t,don't
+exact,item_384,Hoşgeldiniz,games_routines,item_384,Hoşgeldiniz,games_routines,welcome,welcome
+exact,item_385,İyi geceler,games_routines,item_385,İyi geceler,games_routines,good night,good night
+exact,item_386,Kahvaltı,games_routines,item_386,Kahvaltı,games_routines,breakfast,breakfast
+exact,item_387,Kaka,games_routines,item_387,Kaka,games_routines,poo-poo/go potty,go potty
+exact,item_388,Kucak,games_routines,item_388,Kucak,games_routines,)take in) lap/arms,take in arms
+exact,item_389,Lütfen,games_routines,item_389,Lütfen,games_routines,please,please
+exact,item_390,Mama,games_routines,item_390,Mama,games_routines,food (child word),baby food
+exact,item_391,Merhaba,games_routines,item_391,Merhaba,games_routines,hi,hi
+exact,item_392,Müzik,games_routines,item_392,Müzik,games_routines,music,music
+exact,item_393,Ninni,games_routines,item_393,Ninni,games_routines,lullaby,lullaby
+exact,item_394,Saklambaç,games_routines,item_394,Saklambaç,games_routines,hide-and-seek,hide and seek
+exact,item_395,Sürpriz,games_routines,item_395,Sürpriz,games_routines,surprise,surprise
+exact,item_396,Şaka,games_routines,item_396,Şaka,games_routines,joke,joke
+exact,item_397,Şarkı,games_routines,item_397,Şarkı,games_routines,song,sing
+exact,item_398,Tabii,games_routines,item_398,Tabii,games_routines,of course/sure,NA
+exact,item_399,Takla,games_routines,item_399,Takla,games_routines,somersault,somersault
+exact,item_400,Tamam,games_routines,item_400,Tamam,games_routines,ok/allright,ok
+exact,item_401,Teşekkür/Mersi/Sağol,games_routines,item_401,Teşekkür/Mersi/Sağol,games_routines,thank you,thank you
+exact,item_402,Uyku,games_routines,item_402,Uyku,games_routines,nap/sleep,sleep
+exact,item_403,Var,games_routines,item_403,Var,games_routines,present/there is,present
+exact,item_404,Yarış,games_routines,item_404,Yarış,games_routines,race,NA
+exact,item_405,Yazık,games_routines,item_405,Yazık,games_routines,a shame/a pity,NA
+exact,item_406,Yeter,games_routines,item_406,Yeter,games_routines,enough,NA
+exact,item_407,Yok,games_routines,item_407,Yok,games_routines,absent/allgone,all gone
+exact,item_408,Acı (canı),action_words,item_408,Acı (canı),action_words,hurt,hurt (action)
+exact,item_409,Acık,action_words,item_409,Acık,action_words,get hungry,get hungry
+exact,item_410,Aç,action_words,item_410,Aç,action_words,open (action),open (action)
+exact,item_411,Açıl,action_words,item_411,Açıl,action_words,be opened,open (action)
+exact,item_412,Ağla,action_words,item_412,Ağla,action_words,cry,cry
+exact,item_413,Al,action_words,item_413,Al,action_words,take,take
+exact,item_414,Anla,action_words,item_414,Anla,action_words,understand,understand
+exact,item_415,Anlat,action_words,item_415,Anlat,action_words,tell,tell
+exact,item_416,Ara,action_words,item_416,Ara,action_words,look for,look for
+exact,item_417,Atla,action_words,item_417,Atla,action_words,jump,jump
+disambiguation,item_418,At,action_words,item_418,At (action),action_words,throw,throw
+exact,item_419,Bağır,action_words,item_419,Bağır,action_words,yell/shout,shout
+exact,item_420,Bağla,action_words,item_420,Bağla,action_words,tie/connect,tie (action)
+exact,item_421,Bak,action_words,item_421,Bak,action_words,look,look
+exact,item_422,Bas,action_words,item_422,Bas,action_words,press/step,press
+exact,item_423,Başla,action_words,item_423,Başla,action_words,begin/start,begin
+exact,item_424,Beğen,action_words,item_424,Beğen,action_words,like,like
+exact,item_425,Bekle,action_words,item_425,Bekle,action_words,wait,wait
+exact,item_426,Benze,action_words,item_426,Benze,action_words,look like/resemble,resemble
+exact,item_427,Bırak,action_words,item_427,Bırak,action_words,drop /let go,drop
+exact,item_428,Bil,action_words,item_428,Bil,action_words,know,know
+exact,item_429,Bin,action_words,item_429,Bin,action_words,get on (a vehicle),ride
+exact,item_430,Bit,action_words,item_430,Bit,action_words,finish/all gone,finish
+exact,item_431,Bitir,action_words,item_431,Bitir,action_words,finish,finish
+disambiguation,item_432,Boya,action_words,item_432,Boya (action),action_words,paint,paint (action)
+exact,item_433,Boz,action_words,item_433,Boz,action_words,pull apart,NA
+exact,item_434,Bul,action_words,item_434,Bul,action_words,find,find
+exact,item_435,Büyü,action_words,item_435,Büyü,action_words,grow up,NA
+exact,item_436,Çağır,action_words,item_436,Çağır,action_words,call,call
+exact,item_437,Çalış,action_words,item_437,Çalış,action_words,work (action),work (action)
+exact,item_438,Çek,action_words,item_438,Çek,action_words,pull,pull
+exact,item_439,Çevir,action_words,item_439,Çevir,action_words,turn/spin,turn
+exact,item_440,Çıkar,action_words,item_440,Çıkar,action_words,take off,remove
+exact,item_441,Çiz,action_words,item_441,Çiz,action_words,draw,draw
+exact,item_442,Dağıt,action_words,item_442,Dağıt,action_words,distribute/scatter/throw around,scatter
+exact,item_443,Dinle,action_words,item_443,Dinle,action_words,listen,listen
+exact,item_444,Dokun,action_words,item_444,Dokun,action_words,touch,touch
+exact,item_445,Doy,action_words,item_445,Doy,action_words,be full/saturated,fill
+exact,item_446,Dön,action_words,item_446,Dön,action_words,turn around/spin,turn
+exact,item_447,Döv,action_words,item_447,Döv,action_words,beat/kick,kick
+exact,item_448,Dur,action_words,item_448,Dur,action_words,stop,stop
+exact,item_449,Duy,action_words,item_449,Duy,action_words,hear,hear
+exact,item_450,Dök,action_words,item_450,Dök,action_words,pour/dump/spill,spill
+exact,item_451,Düş,action_words,item_451,Düş,action_words,fall,fall
+exact,item_452,Düzelt,action_words,item_452,Düzelt,action_words,fix/correct/make smooth,NA
+exact,item_453,Elle,action_words,item_453,Elle,action_words,touch,touch
+exact,item_454,El salla,action_words,item_454,El salla,action_words,wave hand,wave
+exact,item_455,Ez,action_words,item_455,Ez,action_words,crush,crush
+exact,item_456,Gel,action_words,item_456,Gel,action_words,come,come
+exact,item_457,Getir,action_words,item_457,Getir,action_words,bring,bring
+exact,item_458,Gez,action_words,item_458,Gez,action_words,travel/wonder around,travel
+exact,item_459,Gıdıkla,action_words,item_459,Gıdıkla,action_words,tickle,tickle
+exact,item_460,Gir,action_words,item_460,Gir,action_words,enter/go into,enter
+exact,item_461,Git,action_words,item_461,Git,action_words,go,go
+exact,item_462,Giy,action_words,item_462,Giy,action_words,wear,wear
+exact,item_463,Giydir,action_words,item_463,Giydir,action_words,dress up/put on someone,dress (action)
+exact,item_464,Gör,action_words,item_464,Gör,action_words,see,see
+exact,item_465,Göster,action_words,item_465,Göster,action_words,show,show
+exact,item_466,Götür,action_words,item_466,Götür,action_words,take away,take away
+exact,item_467,Gül,action_words,item_467,Gül,action_words,laugh,laugh
+exact,item_468,Hastalan,action_words,item_468,Hastalan,action_words,get sick,NA
+exact,item_469,Hatırla,action_words,item_469,Hatırla,action_words,remember,remember
+exact,item_470,Isır,action_words,item_470,Isır,action_words,bite,bite
+exact,item_471,Islan,action_words,item_471,Islan,action_words,get wet,wet (action)
+exact,item_472,İç,action_words,item_472,İç,action_words,drink,drink (action)
+exact,item_473,İn,action_words,item_473,İn,action_words,get off/come down,get off
+exact,item_474,İste,action_words,item_474,İste,action_words,want,want
+exact,item_475,İt,action_words,item_475,İt,action_words,push,push
+exact,item_476,Kaç,action_words,item_476,Kaç,action_words,escape,escape
+exact,item_477,Kal,action_words,item_477,Kal,action_words,stay,stay
+exact,item_478,Kaldır,action_words,item_478,Kaldır,action_words,lift/pick up,lift (action)
+exact,item_479,Kalk,action_words,item_479,Kalk,action_words,stand,stand
+exact,item_480,Kana,action_words,item_480,Kana,action_words,bleed,bleed
+exact,item_481,Kapan,action_words,item_481,Kapan,action_words,be closed,NA
+exact,item_482,Kapat,action_words,item_482,Kapat,action_words,close/shut,close
+exact,item_483,Karıştır,action_words,item_483,Karıştır,action_words,mix,mix
+exact,item_484,Kay,action_words,item_484,Kay,action_words,slide (action),slide (action)
+exact,item_485,Kes,action_words,item_485,Kes,action_words,cut,cut
+exact,item_486,Kır,action_words,item_486,Kır,action_words,break,break
+exact,item_487,Kırıl,action_words,item_487,Kırıl,action_words,be broken,break
+exact,item_488,Kirlet,action_words,item_488,Kirlet,action_words,make a mess,NA
+exact,item_489,Kokla,action_words,item_489,Kokla,action_words,smell,smell
+exact,item_490,Kon,action_words,item_490,Kon,action_words,be placed/perch,put
+exact,item_491,Konuş,action_words,item_491,Konuş,action_words,talk,talk
+exact,item_492,Kop,action_words,item_492,Kop,action_words,get detached/torn apart,detach
+exact,item_493,Kopar,action_words,item_493,Kopar,action_words,detach/tear apart,detach
+exact,item_494,Kork,action_words,item_494,Kork,action_words,be afraid of/fear,be scared
+exact,item_495,Koş,action_words,item_495,Koş,action_words,run,run
+exact,item_496,Koy,action_words,item_496,Koy,action_words,put,put
+exact,item_497,Kurtar,action_words,item_497,Kurtar,action_words,save/rescue,save
+category_differs,item_498,Küs,action_words_2,item_498,Küs,action_words,be cross/not talk to each other,NA
+category_differs,item_499,Oku,action_words_2,item_499,Oku,action_words,read,read
+category_differs,item_500,Ol,action_words_2,item_500,Ol,action_words,be,be
+category_differs,item_501,Otur,action_words_2,item_501,Otur,action_words,sit,sit
+category_differs,item_502,Oyna,action_words_2,item_502,Oyna,action_words,play,play
+category_differs,item_503,Öğret,action_words_2,item_503,Öğret,action_words,teach,teach
+category_differs,item_504,Öl,action_words_2,item_504,Öl,action_words,die,die
+category_differs,item_505,Öp,action_words_2,item_505,Öp,action_words,kiss,kiss
+category_differs,item_506,Ört,action_words_2,item_506,Ört,action_words,cover,cover (action)
+category_differs,item_507,Özle,action_words_2,item_507,Özle,action_words,miss,miss
+category_differs,item_508,Patla,action_words_2,item_508,Patla,action_words,explode/blow up,explode
+category_differs,item_509,Pişir,action_words_2,item_509,Pişir,action_words,cook,cook
+category_differs,item_510,Sakla,action_words_2,item_510,Sakla,action_words,hide,hide
+category_differs,item_511,Salla,action_words_2,item_511,Salla,action_words,shake,shake
+category_differs,item_512,Sallan,action_words_2,item_512,Sallan,action_words,swing (action),swing (action)
+category_differs,item_513,Sarıl,action_words_2,item_513,Sarıl,action_words,hug/cuddle,hug
+category_differs,item_514,Say,action_words_2,item_514,Say,action_words,count,count
+category_differs,item_515,Sev,action_words_2,item_515,Sev,action_words,love/like,love
+category_differs,item_516,Seyret,action_words_2,item_516,Seyret,action_words,watch,watch (action)
+category_differs,item_517,Sık,action_words_2,item_517,Sık,action_words,tighten/squeeze/compress,squeeze
+category_differs,item_518,Sıkış,action_words_2,item_518,Sıkış,action_words,tighten/be stuck,tighten
+category_differs,item_519,Sil,action_words_2,item_519,Sil,action_words,wipe/erase,wipe
+category_differs,item_520,Sok,action_words_2,item_520,Sok,action_words,put in/insert,put in
+category_differs,item_521,Sor,action_words_2,item_521,Sor,action_words,ask,ask
+category_differs,item_522,Söyle,action_words_2,item_522,Söyle,action_words,say/tell,say
+category_differs,item_523,Sus,action_words_2,item_523,Sus,action_words,be quiet/shut up,shh
+category_differs,item_524,Susa,action_words_2,item_524,Susa,action_words,be thirsty,thirst
+category_differs,item_525,Süpür,action_words_2,item_525,Süpür,action_words,sweep,sweep
+category_differs,item_526,Şişir,action_words_2,item_526,Şişir,action_words,blow up/inflate,inflate
+category_differs,item_527,Tak,action_words_2,item_527,Tak,action_words,put sth. on/hang sth. on/attach,put on
+category_differs,item_528,Tara,action_words_2,item_528,Tara,action_words,comb (action),comb (action)
+category_differs,item_529,Taşı,action_words_2,item_529,Taşı,action_words,carry,carry
+category_differs,item_530,Topla,action_words_2,item_530,Topla,action_words,sum/collect/gather/tidy up,gather
+category_differs,item_531,Tut,action_words_2,item_531,Tut,action_words,hold,hold
+category_differs,item_532,Uç,action_words_2,item_532,Uç,action_words,fly (action),fly (action)
+category_differs,item_533,Unut,action_words_2,item_533,Unut,action_words,forget,forget
+category_differs,item_534,Uyan,action_words_2,item_534,Uyan,action_words,wake up,wake
+category_differs,item_535,Üzül,action_words_2,item_535,Üzül,action_words,become sorry,NA
+category_differs,item_536,Ver,action_words_2,item_536,Ver,action_words,give,give
+category_differs,item_537,Vur,action_words_2,item_537,Vur,action_words,hit/knock,hit
+category_differs,item_538,Yak,action_words_2,item_538,Yak,action_words,set on fire/burn,burn
+category_differs,item_539,Yan,action_words_2,item_539,Yan,action_words,blaze/burn,burn
+category_differs,item_540,Yap,action_words_2,item_540,Yap,action_words,do/make,do
+category_differs,item_541,Yapış,action_words_2,item_541,Yapış,action_words,cling,snap
+category_differs,item_542,Yat,action_words_2,item_542,Yat,action_words,lie down/go to bed,lie down
+category_differs,item_543,Yaz,action_words_2,item_543,Yaz,action_words,write,write
+category_differs,item_544,Ye,action_words_2,item_544,Ye,action_words,eat,eat
+category_differs,item_545,Yedir,action_words_2,item_545,Yedir,action_words,feed,feed
+category_differs,item_546,Yık,action_words_2,item_546,Yık,action_words,blast/destroy/tear down,tear
+category_differs,item_547,Yıkıl,action_words_2,item_547,Yıkıl,action_words,be ruined/collapse,break
+category_differs,item_548,Yıka,action_words_2,item_548,Yıka,action_words,wash,wash
+category_differs,item_549,Yıkan,action_words_2,item_549,Yıkan,action_words,take a bath/wash yourself,bathe
+category_differs,item_550,Yırt,action_words_2,item_550,Yırt,action_words,tear,tear
+category_differs,item_551,Yorul,action_words_2,item_551,Yorul,action_words,be tired,tire (action)
+category_differs,item_552,Yut,action_words_2,item_552,Yut,action_words,swallow,swallow
+category_differs,item_553,Yürü,action_words_2,item_553,Yürü,action_words,walk,walk
+exact,item_554,Acı,descriptive_words,item_554,Acı,descriptive_words,bitter,bitter
+exact,item_555,Açık,descriptive_words,item_555,Açık,descriptive_words,open (description),open (description)
+exact,item_556,Ağır,descriptive_words,item_556,Ağır,descriptive_words,heavy,heavy
+exact,item_557,Az,descriptive_words,item_557,Az,descriptive_words,little/few,few
+exact,item_558,Beyaz,descriptive_words,item_558,Beyaz,descriptive_words,white,white
+exact,item_559,Boş,descriptive_words,item_559,Boş,descriptive_words,empty,empty
+exact,item_560,Büyük,descriptive_words,item_560,Büyük,descriptive_words,big,big
+exact,item_561,Cadı,descriptive_words,item_561,Cadı,descriptive_words,witch,naughty
+exact,item_562,Canavar,descriptive_words,item_562,Canavar,descriptive_words,monster,NA
+exact,item_563,Cici,descriptive_words,item_563,Cici,descriptive_words,cute,cute
+exact,item_564,Cüce,descriptive_words,item_564,Cüce,descriptive_words,dwarf,little (description)
+exact,item_565,Çirkin,descriptive_words,item_565,Çirkin,descriptive_words,ugly,ugly
+exact,item_566,Delik,descriptive_words,item_566,Delik,descriptive_words,hollow/hole,hollow
+exact,item_567,Dolu,descriptive_words,item_567,Dolu,descriptive_words,full,full
+exact,item_568,Ekşi,descriptive_words,item_568,Ekşi,descriptive_words,sour,sour
+exact,item_569,Eski,descriptive_words,item_569,Eski,descriptive_words,old,old
+exact,item_570,Güzel,descriptive_words,item_570,Güzel,descriptive_words,beautiful,pretty
+exact,item_571,Hasta,descriptive_words,item_571,Hasta,descriptive_words,sick/ill,sick
+exact,item_572,Hazır,descriptive_words,item_572,Hazır,descriptive_words,ready,ready
+exact,item_573,Hızlı,descriptive_words,item_573,Hızlı,descriptive_words,fast,fast
+exact,item_574,Islak,descriptive_words,item_574,Islak,descriptive_words,wet (description),wet (description)
+exact,item_575,İğrenç,descriptive_words,item_575,İğrenç,descriptive_words,yucky /disgusting,disgusting
+exact,item_576,İki,descriptive_words,item_576,İki,descriptive_words,two,NA
+exact,item_577,İyi,descriptive_words,item_577,İyi,descriptive_words,good,good
+exact,item_578,Kahverengi,descriptive_words,item_578,Kahverengi,descriptive_words,brown,brown
+exact,item_579,Kapalı,descriptive_words,item_579,Kapalı,descriptive_words,closed,closed
+exact,item_580,Karanlık,descriptive_words,item_580,Karanlık,descriptive_words,dark,dark
+exact,item_581,Katı,descriptive_words,item_581,Katı,descriptive_words,hard/solid/strict,solid
+exact,item_582,Kırık,descriptive_words,item_582,Kırık,descriptive_words,broken,broken
+exact,item_583,Kırmızı,descriptive_words,item_583,Kırmızı,descriptive_words,red,red
+exact,item_584,Kısa,descriptive_words,item_584,Kısa,descriptive_words,short,short
+exact,item_585,Kirli,descriptive_words,item_585,Kirli,descriptive_words,dirty,dirty
+exact,item_586,Kocaman,descriptive_words,item_586,Kocaman,descriptive_words,huge/giant,big
+exact,item_587,Komik,descriptive_words,item_587,Komik,descriptive_words,funny,funny
+exact,item_588,Koyu,descriptive_words,item_588,Koyu,descriptive_words,dark,dark
+exact,item_589,Kötü,descriptive_words,item_589,Kötü,descriptive_words,bad,bad
+exact,item_590,Kuru,descriptive_words,item_590,Kuru,descriptive_words,dry,dry (description)
+exact,item_591,Küçük,descriptive_words,item_591,Küçük,descriptive_words,little/small,little (description)
+exact,item_592,Mor,descriptive_words,item_592,Mor,descriptive_words,purple,purple
+exact,item_593,Pis,descriptive_words,item_593,Pis,descriptive_words,foul/nasty/dirty,dirty
+exact,item_594,Sarı,descriptive_words,item_594,Sarı,descriptive_words,yellow,yellow
+exact,item_595,Sert,descriptive_words,item_595,Sert,descriptive_words,hard/solid/strict,hard
+exact,item_596,Sessiz,descriptive_words,item_596,Sessiz,descriptive_words,quiet,quiet
+exact,item_597,Sıcak,descriptive_words,item_597,Sıcak,descriptive_words,hot,hot
+exact,item_598,Siyah,descriptive_words,item_598,Siyah,descriptive_words,black,black
+exact,item_599,Soğuk,descriptive_words,item_599,Soğuk,descriptive_words,cold,cold
+exact,item_600,Şirin,descriptive_words,item_600,Şirin,descriptive_words,cute,cute
+exact,item_601,Tatlı,descriptive_words,item_601,Tatlı,descriptive_words,sweet,sweet
+exact,item_602,Temiz,descriptive_words,item_602,Temiz,descriptive_words,clean,clean (description)
+exact,item_603,Ters,descriptive_words,item_603,Ters,descriptive_words,opposite/reverse,opposite
+exact,item_604,Turuncu,descriptive_words,item_604,Turuncu,descriptive_words,orange (description),orange (description)
+exact,item_605,Uzun,descriptive_words,item_605,Uzun,descriptive_words,tall/long,tall
+exact,item_606,Yapışkan,descriptive_words,item_606,Yapışkan,descriptive_words,sticky,sticky
+exact,item_607,Yavaş,descriptive_words,item_607,Yavaş,descriptive_words,slow,slow
+exact,item_608,Yeşil,descriptive_words,item_608,Yeşil,descriptive_words,green,green
+exact,item_609,Yumuşak,descriptive_words,item_609,Yumuşak,descriptive_words,soft,soft
+exact,item_610,Yüksek,descriptive_words,item_610,Yüksek,descriptive_words,high,high
+exact,item_611,Zor,descriptive_words,item_611,Zor,descriptive_words,difficult,difficult
+exact,item_612,Yaramaz,descriptive_words,item_612,Yaramaz,descriptive_words,naughty,naughty
+exact,item_613,Yaş,descriptive_words,item_613,Yaş,descriptive_words,wet (description),wet (description)
+exact,item_614,Yeni,descriptive_words,item_614,Yeni,descriptive_words,new,new
+exact,item_615,Akşam,time_words,item_615,Akşam,time_words,evening,evening
+exact,item_616,Bazen,time_words,item_616,Bazen,time_words,sometimes,sometimes
+exact,item_617,Bugün,time_words,item_617,Bugün,time_words,today,today
+exact,item_618,Dün,time_words,item_618,Dün,time_words,yesterday,yesterday
+exact,item_619,Gece,time_words,item_619,Gece,time_words,night,night
+exact,item_620,Hemen,time_words,item_620,Hemen,time_words,immediately/right now,now
+exact,item_621,Ondan sonra,time_words,item_621,Ondan sonra,time_words,then/afterwards,then
+exact,item_622,Öğlen,time_words,item_622,Öğlen,time_words,noon,noon
+exact,item_623,Önce,time_words,item_623,Önce,time_words,before,before
+exact,item_624,Sabah,time_words,item_624,Sabah,time_words,morning,morning
+exact,item_625,Sonra,time_words,item_625,Sonra,time_words,then/after,after
+exact,item_626,Şimdi,time_words,item_626,Şimdi,time_words,now,now
+exact,item_627,Yarın,time_words,item_627,Yarın,time_words,tomorrow,tomorrow
+exact,item_628,Bana,pronouns,item_628,Bana,pronouns,me,1SG
+exact,item_629,Ben,pronouns,item_629,Ben,pronouns,I,1SG
+exact,item_630,Benim,pronouns,item_630,Benim,pronouns,my,1SG.POSS
+exact,item_631,Bu,pronouns,item_631,Bu,pronouns,this,this
+exact,item_632,Biz,pronouns,item_632,Biz,pronouns,we,1PL
+exact,item_633,Bizim,pronouns,item_633,Bizim,pronouns,our,1PL.POSS
+exact,item_634,Sen,pronouns,item_634,Sen,pronouns,you,2SG
+exact,item_635,Senin,pronouns,item_635,Senin,pronouns,your,2SG.POSS
+exact,item_636,Siz,pronouns,item_636,Siz,pronouns,you,2PL
+exact,item_637,Sizin,pronouns,item_637,Sizin,pronouns,your,2PL.POSS
+exact,item_638,Şu,pronouns,item_638,Şu,pronouns,that,that
+exact,item_639,Kendi,pronouns,item_639,Kendi,pronouns,own-self/himself/herself,REFL
+exact,item_640,Kendim,pronouns,item_640,Kendim,pronouns,myself,1SG.REFL
+exact,item_641,O,pronouns,item_641,O,pronouns,that/s/he/it,that
+exact,item_642,Ona,pronouns,item_642,Ona,pronouns,him/her/it,3SG
+exact,item_643,Onlar,pronouns,item_643,Onlar,pronouns,them,3PL
+exact,item_644,Onun,pronouns,item_644,Onun,pronouns,his/hers/its,3SG.POSS
+exact,item_645,Kimse,pronouns,item_645,Kimse,pronouns,anyone/nonone,anybody
+exact,item_646,Sana,pronouns,item_646,Sana,pronouns,(to)you,2SG
+exact,item_647,Biri,pronouns,item_647,Biri,pronouns,someone,someone
+exact,item_648,Şey,pronouns,item_648,Şey,pronouns,thing,thing
+exact,item_649,Hangi,question_words,item_649,Hangi,question_words,which,which (question)
+exact,item_650,Kaç tane,question_words,item_650,Kaç tane,question_words,how many,how
+exact,item_651,Kim,question_words,item_651,Kim,question_words,who,who
+exact,item_652,Nasıl,question_words,item_652,Nasıl,question_words,how,how
+exact,item_653,Ne,question_words,item_653,Ne,question_words,what,what
+exact,item_654,Ne zaman,question_words,item_654,Ne zaman,question_words,when,when (question)
+exact,item_655,Neden,question_words,item_655,Neden,question_words,why,why
+exact,item_656,Ne kadar,question_words,item_656,Ne kadar,question_words,how many/how much,how
+exact,item_657,Nereye,question_words,item_657,Nereye,question_words,where to,where (question)
+exact,item_658,Nerede,question_words,item_658,Nerede,question_words,where at,where (question)
+exact,item_659,Nereden,question_words,item_659,Nereden,question_words,where from,where (question)
+exact,item_660,Niye,question_words,item_660,Niye,question_words,why,why
+exact,item_661,Altında,locations,item_661,Altında,locations,under,under
+exact,item_662,Arasında,locations,item_662,Arasında,locations,between/among,between
+exact,item_663,Arkasında,locations,item_663,Arkasında,locations,behind,back (location)
+exact,item_664,Aşağıda,locations,item_664,Aşağıda,locations,below,below
+exact,item_665,Burada,locations,item_665,Burada,locations,here,here
+exact,item_666,Dışarıda,locations,item_666,Dışarıda,locations,out/outside,out
+exact,item_667,Dışında,locations,item_667,Dışında,locations,out of/outside,outside
+exact,item_668,Geride,locations,item_668,Geride,locations,behind/at the back,behind
+exact,item_669,İçeride,locations,item_669,İçeride,locations,inside,inside
+exact,item_670,İçinde,locations,item_670,İçinde,locations,in,in
+exact,item_671,İleride,locations,item_671,İleride,locations,ahead,ahead
+exact,item_672,Karşıda,locations,item_672,Karşıda,locations,across/opposite to,NA
+exact,item_673,Orada,locations,item_673,Orada,locations,there,there
+exact,item_674,Ortada,locations,item_674,Ortada,locations,in between/in middle,between
+exact,item_675,Önünde,locations,item_675,Önünde,locations,in front of,front
+exact,item_676,Şurada,locations,item_676,Şurada,locations,there,there
+exact,item_677,Uzak,locations,item_677,Uzak,locations,far/far away,far
+exact,item_678,Üstünde/Üzerinde,locations,item_678,Üstünde/Üzerinde,locations,on,on
+exact,item_679,Yakın,locations,item_679,Yakın,locations,close/near,near
+exact,item_680,Yanında,locations,item_680,Yanında,locations,next to/beside,next to
+exact,item_681,Yukarıda,locations,item_681,Yukarıda,locations,up/above,above
+exact,item_682,Aynı,quantifiers,item_682,Aynı,quantifiers,same,same
+exact,item_683,Başka,quantifiers,item_683,Başka,quantifiers,other,other
+exact,item_684,Belki,quantifiers,item_684,Belki,quantifiers,maybe/probably,maybe
+exact,item_685,Bile,quantifiers,item_685,Bile,quantifiers,even,even
+exact,item_686,Biraz,quantifiers,item_686,Biraz,quantifiers,some/a little,some
+exact,item_687,Böyle,quantifiers,item_687,Böyle,quantifiers,like this,NA
+exact,item_688,Çok,quantifiers,item_688,Çok,quantifiers,much/many,much
+exact,item_689,Daha,quantifiers,item_689,Daha,quantifiers,more,more
+exact,item_690,En,quantifiers,item_690,En,quantifiers,the most,most
+exact,item_691,Galiba,quantifiers,item_691,Galiba,quantifiers,perhaps/probably,probably
+exact,item_692,Gibi,quantifiers,item_692,Gibi,quantifiers,like/such as,like
+exact,item_693,Her,quantifiers,item_693,Her,quantifiers,every,every
+exact,item_694,Hep,quantifiers,item_694,Hep,quantifiers,ever/always,always
+exact,item_695,Hepsi,quantifiers,item_695,Hepsi,quantifiers,all,all
+exact,item_696,Hiç,quantifiers,item_696,Hiç,quantifiers,none/any,none
+exact,item_697,Hiçbiri,quantifiers,item_697,Hiçbiri,quantifiers,none of,none
+exact,item_698,İşte,quantifiers,item_698,İşte,quantifiers,here/there/behold,here
+exact,item_699,Öbürü,quantifiers,item_699,Öbürü,quantifiers,the other,other
+exact,item_700,Öteki,quantifiers,item_700,Öteki,quantifiers,the other,other
+exact,item_701,Tam,quantifiers,item_701,Tam,quantifiers,exact/whole,all
+exact,item_702,Tek,quantifiers,item_702,Tek,quantifiers,only,only
+exact,item_703,Yine/Gene,quantifiers,item_703,Yine/Gene,quantifiers,again,again
+exact,item_704,Zaten,quantifiers,item_704,Zaten,quantifiers,already,already
+exact,item_705,Ama,connecting_words,item_705,Ama,connecting_words,but,but
+exact,item_706,Çünkü,connecting_words,item_706,Çünkü,connecting_words,because,because
+exact,item_707,De/da,connecting_words,item_707,De/da,connecting_words,also/too,also
+exact,item_708,Diye,connecting_words,item_708,Diye,connecting_words,so/so that,so
+exact,item_709,O zaman,connecting_words,item_709,O zaman,connecting_words,then,then
+exact,item_710,Sonra,connecting_words,item_710,Sonra,connecting_words,after,after
+exact,item_711,Ve,connecting_words,item_711,Ve,connecting_words,and,and
+wordbank_only,,,,item_367,NA,unknown,NA,NA

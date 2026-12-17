@@ -1,0 +1,2 @@
+itemID,source_ref,definition,issue,confidence,models,explanation,suggested_fix
+item_216,p4 c1 r3,Bant (plaster),wrong_language,high,gemini-3.8-flash,"The English gloss '(plaster)' has leaked into the Turkish item text. On the Turkish questionnaire, the word is simply 'Bant'.",Bant
