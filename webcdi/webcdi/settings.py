@@ -484,6 +484,7 @@ LANGUAGES = [
     ("he", _("Hebrew")),
     ("ko", _("Korean")),
     ("ja", _("Japanese")),
+    ("tr", _("Turkish")),
 ]
 
 # this is used to find the right choices etc for a language
@@ -498,6 +499,7 @@ LANGUAGE_DICT = {
     "Korean": "ko",
     "Argentine Spanish": "es_ar",
     "Japanese": "ja",
+    "Turkish": "tr",
 }
 
 LANGUAGE_TO_COUNTRY_DICT = {

@@ -1,0 +1,49 @@
+instrument:
+  language: Turkish
+  form: WS
+  verbose_name: Turkish Sözcükler ve Dilbilgisi
+  family: Turkish Long
+  min_age: 16
+  max_age: 36
+  script: latin
+  demographics:
+  - Turkish_Split.json
+sources:
+- path: Web-CDI Updates 2026/Ready to go/Turkish/TİGE 2 FORMU - 18 SAYFA.pdf
+  drive_id: TODO
+  role: form (PDF with text layer)
+  sha256: e9df6b7aec73c01566e96346ae883a063c0997ab6791e392ff785a9f59942226
+provenance: Türkçe İletişim Gelişimi Envanteri, TİGE-II (Sözcükler ve Dilbilgisi,
+  16-36 ay); Aksu-Koç, Acarlar, Küntay, Maviş, Sofu, Topbaş, Turan, Aktürk-Arı. Extracted
+  from the PDF's text layer by tools/extract_tige.py.
+permissions: 'Covered: 2026-12-03 decision (Virginia, Mike, Cherrie) says all forms
+  gave permission as long as content is not changed.'
+citation: TODO
+norms: null
+decisions:
+- Adapted as a standalone parent-report form with the stopping rule dropped (2026-10-09).
+  The stopping rule (p. 13, "Eğer yukarıdaki B ve C sorularının...") is not extracted.
+  The age range 16-36 months is the one printed on the form.
+- Part II sections E, F and G are worded for an interviewer reading to the mother
+  ("Şimdi size ... okuyacağım", "annenin cevabı"). They are extracted verbatim; the
+  parent-facing rewording needs a Turkish speaker and is NOT done yet (needs_rewording
+  in items.csv and meta.json).
+- Section G (Karmaşık cümle yapıları) keeps the form's three answers, including "Hiçbirini
+  demiyor", as a new choice set "simple; complex; neither" (content is not changed,
+  2026-12-03).
+- Section C (Çocuğunuz sözcüklere ek takmaya başladı mı?) has no English counterpart;
+  it is a second item on the combine page.
+- Section F's three groups of verb suffixes, each with its own instructions, become
+  three sections (word_forms_verbs, _2, _3).
+- 'Item names (export column headers): words are the Turkish word in ASCII (ç→c, ğ→g,
+  ı→i, ö→o, ş→s, ü→u); other items are <section>_NN. Not final until reviewed: names
+  cannot change once data is collected.'
+- 'Scoring follows English WS; section C (suffix use) is scored on its own as "Suffix Use" and is not in "Combining".'
+- 'Background questionnaire: Turkish_Split.json is English_Split.json with the same questions and answer options, translated (2026-12-11 decision: content unchanged for now, so it keeps US dollars, pounds/ounces, zip code and the NIH ethnicity questions). Studies that opt out of demographics get Turkish_no_demographics.json. Question labels and interface text come from webcdi/locale/tr; that translation is a draft awaiting review by a Turkish speaker.'
+todo:
+- Turkish speaker to reword the interviewer-facing text in Part II E-G for parents
+- Gloss and uni_lemma from Wordbank (needs a Redivis sign-in for wordbankr)
+- Turkish speaker review of the background questionnaire and interface translation (webcdi/locale/tr/LC_MESSAGES/django.po, cdi_forms strings)
+- put in a better permissions message in the manifest.yaml (e.g. who granted, when, how etc.)
+status: extracted
+review: []

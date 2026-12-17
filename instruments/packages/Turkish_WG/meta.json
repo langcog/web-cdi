@@ -1,0 +1,202 @@
+{
+ "parts": [
+  {
+   "id": 1,
+   "title": "BÖLÜM I: ERKEN SÖZCÜKLER",
+   "types": [
+    {
+     "id": "first_signs",
+     "type": "radiobutton",
+     "title": "A. ANLAMANIN İLK İŞARETLERİ",
+     "page": 1,
+     "text": "Çocuklar konuşmaya başlamadan önce bildikleri sözcüklere veya ifadelere cevap vererek dili anladıklarını gösterirler. Aşağıda bunlara ilişkin bazı örnekler verilmiştir. Sizin çocuğunuz bunlardan hangilerini yapıyor?"
+    },
+    {
+     "id": "phrases",
+     "type": "checkbox",
+     "title": "B. İFADELER (tümce, sözcük öbeği)",
+     "page": 2,
+     "text": "Aşağıdaki listede çocuğunuzun anladığını düşündüğünüz ifadeleri lütfen belirtin."
+    },
+    {
+     "id": "starting_to_talk",
+     "type": "radiobutton",
+     "title": "C. KONUŞMAYA BAŞLAMA",
+     "page": 3,
+     "text": ""
+    },
+    {
+     "id": "word",
+     "type": "modified_checkbox",
+     "title": "D. SÖZCÜK DAĞARCIĞI",
+     "text": "Aşağıdaki liste küçük çocukların sözcük dağarcığında sıklıkla yer alan sözcükleri içermektedir. Biz, çocuğunuzun anladığı ve de hem anlayıp hem söylediği sözcükleri merak ediyoruz. Çocuğunuzun anladığı ama henüz kullanmadığı sözcükleri anlar sütununda belirteceğiz. Çocuğunuzun anladığı ve kullandığı sözcükleri ise anlar ve söyler sütununda belirteceğiz. Çocuğunuzun bir sözcüğü burada yazıldığından farklı söylüyor olması bir şey değiştirmez (örneğin, balık yerine bayık veya çay yerine tay diyebilir), bu yine de onun sözcüğü bildiği anlamına gelir. Unutmayın ki aşağıdaki liste farklı yaş gruplarındaki birçok çocuğun kullandığı sözcüklerden oluşmaktadır. Bu nedenle eğer çocuğunuz şu an yalnızca bir kaçını biliyorsa bu bir sorun değildir.",
+     "sections": [
+      {
+       "id": "sounds",
+       "title": "1. ÇEŞİTLİ SESLER VE HAYVAN SESLERİ (10)",
+       "page": 4
+      },
+      {
+       "id": "animals",
+       "title": "2. HAYVANLAR (17)",
+       "page": 5
+      },
+      {
+       "id": "vehicles",
+       "title": "3. TAŞITLAR (7)",
+       "page": 6
+      },
+      {
+       "id": "toys",
+       "title": "4. OYUNCAKLAR (8)",
+       "page": 7
+      },
+      {
+       "id": "food_drink",
+       "title": "5. YİYECEK VE İÇECEKLER (43)",
+       "page": 8
+      },
+      {
+       "id": "clothing",
+       "title": "6. GİYSİLER (18)",
+       "page": 9
+      },
+      {
+       "id": "body_parts",
+       "title": "7. VÜCUT BÖLÜMLERİ (17)",
+       "page": 10
+      },
+      {
+       "id": "household",
+       "title": "8. KÜÇÜK EV EŞYALARI (27)",
+       "page": 11
+      },
+      {
+       "id": "furniture_rooms",
+       "title": "9. MOBİLYALAR VE ODALAR (22)",
+       "page": 12
+      },
+      {
+       "id": "outside",
+       "title": "10. EVİN DIŞI (21)",
+       "page": 13
+      },
+      {
+       "id": "places",
+       "title": "11. GİDİLECEK YERLER (13)",
+       "page": 14
+      },
+      {
+       "id": "people",
+       "title": "12. İNSANLAR (21)",
+       "page": 15
+      },
+      {
+       "id": "games_routines",
+       "title": "13. OYUNLAR VE RUTİNLER (31)",
+       "page": 16
+      },
+      {
+       "id": "action_words",
+       "title": "14. FİİLLER (95)",
+       "page": 17
+      },
+      {
+       "id": "descriptive_words",
+       "title": "15. TANIMLAMAYA YARDIMCI SÖZCÜKLER (25)",
+       "page": 18
+      },
+      {
+       "id": "time_words",
+       "title": "16. ZAMAN BİLDİREN SÖZCÜKLER (6)",
+       "page": 19
+      },
+      {
+       "id": "pronouns",
+       "title": "17. ZAMİRLER (12)",
+       "page": 20
+      },
+      {
+       "id": "question_words",
+       "title": "18. SORU SÖZCÜKLERİ (7)",
+       "page": 21
+      },
+      {
+       "id": "locations",
+       "title": "19. YER BİLDİREN SÖZCÜKLER (10)",
+       "page": 22
+      },
+      {
+       "id": "quantifiers",
+       "title": "20. BELİRLEYİCİ SÖZCÜKLER (8)",
+       "page": 23
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "BÖLÜM II: HAREKETLER VE JESTLER",
+   "types": [
+    {
+     "id": "gestures",
+     "type": "radiobutton",
+     "title": "",
+     "sections": [
+      {
+       "id": "gestures_first",
+       "title": "A. İLK İLETİŞİM JESTLERİ",
+       "text": "Bebekler ilk iletişim kurmaya başladıklarında, isteklerinin anlaşılması için işaret kullanırlar. Çocuğunuzun bu günlerde yaptığı işaretleri tanımlayan maddenin yanındaki seçenekleri işaretleyin. Çocuğunuz: Bazen",
+       "page": 24
+      },
+      {
+       "id": "gestures_games",
+       "title": "B. OYUNLAR VE RUTİNLER",
+       "text": "Çocuğunuz aşağıdakileri yapabiliyor mu?",
+       "page": 25
+      },
+      {
+       "id": "gestures_objects",
+       "title": "C. NESNELERLE EYLEM GERÇEKLEŞTİRME",
+       "text": "Çocuğunuz gerçek nesneler veya oyuncaklarla aşağıdaki davranışları gerçekleştirir veya yapmaya çalışır mı?",
+       "page": 26
+      },
+      {
+       "id": "gestures_parent",
+       "title": "D. ANNE-BABA GİBİ DAVRANMA",
+       "text": "Aşağıda çocuklarınızın bebekleriyle veya oyuncak hayvanlarla yapabildiği eylemler var. Çocuğunuzun yaptığını gördüklerinizi işaretleyin.",
+       "page": 27
+      },
+      {
+       "id": "gestures_adult",
+       "title": "E. YETİŞKİN DAVRANIŞLARINI TAKLİT ETME",
+       "text": "Çocuğunuz gerçek nesne veya oyuncaklarıyla aşağıdaki hareketleri yapıyor veya yapmaya çalışıyor mu?",
+       "page": 28
+      },
+      {
+       "id": "gestures_substitution",
+       "title": "F. YERİNE KULLANMA",
+       "text": "",
+       "page": 29
+      }
+     ]
+    },
+    {
+     "id": "gestures_examples",
+     "type": "textbox",
+     "title": "",
+     "page": 30,
+     "text": "Yanıtınız evet ise, lütfen örnekleyiniz."
+    },
+    {
+     "id": "other_examples",
+     "type": "textbox",
+     "title": "",
+     "page": 31,
+     "text": "DİĞER EKLEMELER"
+    }
+   ]
+  }
+ ]
+}
