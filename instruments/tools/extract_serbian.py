@@ -289,7 +289,7 @@ def read_grid(page, lines, y0, y1, k, ref_prefix, split_x=None, reach=18):
     """Entries in box columns between y0 and y1, read down each column.
 
     With split_x, an entry's words right of split_x (a second printed column, such as an
-    example) follow the rest in brackets: "neću, nećeš, neće (Neću!)"."""
+    example) follow the rest in brackets: "neću, nećeš, neće (npr. Neću!)"."""
     cols = box_columns(page, y0, y1, k)
     table = cells_of(page, y0, y1)
     cells, stray = collections.defaultdict(list), []
@@ -313,7 +313,8 @@ def read_grid(page, lines, y0, y1, k, ref_prefix, split_x=None, reach=18):
             if ws and split_x:
                 a_ws = [w for w in ws if w[1] < split_x]
                 b_ws = [w for w in ws if w[1] >= split_x]
-                text = join_words(a_ws) + (f" ({join_words(b_ws)})" if b_ws else "")
+                # "npr." (na primer / na primjer) marks the bracket as an example, not a gloss
+                text = join_words(a_ws) + (f" (npr. {join_words(b_ws)})" if b_ws else "")
             elif ws:
                 text = join_words(ws)
             if ws:
@@ -564,6 +565,7 @@ def parse_verb_examples(page, lines, y0, y1, header, prefix, k):
     h = {w["text"]: w for w in header["w"]}
     verb = h["GLAGOL"]
     example = next(w for w in header["w"] if w["text"] in ("PRIMER", "PRIMJER") and w["x0"] > verb["x0"])
+    situation_label = next(w["text"] for w in header["w"] if w["text"] in ("PRIMER", "PRIMJER")).capitalize() + " situacije"
     # column borders are thin vertical rules; failing that, split midway between headings
     rules = sorted({round(r["x0"]) for r in page.rects if r["width"] < 1.5 and r["height"] > 8
                     and y0 - 30 <= r["top"] <= y1}
@@ -592,9 +594,11 @@ def parse_verb_examples(page, lines, y0, y1, header, prefix, k):
         if a not in rows:
             continue
         parts = {k: clean(join_words(sorted(v))) for k, v in rows[a].items()}
-        # the situation tells parents what to look for; shown small under the verb
+        # the situation tells parents what to look for; shown small under the verb, labelled
+        # with the PDF's own column heading ("Primer situacije" / "Primjer situacije")
         items.append({"ref": f"{prefix} r{r}",
-                      "text": f"{parts['verb']} ({parts['example']})<br /><small>{parts['situation']}</small>",
+                      "text": f"{parts['verb']} (npr. {parts['example']})"
+                              f"<br /><small>{situation_label}: {parts['situation']}</small>",
                       "note": ""})
     return items, stray
 
