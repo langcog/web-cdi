@@ -121,6 +121,9 @@
     if ("{{ language_code }}" == 'fr-ca') {
         language_code = "fr"
     }
+    if (["sr-latn", "sr-latn-ijekavsk"].includes("{{ language_code }}")) {
+        language_code = "sr-latin"
+    }
     
     var datepicker_options = {
         ignoreReadonly: true,

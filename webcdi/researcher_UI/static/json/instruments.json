@@ -18,8 +18,8 @@
 		"family": "English (American/Canadian) Long",
 		"form": "CDI3",
 		"verbose_name": "English (American) CDI-III",
-		"min_age": 16,
-		"max_age": 30,
+		"min_age": 30,
+		"max_age": 37,
 		"csv_file": "cdi_form_csv/cdi_forms/[English_CDI3].csv",
 		"json_data": "cdi_forms/form_data/English_CDI3_meta.json",
 		"scoring_json" : "cdi_forms/form_data/scoring/English_CDI3_scoring.json",
@@ -365,5 +365,77 @@
 		"json_data": "cdi_forms/form_data/English_CDI3Rv2_meta.json",
 		"scoring_json" : "cdi_forms/form_data/scoring/English_CDI3Rv2_scoring.json",
 		"demographics" : ["English_CDI3R_demographics.json","English_Split.json"]
+	},
+	{
+		"language": "Turkish",
+		"family": "Turkish Long",
+		"form": "WG",
+		"verbose_name": "Turkish Sözcükler ve Jestler",
+		"min_age": 8,
+		"max_age": 16,
+		"csv_file": "cdi_form_csv/cdi_forms/[Turkish_WG].csv",
+		"json_data": "cdi_forms/form_data/Turkish_WG_meta.json",
+		"scoring_json": "cdi_forms/form_data/scoring/Turkish_WG_scoring.json",
+		"demographics": ["Turkish_Split.json"]
+	},
+	{
+		"language": "Turkish",
+		"family": "Turkish Long",
+		"form": "WS",
+		"verbose_name": "Turkish Sözcükler ve Dilbilgisi",
+		"min_age": 16,
+		"max_age": 36,
+		"csv_file": "cdi_form_csv/cdi_forms/[Turkish_WS].csv",
+		"json_data": "cdi_forms/form_data/Turkish_WS_meta.json",
+		"scoring_json": "cdi_forms/form_data/scoring/Turkish_WS_scoring.json",
+		"demographics": ["Turkish_Split.json"]
+	},
+	{
+		"language": "Serbian Ekavian",
+		"family": "Serbian Long",
+		"form": "WG",
+		"verbose_name": "Serbian (Ekavian) Reči I Gestovi",
+		"min_age": 8,
+		"max_age": 18,
+		"csv_file": "cdi_form_csv/cdi_forms/[Serbian_Ekavian_WG].csv",
+		"json_data": "cdi_forms/form_data/Serbian_Ekavian_WG_meta.json",
+		"scoring_json": "cdi_forms/form_data/scoring/Serbian_WG_scoring.json",
+		"demographics": ["Serbian_Ekavian_Split.json"]
+	},
+	{
+		"language": "Serbian Ekavian",
+		"family": "Serbian Long",
+		"form": "WS",
+		"verbose_name": "Serbian (Ekavian) CDI II",
+		"min_age": 16,
+		"max_age": 30,
+		"csv_file": "cdi_form_csv/cdi_forms/[Serbian_Ekavian_WS].csv",
+		"json_data": "cdi_forms/form_data/Serbian_Ekavian_WS_meta.json",
+		"scoring_json": "cdi_forms/form_data/scoring/Serbian_WS_scoring.json",
+		"demographics": ["Serbian_Ekavian_Split.json"]
+	},
+	{
+		"language": "Serbian Ijekavian",
+		"family": "Serbian Long",
+		"form": "WG",
+		"verbose_name": "Serbian (Ijekavian) CDI I",
+		"min_age": 8,
+		"max_age": 18,
+		"csv_file": "cdi_form_csv/cdi_forms/[Serbian_Ijekavian_WG].csv",
+		"json_data": "cdi_forms/form_data/Serbian_Ijekavian_WG_meta.json",
+		"scoring_json": "cdi_forms/form_data/scoring/Serbian_WG_scoring.json",
+		"demographics": ["Serbian_Ijekavian_Split.json"]
+	},
+	{
+		"language": "Serbian Ijekavian",
+		"family": "Serbian Long",
+		"form": "WS",
+		"verbose_name": "Serbian (Ijekavian) CDI II",
+		"min_age": 16,
+		"max_age": 30,
+		"csv_file": "cdi_form_csv/cdi_forms/[Serbian_Ijekavian_WS].csv",
+		"json_data": "cdi_forms/form_data/Serbian_Ijekavian_WS_meta.json",
+		"scoring_json": "cdi_forms/form_data/scoring/Serbian_WS_scoring.json",
+		"demographics": ["Serbian_Ijekavian_Split.json"]
 	}
 ]

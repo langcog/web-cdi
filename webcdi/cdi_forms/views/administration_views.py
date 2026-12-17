@@ -493,6 +493,8 @@ class AdministrationUpdateView(AdministrationByHashMixin, UpdateView):
                         obj_choices = obj["definition"].split(
                             instruction.group(1) + "</b><br />"
                         )[1]
+                        # the answers are the choices; show only the question
+                        obj["text"] = "<b>" + instruction.group(1) + "</b>"
                     else:
                         obj_choices = obj["definition"]
                     # split_definition = map(str.strip, obj_choices.split('\\'))
@@ -538,6 +540,8 @@ class AdministrationUpdateView(AdministrationByHashMixin, UpdateView):
                 "title": None if "title" not in section else section["title"],
                 "text": "" if "text" not in section else section["text"],
                 "footnote": "" if "footnote" not in section else section["footnote"],
+                # a heading and instructions shared by several sections (meta "group")
+                "group": section.get("group"),
             }
 
         elif target == "item_type":

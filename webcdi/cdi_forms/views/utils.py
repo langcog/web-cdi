@@ -27,9 +27,14 @@ def language_map(language):
         trimmed_lang = re.sub(r"(\s+)?\([^)]*\)", "", language).strip()
         lang_code = None
 
-        for code, language in available_langs.items():
-            if language == trimmed_lang:
+        for code, name in available_langs.items():
+            if name == trimmed_lang:
                 lang_code = code
+
+        # instrument languages that aren't a LANGUAGES name, e.g. the two
+        # Serbian dialects, which share one interface language
+        if not lang_code and language in settings.LANGUAGE_DICT:
+            lang_code = settings.LANGUAGE_DICT[language].replace("_", "-")
 
         assert lang_code, (
             "'%s' not available in language mapping function (language_map, cdi_forms/views.py)"

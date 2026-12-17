@@ -1,0 +1,161 @@
+instrument:
+  language: Serbian Ijekavian
+  form: WS
+  verbose_name: Serbian (Ijekavian) CDI II
+  family: Serbian Long
+  min_age: 16
+  max_age: 30
+  script: latin
+  demographics:
+  - Serbian_Ijekavian_Split.json
+sources:
+- path: Web-CDI Updates 2026/Ready to go/Serbian (Ijekavian)/CDI II Serbian PILOT
+    6B Ijekavan 100515 lektorisan_FINAL.pdf
+  drive_id: 1xynx8j3q-Tqd7ba57SyX6C44sP1B6LUT
+  role: form (PDF with text layer)
+  sha256: 97335c3362b2cbbae7efe4d14858e5ccb2134110bcfd977ed421ea10cc6562d3
+- path: Web-CDI Updates 2026/Ready to go/Serbian (Ekavian)/Andjelkovic et al 17 Empirically
+    based solutions for adaptation of CDI.pdf
+  drive_id: 1TgagnD_oqFhKKJaf5I9Zl0g79_8b6vU9
+  role: adaptation paper; Table 3 gives the per-category vocabulary counts the extractor
+    checks
+  sha256: c60a4784eee9c24a2063f755c9fe166936450fd895a9546d3d1d30719ca61b9e
+- path: Web-CDI Updates 2026/Ready to go/Serbian (Ekavian)/Andjelkovic et al 23 Parents
+    perspective in the evaluation of parent report inventory.pdf
+  drive_id: 1SQL2UL49wWDlVb7X3Ct1RAAcc8A3KgZi
+  role: adaptation paper (parent focus groups and the revised version)
+  sha256: 85e1041fe898e8efafcd7277dc2db8548150bf4e073c25529cb059e5db4a58be
+provenance: Procena razvoja komunikacije kod dece starosti 16-30 meseci za srpski
+  jezik (reči i rečenice), Ijekavian version (cover "Probna verzija 6B, Maj 2015";
+  final per the 2026-10-09 decision); Anđelković, Ševa, Savić, Tutnjević. Extracted
+  from the PDF's text layer by tools/extract_serbian.py.
+permissions: 'Covered: 2026-12-03 decision (Virginia, Mike, Cherrie) says all forms
+  gave permission as long as content is not changed. To confirm for both Serbian dialect
+  versions.'
+citation: TODO
+norms: null
+decisions:
+- The cover says "Probna verzija" (pilot version); the forms are final (2026-10-09).
+  Age range 16-30 months as printed on the cover.
+- 'Not extracted: p1 cover, p18 the paper background questionnaire (the background
+  form is decided separately), p19 pilot feedback questions ("which part was hardest..."),
+  p20 thank-you note.'
+- Vocabulary categories keep the printed numbering and order; tables continued on
+  a new page are read down each column across the page break, as printed. Category
+  13 includes its printed subgroups (communication phrases, daily routines, games).
+- Category 14 opens with a table of 7 verbs, each shown with a situation and the child's
+  typical utterance. Each item is "verb (utterance)", the same shape as the verbs
+  that follow ("verb (forms)"); the situation is shown small under the
+  verb (<br /><small>), since it tells parents what to look for.
+- Starred words (baka*, mama*, džamija*) keep the star and the footnote explaining it,
+  minus "(dopisati reč)". There is no write-in box, and the blank rows at the end of
+  each table are not on the web form; instruction_edits drops the wording that refers
+  to them.
+- Comma spacing is normalised (" ," and ",x" become ", ") for display.
+- Part II (grammar) follows the printed sections, none of which has an English counterpart.
+  Questions answered JOŠ NE / PONEKAD / ČESTO use "not yet; sometimes; often"; their
+  printed numbers and letters (i., a., 1.) are dropped. The checklists in part II
+  (plural words, pronouns, pronoun forms, prepositions, helping and negative verbs)
+  answer "produces", and are item types of their own (the 2017 paper counts them as vocabulary. As in English WS, whose word list
+  includes pronouns, prepositions and helping verbs, Total Produced counts the pronoun,
+  preposition and helping-verb checklists, 788 in all; plural words, which English
+  lacks, are scored on their own). Helping
+  verbs are "forms (example)". The form prints 9 helping and negative verbs; the
+  2017 paper's 12 describes an earlier version (all other counts match its Table 3).
+- The two pronoun questions (a/b) and the 14 complexity items (2 to 5 printed answers
+  each) are "<b>question</b><br />answer\answer...", the format the app reads for
+  pronoun_usage and complexity items; the printed letters are dropped. The pronoun
+  questions use the choice set (a)...(f). Each complexity item has its own choice set,
+  so the download records the level chosen (team decision 2026-12-17). The answers run
+  from simplest (1) to most complex, then "Još ne ..." (doesn't say these yet), e.g.
+  "1; 2; 3; not yet"; items 13-14 (can't / can continue a sentence with jer or zato
+  što, što or koji) are "no; yes".
+- Section 8 (three longest sentences) is three text boxes, as in English WS. The write-in
+  lines of section 7, "other typical sentences" (p17) and "other comments" are one
+  text box each.
+- 'Item names (export column headers): words are the Ekavian word in ASCII (č,ć→c,
+  ž→z, š→s, đ→dj), first variant only; other items are <category>_NN. Ijekavian items
+  take the name of the Ekavian item in the same position so both dialects line up.
+  Not final until reviewed: names cannot change once data is collected.'
+- 'Scoring (webcdi/cdi_forms/form_data/scoring/Serbian_WS_scoring.json, shared by both
+  dialects): Total Produced counts the word list plus the pronoun, preposition and
+  helping-verb checklists (788), as English WS counts those word types; each grammar
+  section has its own score. "Pronoun Usage" counts the "Zna da kaže ..." (knows how to
+  say it) answers to the two pronoun questions, 0-2, following French (Quebec) WS''s
+  pronoun_usage scores. "Complexity" counts the complexity items answered beyond the
+  first (simplest) answer, 0-14: levels 2-4, or "yes" on items 13-14 (team decision
+  2026-12-17); the text boxes are not scored.'
+corrections: []
+instruction_edits:
+- id: word
+  from: 'VAŽNA NAPOMENA: Ukoliko se u Vašoj kući umjesto navedene riječi koristi neka druga riječ, molimo
+    Vas da pored nje obavezno upišete tu drugu riječ. Na primjer, nana pored baka, ker ili av-av pored
+    pas, i slično.'
+  to: 'VAŽNA NAPOMENA: Ukoliko se u Vašoj kući umjesto navedene riječi koristi neka druga riječ, slobodno označite navedenu riječ. Na primjer, označite baka ako kažete nana, ili pas ako kažete ker ili av-av.'
+  reason: the web form has no write-in fields; the parent checks the listed word instead (team decision 2026-12-17)
+- id: word
+  from: NA KRAJU SVAKE TABELE MOŽETE NAĆI PRAZNA POLJA U KOJA MOŽETE UNIJETI JOŠ RIJEČI KOJE VAŠE DIJETE
+    KORISTI, A KOJE OVDJE NISU NAVEDENE.
+  to: ''
+  reason: the web form has no write-in fields
+- id: body_parts
+  from: ' (dopisati riječ)'
+  to: ''
+  reason: the web form has no write-in fields
+- id: places
+  from: ' (dopisati riječ)'
+  to: ''
+  reason: the web form has no write-in fields
+- id: people
+  from: ' (dopisati riječ)'
+  to: ''
+  reason: the web form has no write-in fields
+- id: helping_verb
+  from: ' OBLICI GLAGOLA PRIMERI'
+  to: ''
+  reason: column headers of the paper table, not instructions
+paragraphs:
+- id: word
+  before: 'VAŽNA NAPOMENA:'
+- id: action_words
+  before: U priloženoj tabeli naći ćete još glagola
+- id: word
+  before: Ukoliko Vaše dijete izgovara
+- id: person
+  before: U jeziku možemo razlikovati
+- id: overgeneralization
+  before: Molimo Vas da među navedenim
+- id: complexity
+  before: Razmotrite to na sljedećim
+# the examples underline the helping verb (as printed); same words in both dialects
+item_markup:
+- source_ref: p13 5 c1 r1
+  underline: Neću
+- source_ref: p13 5 c1 r2
+  underline: Nemoj
+- source_ref: p13 5 c1 r3
+  underline: sam
+  within: Ja sam gladan
+- source_ref: p13 5 c1 r4
+  underline: Nisam
+- source_ref: p13 5 c1 r5
+  underline: Budi
+- source_ref: p13 5 c1 r6
+  underline: Bio
+  within: Bio sam kod
+- source_ref: p13 5 c1 r6
+  underline: Bio
+  within: ili Bio
+- source_ref: p13 5 c1 r7
+  underline: bih
+- source_ref: p13 5 c1 r8
+  underline: budem
+  within: Kada budem
+- source_ref: p13 5 c1 r9
+  underline: ću
+  within: Ići ću
+todo:
+- citation, permission details
+- background questionnaire and interface language (see STATUS.md questions)
+status: extracted
+review: []

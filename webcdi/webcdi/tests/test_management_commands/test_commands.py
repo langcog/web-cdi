@@ -13,7 +13,7 @@ class CommandsTestCase(TestCase):
         call_command("01_populate_instrument_family", *args, **opts)
 
         families = InstrumentFamily.objects.all()
-        self.assertEqual(len(families), 15)  # + Turkish Long
+        self.assertEqual(len(families), 16)  # + Turkish Long, Serbian Long
 
     def test_populate_instrument(self):
         args = []
@@ -22,7 +22,7 @@ class CommandsTestCase(TestCase):
         call_command("02_populate_instrument", *args, **opts)
 
         instruments = Instrument.objects.all()
-        self.assertEqual(len(instruments), 31)  # + Turkish_WG, Turkish_WS
+        self.assertEqual(len(instruments), 35)  # + Turkish_WG, Turkish_WS, 4 Serbian
 
     def test_every_instrument_in_the_json_gets_a_family(self):
         call_command("01_populate_instrument_family")
@@ -63,11 +63,11 @@ class CommandsTestCase(TestCase):
         call_command("03_populate_scoring", *args, **opts)
 
         scores = InstrumentScore.objects.all()
-        self.assertEqual(len(scores), 228)  # Turkish WG 15 + WS 12
+        self.assertEqual(len(scores), 294)  # Turkish WG 15 + WS 12; Serbian 2 x (16 + 17)
 
         # re-running updates in place (instrument + title are unique, #675)
         call_command("03_populate_scoring", *args, **opts)
-        self.assertEqual(InstrumentScore.objects.count(), 228)
+        self.assertEqual(InstrumentScore.objects.count(), 294)
 
     def test_populate_benchmark(self):
         args = []
@@ -99,7 +99,7 @@ class CommandsTestCase(TestCase):
         call_command("05_populate_choices", *args, **opts)
 
         items = Choices.objects.all()
-        self.assertEqual(len(items), 15)  # + "simple; complex; neither" (Turkish WS)
+        self.assertEqual(len(items), 19)  # + "simple; complex; neither" (Turkish WS); Serbian 4
 
     def test_populate_items(self):
         args = []
@@ -112,7 +112,7 @@ class CommandsTestCase(TestCase):
         call_command("06_populate_items", *args, **opts)
 
         items = Instrument_Forms.objects.all()
-        self.assertEqual(len(items), 12248)  # Turkish WG 522 + WS 759
+        self.assertEqual(len(items), 15132)  # Turkish WG 522 + WS 759; Serbian 2 x (588 + 854)
 
     def test_reload_restores_changed_items_and_benchmarks(self):
         # #685: the bulk loaders must leave the same rows as update_or_create

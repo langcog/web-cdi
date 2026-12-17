@@ -1,0 +1,232 @@
+[
+    {
+        "page": "back",
+        "contents": [
+            {
+                "fieldset": "Osnovni podaci",
+                "fields": [
+                    {
+                        "field": "birth_order"
+                    },
+                    {
+                        "field": "sibling_count",
+                        "label": "Koliko braće i sestara ima Vaše dijete?"
+                    },
+                    {
+                        "field": "multi_birth_boolean",
+                        "div": [
+                            "multi_birth"
+                        ]
+                    },
+                    {
+                        "field": "birth_weight_kg",
+                        "widget_type": "Select"
+                    },
+                    {
+                        "field": "born_on_due_date",
+                        "div": [
+                            "early_or_late",
+                            "due_date_diff"
+                        ]
+                    }
+                ]
+            },
+            {
+                "fieldset": "Porodica",
+                "fields": [
+                    {
+                        "field": "place_of_residence",
+                        "label": "Mjesto stanovanja (grad)"
+                    },
+                    {
+                        "field": "primary_caregiver",
+                        "div": [
+                            "primary_caregiver_other"
+                        ]
+                    },
+                    {
+                        "field": "mother_yob"
+                    },
+                    {
+                        "field": "mother_education",
+                        "help": "Izaberite najviši završeni razred (12 = završena srednja škola; 16 = završen fakultet; 18 = master ili doktorat)"
+                    },
+                    {
+                        "field": "primary_caregiver_occupation",
+                        "label": "Zanimanje primarnog staratelja",
+                        "help": "Navedite tačno čime se bavite (npr. učitelj, radnik, ljekar, računovođa)."
+                    },
+                    {
+                        "field": "secondary_caregiver",
+                        "div": [
+                            "secondary_caregiver_other"
+                        ]
+                    },
+                    {
+                        "field": "father_yob"
+                    },
+                    {
+                        "field": "father_education",
+                        "help": "Izaberite najviši završeni razred (12 = završena srednja škola; 16 = završen fakultet; 18 = master ili doktorat)"
+                    },
+                    {
+                        "field": "secondary_caregiver_occupation",
+                        "label": "Zanimanje sekundarnog staratelja",
+                        "help": "Navedite tačno čime se bavite (npr. učitelj, radnik, ljekar, računovođa)."
+                    },
+                    {
+                        "field": "annual_income",
+                        "label": "Procijenjeni godišnji prihod domaćinstva (u konvertibilnim markama)",
+                        "widget_type": "Select",
+                        "choices": [
+                            {
+                                "key": "",
+                                "value": "--------"
+                            },
+                            {
+                                "key": "<10000",
+                                "value": "Manje od 10.000 KM"
+                            },
+                            {
+                                "key": "10000-20000",
+                                "value": "10.000–20.000 KM"
+                            },
+                            {
+                                "key": "20000-30000",
+                                "value": "20.000–30.000 KM"
+                            },
+                            {
+                                "key": "30000-40000",
+                                "value": "30.000–40.000 KM"
+                            },
+                            {
+                                "key": "40000-60000",
+                                "value": "40.000–60.000 KM"
+                            },
+                            {
+                                "key": ">60000",
+                                "value": "Više od 60.000 KM"
+                            },
+                            {
+                                "key": "Prefer not to disclose",
+                                "value": "Ne želim da odgovorim"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "fieldset": "Podaci o staratelju",
+                "fields": [
+                    {
+                        "field": "caregiver_info"
+                    }
+                ]
+            },
+            {
+                "fieldset": "Izloženost jeziku",
+                "fields": [
+                    {
+                        "field": "other_languages_boolean",
+                        "divs": [
+                            {
+                                "field": "other_languages",
+                                "css": "make-selectize",
+                                "div": [
+                                    "language_from",
+                                    "language_days_per_week",
+                                    "language_hours_per_day"
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "fieldset": "Zdravlje",
+                "fields": [
+                    {
+                        "field": "ear_infections_boolean",
+                        "div": [
+                            "ear_infections"
+                        ]
+                    },
+                    {
+                        "field": "hearing_loss_boolean",
+                        "div": [
+                            "hearing_loss"
+                        ]
+                    },
+                    {
+                        "field": "vision_problems_boolean",
+                        "div": [
+                            "vision_problems"
+                        ]
+                    },
+                    {
+                        "field": "illnesses_boolean",
+                        "div": [
+                            "illnesses"
+                        ]
+                    },
+                    {
+                        "field": "services_boolean",
+                        "div": [
+                            "services"
+                        ]
+                    },
+                    {
+                        "field": "worried_boolean",
+                        "div": [
+                            "worried"
+                        ]
+                    },
+                    {
+                        "field": "learning_disability_boolean",
+                        "div": [
+                            "learning_disability"
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "page": "front",
+        "contents": [
+            {
+                "fieldset": "Osnovni podaci",
+                "fields": [
+                    {
+                        "field": "form_filler",
+                        "div": [
+                            "form_filler_other"
+                        ]
+                    },
+                    {
+                        "field": "source_id"
+                    },
+                    {
+                        "field": "child_dob"
+                    },
+                    {
+                        "field": "age"
+                    },
+                    {
+                        "field": "sex"
+                    },
+                    {
+                        "field": "country"
+                    },
+                    {
+                        "field": "mother_yob_confirmation"
+                    },
+                    {
+                        "field": "birth_weight_confirmation_kg",
+                        "widget_type": "Select"
+                    }
+                ]
+            }
+        ]
+    }
+]

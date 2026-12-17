@@ -1,0 +1,4 @@
+itemID,source_ref,definition,issue,confidence,models,explanation,suggested_fix
+item_286,p6 #10 c2 r10,rođendan,category_mismatch,high,gemini-3.1-pro-preview,"""rođendan"" (birthday) is an event or time concept, not an ""outside"" object or place. In the CDI, it typically belongs in the ""time_words"" category.",
+item_337,p7 #12 c1 r2,Gdje? Gde je! Ba! (igra skrivanja),misspelling,high,gemini-3.1-pro-preview,"The instrument is in Ijekavian (""Gdje?""), but the following phrase uses the Ekavian form (""Gde je!""). It should be consistent.",Gdje? Gdje je! Ba! (igra skrivanja)
+item_376,p8 #13 c2 r8,pjevati (peva),misspelling,high,gemini-3.1-pro-preview,"The instrument is in Ijekavian (""pjevati""), but the conjugated form in parentheses is in Ekavian (""peva""). It should be ""pjeva"".",pjevati (pjeva)

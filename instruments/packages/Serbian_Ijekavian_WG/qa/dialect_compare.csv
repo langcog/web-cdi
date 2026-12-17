@@ -1,0 +1,589 @@
+itemID,item,item_type,category,class,Serbian_Ekavian_WG,Serbian_Ijekavian_WG,reflex_pairs,source_ref_Serbian_Ekavian_WG,source_ref_Serbian_Ijekavian_WG
+item_1,first_signs_01,first_signs,first_signs,lexical,Reaguje kada ga dozivate po imenu (npr. okreće se i gleda u govornika).,Reaguje kada ga dozivate po imenu (npr. okreće se i gleda u govornika),,p2 A.1,p2 A.1
+item_2,first_signs_02,first_signs,first_signs,identical,"Reaguje na „ne, ne“ tako što bar na trenutak prekida započetu aktivnost.","Reaguje na „ne, ne“ tako što bar na trenutak prekida započetu aktivnost.",,p2 A.2,p2 A.2
+item_3,first_signs_03,first_signs,first_signs,identical,Reaguje na „evo mame/tate“ tako što ih unaokolo traži pogledom.,Reaguje na „evo mame/tate“ tako što ih unaokolo traži pogledom.,,p2 A.3,p2 A.3
+item_4,phrases_01,phrases,phrases,lexical,Jesi gladan/gladna?,Jesi li gladan/gladna?,,p2 c1 r1,p2 c1 r1
+item_5,phrases_02,phrases,phrases,reflex,Da li ti se spava? Vreme je za spavanje.,Da li ti se spava? Vrijeme je za spavanje.,Vreme/Vrijeme,p2 c1 r2,p2 c1 r2
+item_6,phrases_03,phrases,phrases,identical,Pazi!,Pazi!,,p2 c1 r3,p2 c1 r3
+item_7,phrases_04,phrases,phrases,identical,Tiše! Psst!,Tiše! Psst!,,p2 c1 r4,p2 c1 r4
+item_8,phrases_05,phrases,phrases,identical,(Hajde) taši-taši!,(Hajde) taši-taši!,,p2 c1 r5,p2 c1 r5
+item_9,phrases_06,phrases,phrases,identical,Hajde da se presvučemo.,Hajde da se presvučemo.,,p2 c1 r6,p2 c1 r6
+item_10,phrases_07,phrases,phrases,identical,Dođi (ovamo).,Dođi (ovamo).,,p2 c1 r7,p2 c1 r7
+item_11,phrases_08,phrases,phrases,lexical,Ko je došao?/ Evo tate/ Došao tata.,Ko je došao?/ Eto tate/ Došao tata,,p2 c1 r8,p2 c1 r8
+item_12,phrases_09,phrases,phrases,reflex,Idemo pa-pa/Idemo u šetnju.,Idemo pa-pa/ Idemo u šetnju.,,p2 c1 r9,p2 c1 r9
+item_13,phrases_10,phrases,phrases,lexical,Hoćeš da se vozimo?,Hoćeš da se provozaš?,,p2 c1 r10,p2 c1 r10
+item_14,phrases_11,phrases,phrases,lexical,Može još? /Hoćeš još?,Može li još? Ili Hoćeš još?,,p2 c2 r1,p2 c2 r1
+item_15,phrases_12,phrases,phrases,lexical,Ostavi to/ Ne diraj.,Ostavi to ili Ne diraj.,,p2 c2 r2,p2 c2 r2
+item_16,phrases_13,phrases,phrases,identical,(Hajde) ustani.,(Hajde) ustani.,,p2 c2 r3,p2 c2 r3
+item_17,phrases_14,phrases,phrases,identical,Daj to mami.,Daj to mami.,,p2 c2 r4,p2 c2 r4
+item_18,phrases_15,phrases,phrases,identical,Zagrli (me).,Zagrli (me).,,p2 c2 r5,p2 c2 r5
+item_19,phrases_16,phrases,phrases,identical,Poljubi (me)/Da te poljubim.,Poljubi (me)/Da te poljubim.,,p2 c2 r6,p2 c2 r6
+item_20,phrases_17,phrases,phrases,lexical,Ti si dobar dečko/devojčica.,Ti si dobar dječak/devojčica.,,p2 c2 r7,p2 c2 r7
+item_21,phrases_18,phrases,phrases,identical,Budi miran/ Smiri se.,Budi miran/ Smiri se.,,p2 c2 r8,p2 c2 r8
+item_22,phrases_19,phrases,phrases,identical,Donesi loptu.,Donesi loptu.,,p2 c2 r9,p2 c2 r9
+item_23,phrases_20,phrases,phrases,identical,Bravo! Super!,Bravo! Super!,,p2 c2 r10,p2 c2 r10
+item_24,phrases_21,phrases,phrases,identical,Vidi ovo.,Vidi ovo.,,p2 c3 r1,p2 c3 r1
+item_25,phrases_22,phrases,phrases,identical,Zini.,Zini.,,p2 c3 r2,p2 c3 r2
+item_26,phrases_23,phrases,phrases,reflex,Sedi.,Sjedi.,Sedi/Sjedi,p2 c3 r3,p2 c3 r3
+item_27,phrases_24,phrases,phrases,identical,Pljuni to.,Pljuni to.,,p2 c3 r4,p2 c3 r4
+item_28,phrases_25,phrases,phrases,identical,Stani. Stop.,Stani. Stop.,,p2 c3 r5,p2 c3 r5
+item_29,phrases_26,phrases,phrases,lexical,Gde je av-av (kuca)?,Gdje je av-av (ćuko)?,,p2 c3 r6,p2 c3 r6
+item_30,phrases_27,phrases,phrases,identical,Baci loptu.,Baci loptu.,,p2 c3 r7,p2 c3 r7
+item_31,phrases_28,phrases,phrases,identical,Nemoj.,Nemoj.,,p2 c3 r8,p2 c3 r8
+item_32,starting_to_talk_01,starting_to_talk,starting_to_talk,reflex,"Neka deca vole da ponavljaju „kao papagaji“ ono što su čuli, uključujući i nove reči ili izraze. Na primer, ako kažete Tata ide na posao, dete ponavlja Ide posao. Koliko često Vaše dete ponavlja reči i izraze?","Neka djeca vole da ponavljaju „kao papagaji“ ono što su čuli, uključujući i nove riječi ili izraze. Na primjer, ako kažete Tata ide na posao, dijete ponavlja Ide posao. Koliko često Vaše dijete ponavlja riječi i izraze?",deca/djeca reči/riječi primer/primjer dete/dijete dete/dijete reči/riječi,p2 C.1,p2 C.1
+item_33,starting_to_talk_02,starting_to_talk,starting_to_talk,lexical,"Neka deca vole da imenuju pojedine predmete, kao da žele da pokažu da znaju njihove nazive (npr. lopta, cipela, maca, itd). Koliko često Vaše dete to radi? (čak i ako greši u samom izgovoru ili imenovanju)","Neka djeca vole da imenuju pojedine predmete, kao da žele da pokažu da znaju njihove nazive (npr. lopta, cipela, maca, itd.). Koliko često Vaše dijete to radi? (čak i ako griješi u samom izgovoru ili imenovanju)",,p2 C.2,p2 C.2
+item_34,av_av,word,sounds,lexical,av-av (kuca),"av-av (cuko, ćuko)",,p3 #1 c1 r1,p3 #1 c1 r1
+item_35,bee_bee,word,sounds,identical,bee-bee (ovca),bee-bee (ovca),,p3 #1 c1 r2,p3 #1 c1 r2
+item_36,bljak,word,sounds,identical,"bljak, fuj","bljak, fuj",,p3 #1 c1 r3,p3 #1 c1 r3
+item_37,brm_brm,word,sounds,identical,"brm-brm, bi-bi (auto)","brm-brm, bi-bi (auto)",,p3 #1 c1 r4,p3 #1 c1 r4
+item_38,cihu_cihu,word,sounds,identical,ćihu-ćihu (voz),ćihu-ćihu (voz),,p3 #1 c1 r5,p3 #1 c1 r5
+item_39,jao,word,sounds,identical,"jao, joj","jao, joj",,p3 #1 c1 r6,p3 #1 c1 r6
+item_40,kukuriku,word,sounds,reflex,kukuriku (petao),kukuriku (pijetao),petao/pijetao,p3 #1 c2 r1,p3 #1 c2 r1
+item_41,kokoda,word,sounds,identical,kokoda (kokoška),kokoda (kokoška),,p3 #1 c2 r2,p3 #1 c2 r2
+item_42,kva_kva,word,sounds,identical,"kva-kva, pa-pa (patka)","kva-kva, pa-pa (patka)",,p3 #1 c2 r3,p3 #1 c2 r3
+item_43,mjau,word,sounds,identical,mjau (mačka),mjau (mačka),,p3 #1 c2 r4,p3 #1 c2 r4
+item_44,muu,word,sounds,identical,muu (krava),muu (krava),,p3 #1 c2 r5,p3 #1 c2 r5
+item_45,njam_njam,word,sounds,identical,"njam-njam, mljac-mljac","njam-njam, mljac-mljac",,p3 #1 c2 r6,p3 #1 c2 r6
+item_46,opa,word,sounds,identical,opa!,opa!,,p3 #1 c3 r1,p3 #1 c3 r1
+item_47,pec_pec,word,sounds,identical,"pec-pec, žiš (vruće)","pec-pec, žiš (vruće)",,p3 #1 c3 r2,p3 #1 c3 r2
+item_48,buba,word,animals,identical,buba,buba,,p3 #2 c1 r1,p3 #2 c1 r1
+item_49,bubamara,word,animals,identical,bubamara,bubamara,,p3 #2 c1 r2,p3 #2 c1 r2
+item_50,golub,word,animals,identical,golub,golub,,p3 #2 c1 r3,p3 #2 c1 r3
+item_51,jelen,word,animals,identical,"jelen, lane, bambi","jelen, lane, bambi",,p3 #2 c1 r4,p3 #2 c1 r4
+item_52,jez,word,animals,identical,jež,jež,,p3 #2 c1 r5,p3 #2 c1 r5
+item_53,kokoska,word,animals,identical,"kokoška, koka","kokoška, koka",,p3 #2 c1 r6,p3 #2 c1 r6
+item_54,konj,word,animals,identical,konj,konj,,p3 #2 c1 r7,p3 #2 c1 r7
+item_55,kornjaca,word,animals,identical,kornjača,kornjača,,p3 #2 c1 r8,p3 #2 c1 r8
+item_56,koza,word,animals,identical,koza,koza,,p3 #2 c1 r9,p3 #2 c1 r9
+item_57,krava,word,animals,identical,krava,krava,,p3 #2 c1 r10,p3 #2 c1 r10
+item_58,krokodil,word,animals,identical,krokodil,krokodil,,p3 #2 c1 r11,p3 #2 c1 r11
+item_59,lav,word,animals,identical,lav,lav,,p3 #2 c1 r12,p3 #2 c1 r12
+item_60,leptir,word,animals,identical,leptir,leptir,,p3 #2 c1 r13,p3 #2 c1 r13
+item_61,lisica,word,animals,identical,"lisica, lija","lisica, lija",,p3 #2 c1 r14,p3 #2 c1 r14
+item_62,maca,word,animals,identical,"maca, mačka","maca, mačka",,p3 #2 c2 r1,p3 #2 c2 r1
+item_63,magarac,word,animals,identical,magarac,magarac,,p3 #2 c2 r2,p3 #2 c2 r2
+item_64,majmun,word,animals,identical,majmun,majmun,,p3 #2 c2 r3,p3 #2 c2 r3
+item_65,meda,word,animals,lexical,"meda, medved","medo, medvjed",,p3 #2 c2 r4,p3 #2 c2 r4
+item_66,mis,word,animals,identical,miš,miš,,p3 #2 c2 r5,p3 #2 c2 r5
+item_67,mrav,word,animals,identical,mrav,mrav,,p3 #2 c2 r6,p3 #2 c2 r6
+item_68,ovca,word,animals,identical,ovca,ovca,,p3 #2 c2 r7,p3 #2 c2 r7
+item_69,pace,word,animals,identical,"pače, patka","pače, patka",,p3 #2 c2 r8,p3 #2 c2 r8
+item_70,pas,word,animals,lexical,"pas, kuca","pas, cuko, ćuko",,p3 #2 c2 r9,p3 #2 c2 r9
+item_71,petao,word,animals,reflex,petao,pijetao,petao/pijetao,p3 #2 c2 r10,p3 #2 c2 r10
+item_72,prase,word,animals,identical,"prase, gica, svinja","prase, gica, svinja",,p3 #2 c2 r11,p3 #2 c2 r11
+item_73,ptica,word,animals,identical,ptica,ptica,,p3 #2 c2 r12,p3 #2 c2 r12
+item_74,puz,word,animals,identical,puž,puž,,p3 #2 c2 r13,p3 #2 c2 r13
+item_75,slon,word,animals,identical,slon,slon,,p3 #2 c2 r14,p3 #2 c2 r14
+item_76,riba,word,animals,identical,riba,riba,,p3 #2 c3 r1,p3 #2 c3 r1
+item_77,tigar,word,animals,identical,tigar,tigar,,p3 #2 c3 r2,p3 #2 c3 r2
+item_78,vuk,word,animals,identical,vuk,vuk,,p3 #2 c3 r3,p3 #2 c3 r3
+item_79,zaba,word,animals,identical,žaba,žaba,,p3 #2 c3 r4,p3 #2 c3 r4
+item_80,zebra,word,animals,identical,zebra,zebra,,p3 #2 c3 r5,p3 #2 c3 r5
+item_81,zeka,word,animals,lexical,"zeka, zec","zeko, zec",,p3 #2 c3 r6,p3 #2 c3 r6
+item_82,zirafa,word,animals,identical,žirafa,žirafa,,p3 #2 c3 r7,p3 #2 c3 r7
+item_83,zivotinja,word,animals,identical,životinja,životinja,,p3 #2 c3 r8,p3 #2 c3 r8
+item_84,auto,word,vehicles,identical,"auto, kola","auto, kola",,p4 #3 c1 r1,p4 #3 c1 r1
+item_85,autobus,word,vehicles,identical,"autobus, bus","autobus, bus",,p4 #3 c1 r2,p4 #3 c1 r2
+item_86,avion,word,vehicles,identical,avion,avion,,p4 #3 c1 r3,p4 #3 c1 r3
+item_87,bicikl,word,vehicles,identical,bicikl,bicikl,,p4 #3 c1 r4,p4 #3 c1 r4
+item_88,brod,word,vehicles,identical,brod,brod,,p4 #3 c2 r1,p4 #3 c2 r1
+item_89,kamion,word,vehicles,identical,kamion,kamion,,p4 #3 c2 r2,p4 #3 c2 r2
+item_90,kolica,word,vehicles,identical,kolica,kolica,,p4 #3 c2 r3,p4 #3 c2 r3
+item_91,motor,word,vehicles,identical,motor,motor,,p4 #3 c2 r4,p4 #3 c2 r4
+item_92,voz,word,vehicles,identical,voz,voz,,p4 #3 c3 r1,p4 #3 c3 r1
+item_93,balon,word,toys,identical,balon,balon,,p4 #4 c1 r1,p4 #4 c1 r1
+item_94,bojice,word,toys,identical,bojice,bojice,,p4 #4 c1 r2,p4 #4 c1 r2
+item_95,crtani,word,toys,lexical,"crtani, crtać","crtani, crtić",,p4 #4 c1 r3,p4 #4 c1 r3
+item_96,kantica,word,toys,identical,kantica,kantica,,p4 #4 c1 r4,p4 #4 c1 r4
+item_97,knjiga,word,toys,identical,"knjiga, slikovnica","knjiga, slikovnica",,p4 #4 c1 r5,p4 #4 c1 r5
+item_98,kocka,word,toys,identical,"kocka, kockica","kocka, kockica",,p4 #4 c1 r6,p4 #4 c1 r6
+item_99,lopata,word,toys,identical,"lopata, lopatica","lopata, lopatica",,p4 #4 c2 r1,p4 #4 c2 r1
+item_100,lopta,word,toys,identical,lopta,lopta,,p4 #4 c2 r2,p4 #4 c2 r2
+item_101,lutka,word,toys,identical,"lutka, beba","lutka, beba",,p4 #4 c2 r3,p4 #4 c2 r3
+item_102,olovka,word,toys,identical,olovka,olovka,,p4 #4 c2 r4,p4 #4 c2 r4
+item_103,papir,word,toys,identical,papir,papir,,p4 #4 c2 r5,p4 #4 c2 r5
+item_104,pesma,word,toys,reflex,"pesma, pesmica","pjesma, pjesmica",pesma/pjesma pesmica/pjesmica,p4 #4 c2 r6,p4 #4 c2 r6
+item_105,prica,word,toys,identical,"priča, pričica","priča, pričica",,p4 #4 c3 r1,p4 #4 c3 r1
+item_106,banana,word,food_drink,identical,banana,banana,,p4 #5 c1 r1,p4 #5 c1 r1
+item_107,bananica,word,food_drink,identical,bananica (čokoladna),bananica (čokoladna),,p4 #5 c1 r2,p4 #5 c1 r2
+item_108,bombona,word,food_drink,identical,bombona,bombona,,p4 #5 c1 r3,p4 #5 c1 r3
+item_109,caj,word,food_drink,identical,čaj,čaj,,p4 #5 c1 r4,p4 #5 c1 r4
+item_110,cokolada,word,food_drink,identical,čokolada,čokolada,,p4 #5 c1 r5,p4 #5 c1 r5
+item_111,cokolino,word,food_drink,identical,čokolino,čokolino,,p4 #5 c1 r6,p4 #5 c1 r6
+item_112,grasak,word,food_drink,identical,grašak,grašak,,p4 #5 c1 r7,p4 #5 c1 r7
+item_113,grisina,word,food_drink,lexical,"grisina, pereca","štapići, perece",,p4 #5 c1 r8,p4 #5 c1 r8
+item_114,griz,word,food_drink,identical,griz,griz,,p4 #5 c1 r9,p4 #5 c1 r9
+item_115,grozdje,word,food_drink,identical,grožđe,grožđe,,p4 #5 c1 r10,p4 #5 c1 r10
+item_116,hleb,word,food_drink,lexical,hleb,"hljeb, kruh",,p4 #5 c1 r11,p4 #5 c1 r11
+item_117,jabuka,word,food_drink,identical,jabuka,jabuka,,p4 #5 c1 r12,p4 #5 c1 r12
+item_118,jagoda,word,food_drink,identical,jagoda,jagoda,,p4 #5 c1 r13,p4 #5 c1 r13
+item_119,jaje,word,food_drink,identical,jaje,jaje,,p4 #5 c1 r14,p4 #5 c1 r14
+item_120,jelo,word,food_drink,identical,jelo,jelo,,p4 #5 c1 r15,p4 #5 c1 r15
+item_121,jogurt,word,food_drink,identical,jogurt,jogurt,,p4 #5 c1 r16,p4 #5 c1 r16
+item_122,kacamak,word,food_drink,lexical,"kačamak, palenta","pura, palenta",,p4 #5 c1 r17,p4 #5 c1 r17
+item_123,kafa,word,food_drink,identical,kafa,kafa,,p4 #5 c1 r18,p4 #5 c1 r18
+item_124,kasica,word,food_drink,identical,"kašica, kaša","kašica, kaša",,p4 #5 c2 r1,p4 #5 c2 r1
+item_125,keks,word,food_drink,identical,keks,keks,,p4 #5 c2 r2,p4 #5 c2 r2
+item_126,kifla,word,food_drink,identical,kifla,kifla,,p4 #5 c2 r3,p4 #5 c2 r3
+item_127,kolac,word,food_drink,identical,kolač,kolač,,p4 #5 c2 r4,p4 #5 c2 r4
+item_128,krompir,word,food_drink,identical,krompir,krompir,,p4 #5 c2 r5,p4 #5 c2 r5
+item_129,kruska,word,food_drink,identical,kruška,kruška,,p4 #5 c2 r6,p4 #5 c2 r6
+item_130,lubenica,word,food_drink,identical,lubenica,lubenica,,p4 #5 c2 r7,p4 #5 c2 r7
+item_131,med,word,food_drink,identical,med,med,,p4 #5 c2 r8,p4 #5 c2 r8
+item_132,meso,word,food_drink,identical,meso,meso,,p4 #5 c2 r9,p4 #5 c2 r9
+item_133,mleko,word,food_drink,reflex,mleko,mlijeko,mleko/mlijeko,p4 #5 c2 r10,p4 #5 c2 r10
+item_134,pahuljice,word,food_drink,identical,pahuljice,pahuljice,,p4 #5 c2 r11,p4 #5 c2 r11
+item_135,pasteta,word,food_drink,identical,pašteta,pašteta,,p4 #5 c2 r12,p4 #5 c2 r12
+item_136,pasulj,word,food_drink,lexical,pasulj,"pasulj, grah",,p4 #5 c2 r13,p4 #5 c2 r13
+item_137,pavlaka,word,food_drink,identical,pavlaka,pavlaka,,p4 #5 c2 r14,p4 #5 c2 r14
+item_138,pita,word,food_drink,identical,pita,pita,,p4 #5 c2 r15,p4 #5 c2 r15
+item_139,popara,word,food_drink,identical,popara,popara,,p4 #5 c2 r16,p4 #5 c2 r16
+item_140,rezanci,word,food_drink,identical,"rezanci, makaroni, špageti","rezanci, makaroni, špageti",,p4 #5 c2 r17,p4 #5 c2 r17
+item_141,rucak,word,food_drink,identical,ručak,ručak,,p4 #5 c2 r18,p4 #5 c2 r18
+item_142,sargarepa,word,food_drink,lexical,šargarepa,mrkva,,p4 #5 c3 r1,p4 #5 c3 r1
+item_143,secer,word,food_drink,identical,šećer,šećer,,p4 #5 c3 r2,p4 #5 c3 r2
+item_144,sir,word,food_drink,identical,sir,sir,,p4 #5 c3 r3,p4 #5 c3 r3
+item_145,sladoled,word,food_drink,identical,sladoled,sladoled,,p4 #5 c3 r4,p4 #5 c3 r4
+item_146,smoki,word,food_drink,identical,smoki,smoki,,p4 #5 c3 r5,p4 #5 c3 r5
+item_147,so,word,food_drink,identical,so,so,,p4 #5 c3 r6,p4 #5 c3 r6
+item_148,sok,word,food_drink,identical,"sok, sokić","sok, sokić",,p4 #5 c3 r7,p4 #5 c3 r7
+item_149,supa,word,food_drink,identical,supa,supa,,p4 #5 c3 r8,p4 #5 c3 r8
+item_150,sutlijas,word,food_drink,identical,sutlijaš,sutlijaš,,p4 #5 c3 r9,p4 #5 c3 r9
+item_151,torta,word,food_drink,identical,torta,torta,,p4 #5 c3 r10,p4 #5 c3 r10
+item_152,virsle,word,food_drink,lexical,viršle,"viršle, hrenovke",,p4 #5 c3 r11,p4 #5 c3 r11
+item_153,voda,word,food_drink,identical,voda,voda,,p4 #5 c3 r12,p4 #5 c3 r12
+item_154,zvaka,word,food_drink,identical,žvaka,žvaka,,p4 #5 c3 r13,p4 #5 c3 r13
+item_155,cipela,word,clothing,identical,cipela,cipela,,p4 #6 c1 r1,p4 #6 c1 r1
+item_156,carapa,word,clothing,identical,čarapa,čarapa,,p4 #6 c1 r2,p4 #6 c1 r2
+item_157,cizme,word,clothing,identical,čizme,čizme,,p4 #6 c1 r3,p4 #6 c1 r3
+item_158,dugme,word,clothing,identical,dugme,dugme,,p4 #6 c1 r4,p4 #6 c1 r4
+item_159,dzemper,word,clothing,identical,džemper,džemper,,p4 #6 c1 r5,p4 #6 c1 r5
+item_160,haljina,word,clothing,identical,haljina,haljina,,p4 #6 c1 r6,p4 #6 c1 r6
+item_161,jakna,word,clothing,identical,jakna,jakna,,p4 #6 c1 r7,p4 #6 c1 r7
+item_162,gace,word,clothing,identical,"gaće, gaćice","gaće, gaćice",,p4 #6 c1 r8,p4 #6 c1 r8
+item_163,kapa,word,clothing,identical,kapa,kapa,,p4 #6 c1 r9,p4 #6 c1 r9
+item_164,kaput,word,clothing,identical,kaput,kaput,,p4 #6 c2 r1,p4 #6 c2 r1
+item_165,majica,word,clothing,lexical,"majica, bodić",majica,,p4 #6 c2 r2,p4 #6 c2 r2
+item_166,pantalone,word,clothing,lexical,pantalone,"pantalone, hlače",,p4 #6 c2 r3,p4 #6 c2 r3
+item_167,papuce,word,clothing,lexical,"papuče, patofne","papuče, pape",,p4 #6 c2 r4,p4 #6 c2 r4
+item_168,patike,word,clothing,identical,patike,patike,,p4 #6 c2 r5,p4 #6 c2 r5
+item_169,pelena,word,clothing,identical,"pelena, pampers","pelena, pampers",,p4 #6 c2 r6,p4 #6 c2 r6
+item_170,pidzama,word,clothing,identical,pidžama,pidžama,,p4 #6 c2 r7,p4 #6 c2 r7
+item_171,portikla,word,clothing,lexical,portikla,"siperak, portikla",,p4 #6 c2 r8,p4 #6 c2 r8
+item_172,sal,word,clothing,identical,šal,šal,,p4 #6 c2 r9,p4 #6 c2 r9
+item_173,snala,word,clothing,identical,"šnala, šnalica","šnala, šnalica",,p4 #6 c3 r1,p4 #6 c3 r1
+item_174,sorc,word,clothing,identical,šorc,šorc,,p4 #6 c3 r2,p4 #6 c3 r2
+item_175,suknja,word,clothing,identical,suknja,suknja,,p4 #6 c3 r3,p4 #6 c3 r3
+item_176,glava,word,body_parts,identical,glava,glava,,p5 #7 c1 r1,p5 #7 c1 r1
+item_177,guza,word,body_parts,identical,guza,guza,,p5 #7 c1 r2,p5 #7 c1 r2
+item_178,jezik,word,body_parts,identical,jezik,jezik,,p5 #7 c1 r3,p5 #7 c1 r3
+item_179,koleno,word,body_parts,reflex,koleno,koljeno,koleno/koljeno,p5 #7 c1 r4,p5 #7 c1 r4
+item_180,kosa,word,body_parts,identical,kosa,kosa,,p5 #7 c1 r5,p5 #7 c1 r5
+item_181,lice,word,body_parts,identical,lice,lice,,p5 #7 c1 r6,p5 #7 c1 r6
+item_182,noga,word,body_parts,identical,noga,noga,,p5 #7 c1 r7,p5 #7 c1 r7
+item_183,nokti,word,body_parts,identical,nokti,nokti,,p5 #7 c1 r8,p5 #7 c1 r8
+item_184,nos,word,body_parts,identical,nos,nos,,p5 #7 c1 r9,p5 #7 c1 r9
+item_185,obraz,word,body_parts,identical,obraz,obraz,,p5 #7 c1 r10,p5 #7 c1 r10
+item_186,oko,word,body_parts,identical,oko,oko,,p5 #7 c2 r1,p5 #7 c2 r1
+item_187,palac,word,body_parts,identical,palac,palac,,p5 #7 c2 r2,p5 #7 c2 r2
+item_188,muski_polni_organ,word,body_parts,identical,muški polni organ*,muški polni organ*,,p5 #7 c2 r3,p5 #7 c2 r3
+item_189,prst,word,body_parts,identical,prst,prst,,p5 #7 c2 r4,p5 #7 c2 r4
+item_190,pupak,word,body_parts,identical,pupak,pupak,,p5 #7 c2 r5,p5 #7 c2 r5
+item_191,zenski_polni_organ,word,body_parts,identical,ženski polni organ*,ženski polni organ*,,p5 #7 c2 r6,p5 #7 c2 r6
+item_192,rep,word,body_parts,identical,rep,rep,,p5 #7 c2 r7,p5 #7 c2 r7
+item_193,ruka,word,body_parts,identical,ruka,ruka,,p5 #7 c2 r8,p5 #7 c2 r8
+item_194,stomak,word,body_parts,identical,"stomak, stomačić, tiba","stomak, stomačić, tiba",,p5 #7 c2 r9,p5 #7 c2 r9
+item_195,usta,word,body_parts,identical,usta,usta,,p5 #7 c2 r10,p5 #7 c2 r10
+item_196,uvo,word,body_parts,identical,uvo,uvo,,p5 #7 c3 r1,p5 #7 c3 r1
+item_197,zub,word,body_parts,identical,"zub, zubić","zub, zubić",,p5 #7 c3 r2,p5 #7 c3 r2
+item_198,fioka,word,furniture_rooms,lexical,fioka,"fioka, ladica",,p5 #8 c1 r1,p5 #8 c1 r1
+item_199,fotelja,word,furniture_rooms,identical,fotelja,fotelja,,p5 #8 c1 r2,p5 #8 c1 r2
+item_200,frizider,word,furniture_rooms,identical,frižider,frižider,,p5 #8 c1 r3,p5 #8 c1 r3
+item_201,hodnik,word,furniture_rooms,identical,"hodnik, hol","hodnik, hol",,p5 #8 c1 r4,p5 #8 c1 r4
+item_202,kada,word,furniture_rooms,identical,kada,kada,,p5 #8 c1 r5,p5 #8 c1 r5
+item_203,krevet,word,furniture_rooms,identical,krevet,krevet,,p5 #8 c1 r6,p5 #8 c1 r6
+item_204,krevetac,word,furniture_rooms,identical,krevetac,krevetac,,p5 #8 c1 r7,p5 #8 c1 r7
+item_205,kuhinja,word,furniture_rooms,identical,"kuhinja, kujna","kuhinja, kujna",,p5 #8 c1 r8,p5 #8 c1 r8
+item_206,kupatilo,word,furniture_rooms,identical,kupatilo,kupatilo,,p5 #8 c1 r9,p5 #8 c1 r9
+item_207,lavabo,word,furniture_rooms,lexical,lavabo,"lavabo, umivaonik",,p5 #8 c1 r10,p5 #8 c1 r10
+item_208,lift,word,furniture_rooms,identical,lift,lift,,p5 #8 c2 r1,p5 #8 c2 r1
+item_209,luster,word,furniture_rooms,identical,luster,luster,,p5 #8 c2 r2,p5 #8 c2 r2
+item_210,orman,word,furniture_rooms,lexical,"orman, plakar","ormar, plakar",,p5 #8 c2 r3,p5 #8 c2 r3
+item_211,pec,word,furniture_rooms,identical,"peć, radijator","peć, radijator",,p5 #8 c2 r4,p5 #8 c2 r4
+item_212,pod,word,furniture_rooms,identical,"pod, patos","pod, patos",,p5 #8 c2 r5,p5 #8 c2 r5
+item_213,prozor,word,furniture_rooms,identical,prozor,prozor,,p5 #8 c2 r6,p5 #8 c2 r6
+item_214,soba,word,furniture_rooms,identical,soba,soba,,p5 #8 c2 r7,p5 #8 c2 r7
+item_215,sporet,word,furniture_rooms,identical,šporet,šporet,,p5 #8 c2 r8,p5 #8 c2 r8
+item_216,stepenice,word,furniture_rooms,identical,stepenice,stepenice,,p5 #8 c2 r9,p5 #8 c2 r9
+item_217,sto,word,furniture_rooms,identical,sto,sto,,p5 #8 c2 r10,p5 #8 c2 r10
+item_218,stolica,word,furniture_rooms,identical,stolica,stolica,,p5 #8 c3 r1,p5 #8 c3 r1
+item_219,televizor,word,furniture_rooms,identical,"televizor, TV","televizor, TV",,p5 #8 c3 r2,p5 #8 c3 r2
+item_220,tepih,word,furniture_rooms,identical,tepih,tepih,,p5 #8 c3 r3,p5 #8 c3 r3
+item_221,vrata,word,furniture_rooms,identical,vrata,vrata,,p5 #8 c3 r4,p5 #8 c3 r4
+item_222,cucla,word,household,identical,"cucla, duda, cuca","cucla, duda, cuca",,p5 #9 c1 r1,p5 #9 c1 r1
+item_223,casa,word,household,identical,čaša,čaša,,p5 #9 c1 r2,p5 #9 c1 r2
+item_224,cekic,word,household,identical,čekić,čekić,,p5 #9 c1 r3,p5 #9 c1 r3
+item_225,cinija,word,household,reflex,"činija, posuda, zdela","činija, posuda, zdjela",zdela/zdjela,p5 #9 c1 r4,p5 #9 c1 r4
+item_226,daljinski,word,household,identical,daljinski,daljinski,,p5 #9 c1 r5,p5 #9 c1 r5
+item_227,dubak,word,household,identical,"dubak, hodalica, šetalica","dubak, hodalica, šetalica",,p5 #9 c1 r6,p5 #9 c1 r6
+item_228,flasica,word,household,identical,flašica (za bebe),flašica (za bebe),,p5 #9 c1 r7,p5 #9 c1 r7
+item_229,flasa,word,household,identical,"flaša, boca","flaša, boca",,p5 #9 c1 r8,p5 #9 c1 r8
+item_230,jastuk,word,household,identical,jastuk,jastuk,,p5 #9 c1 r9,p5 #9 c1 r9
+item_231,jelka,word,household,identical,jelka,jelka,,p5 #9 c1 r10,p5 #9 c1 r10
+item_232,kanta,word,household,identical,kanta,kanta,,p5 #9 c1 r11,p5 #9 c1 r11
+item_233,kasika,word,household,identical,kašika,kašika,,p5 #9 c1 r12,p5 #9 c1 r12
+item_234,kesa,word,household,identical,kesa,kesa,,p5 #9 c1 r13,p5 #9 c1 r13
+item_235,kisobran,word,household,identical,kišobran,kišobran,,p5 #9 c1 r14,p5 #9 c1 r14
+item_236,kljuc,word,household,identical,ključ,ključ,,p5 #9 c1 r15,p5 #9 c1 r15
+item_237,kompjuter,word,household,identical,"kompjuter, računar","kompjuter, računar",,p5 #9 c1 r16,p5 #9 c1 r16
+item_238,korpa,word,household,identical,korpa,korpa,,p5 #9 c2 r1,p5 #9 c2 r1
+item_239,krema,word,household,identical,krema,krema,,p5 #9 c2 r2,p5 #9 c2 r2
+item_240,krpa,word,household,identical,krpa,krpa,,p5 #9 c2 r3,p5 #9 c2 r3
+item_241,kutija,word,household,identical,kutija,kutija,,p5 #9 c2 r4,p5 #9 c2 r4
+item_242,makaze,word,household,identical,"makaze, makazice","makaze, makazice",,p5 #9 c2 r5,p5 #9 c2 r5
+item_243,maramica,word,household,identical,maramica,maramica,,p5 #9 c2 r6,p5 #9 c2 r6
+item_244,naocare,word,household,lexical,naočare,naočale,,p5 #9 c2 r7,p5 #9 c2 r7
+item_245,noz,word,household,identical,nož,nož,,p5 #9 c2 r8,p5 #9 c2 r8
+item_246,nosa,word,household,lexical,noša,"noša, tuta",,p5 #9 c2 r9,p5 #9 c2 r9
+item_247,ogradica,word,household,lexical,ogradica,"ogradica, vrtić",,p5 #9 c2 r10,p5 #9 c2 r10
+item_248,poklopac,word,household,identical,poklopac,poklopac,,p5 #9 c2 r11,p5 #9 c2 r11
+item_249,sapun,word,household,identical,sapun,sapun,,p5 #9 c2 r12,p5 #9 c2 r12
+item_250,sat,word,household,identical,sat,sat,,p5 #9 c2 r13,p5 #9 c2 r13
+item_251,serpa,word,household,identical,šerpa,šerpa,,p5 #9 c2 r14,p5 #9 c2 r14
+item_252,sijalica,word,household,lexical,"sijalica, žiža",sijalica,,p5 #9 c2 r15,p5 #9 c2 r15
+item_253,slamka,word,household,lexical,"slamka, slamčica, cevčica","slamka, slamčica",,p5 #9 c2 r16,p5 #9 c2 r16
+item_254,slika,word,household,identical,slika,slika,,p5 #9 c3 r1,p5 #9 c3 r1
+item_255,smece,word,household,identical,"smeće, đubre","smeće, đubre",,p5 #9 c3 r2,p5 #9 c3 r2
+item_256,solja,word,household,identical,šolja,šolja,,p5 #9 c3 r3,p5 #9 c3 r3
+item_257,sveca,word,household,reflex,"sveća, svećica","svijeća, svjećica",sveća/svijeća svećica/svjećica,p5 #9 c3 r4,p5 #9 c3 r4
+item_258,svetlo,word,household,reflex,svetlo,svjetlo,svetlo/svjetlo,p5 #9 c3 r5,p5 #9 c3 r5
+item_259,tablet,word,household,identical,tablet,tablet,,p5 #9 c3 r6,p5 #9 c3 r6
+item_260,tanjir,word,household,identical,"tanjir, tanjirić","tanjir, tanjirić",,p5 #9 c3 r7,p5 #9 c3 r7
+item_261,telefon,word,household,identical,"telefon, mobilni","telefon, mobilni",,p5 #9 c3 r8,p5 #9 c3 r8
+item_262,torba,word,household,identical,"torba, tašna","torba, tašna",,p5 #9 c3 r9,p5 #9 c3 r9
+item_263,viljuska,word,household,identical,viljuška,viljuška,,p5 #9 c3 r10,p5 #9 c3 r10
+item_264,basta,word,outside,identical,bašta,bašta,,p6 #10 c1 r1,p6 #10 c1 r1
+item_265,cvece,word,outside,reflex,cveće,cvijeće,cveće/cvijeće,p6 #10 c1 r2,p6 #10 c1 r2
+item_266,dvoriste,word,outside,identical,dvorište,dvorište,,p6 #10 c1 r3,p6 #10 c1 r3
+item_267,drvo,word,outside,identical,drvo,drvo,,p6 #10 c1 r4,p6 #10 c1 r4
+item_268,igraonica,word,outside,identical,igraonica,igraonica,,p6 #10 c1 r5,p6 #10 c1 r5
+item_269,kamen,word,outside,identical,kamen,kamen,,p6 #10 c1 r6,p6 #10 c1 r6
+item_270,kisa,word,outside,identical,kiša,kiša,,p6 #10 c1 r7,p6 #10 c1 r7
+item_271,krov,word,outside,identical,krov,krov,,p6 #10 c1 r8,p6 #10 c1 r8
+item_272,kuca,word,outside,identical,kuća,kuća,,p6 #10 c1 r9,p6 #10 c1 r9
+item_273,livada,word,outside,identical,livada,livada,,p6 #10 c1 r10,p6 #10 c1 r10
+item_274,list,word,outside,identical,list,list,,p6 #10 c1 r11,p6 #10 c1 r11
+item_275,mesec,word,outside,reflex,mesec,mjesec,mesec/mjesec,p6 #10 c1 r12,p6 #10 c1 r12
+item_276,mesto,word,outside,reflex,mesto,mjesto,mesto/mjesto,p6 #10 c1 r13,p6 #10 c1 r13
+item_277,more,word,outside,identical,more,more,,p6 #10 c2 r1,p6 #10 c2 r1
+item_278,most,word,outside,identical,most,most,,p6 #10 c2 r2,p6 #10 c2 r2
+item_279,oblak,word,outside,identical,oblak,oblak,,p6 #10 c2 r3,p6 #10 c2 r3
+item_280,ograda,word,outside,identical,ograda,ograda,,p6 #10 c2 r4,p6 #10 c2 r4
+item_281,park,word,outside,identical,park,park,,p6 #10 c2 r5,p6 #10 c2 r5
+item_282,pesak,word,outside,reflex,pesak,pijesak,pesak/pijesak,p6 #10 c2 r6,p6 #10 c2 r6
+item_283,posao,word,outside,identical,posao,posao,,p6 #10 c2 r7,p6 #10 c2 r7
+item_284,prodavnica,word,outside,identical,"prodavnica, radnja","prodavnica, radnja",,p6 #10 c2 r8,p6 #10 c2 r8
+item_285,ulica,word,outside,lexical,"ulica, put","put, ulica, cesta",,p6 #10 c2 r9,p6 #10 c2 r9
+item_286,rodjendan,word,outside,identical,rođendan,rođendan,,p6 #10 c2 r10,p6 #10 c2 r10
+item_287,rupa,word,outside,identical,rupa,rupa,,p6 #10 c2 r11,p6 #10 c2 r11
+item_288,sneg,word,outside,reflex,sneg,snijeg,sneg/snijeg,p6 #10 c2 r12,p6 #10 c2 r12
+item_289,stap,word,outside,identical,štap,štap,,p6 #10 c2 r13,p6 #10 c2 r13
+item_290,suma,word,outside,identical,šuma,šuma,,p6 #10 c3 r1,p6 #10 c3 r1
+item_291,sunce,word,outside,identical,sunce,sunce,,p6 #10 c3 r2,p6 #10 c3 r2
+item_292,tocak,word,outside,identical,točak,točak,,p6 #10 c3 r3,p6 #10 c3 r3
+item_293,trava,word,outside,identical,trava,trava,,p6 #10 c3 r4,p6 #10 c3 r4
+item_294,vrtic,word,outside,identical,"vrtić, školica, škola","vrtić, školica, škola",,p6 #10 c3 r5,p6 #10 c3 r5
+item_295,zvezda,word,outside,reflex,zvezda,zvijezda,zvezda/zvijezda,p6 #10 c3 r6,p6 #10 c3 r6
+item_296,baba,word,people,identical,"baba, baka*","baba, baka*",,p6 #11 c1 r1,p6 #11 c1 r1
+item_297,beba,word,people,identical,beba,beba,,p6 #11 c1 r2,p6 #11 c1 r2
+item_298,brat,word,people,lexical,"brat, bata","brat, bato, braco",,p6 #11 c1 r3,p6 #11 c1 r3
+item_299,covek,word,people,lexical,"čovek, čika","čovjek, čiko",,p6 #11 c1 r4,p6 #11 c1 r4
+item_300,decak,word,people,lexical,"dečak, bata","dječak, bato",,p6 #11 c1 r5,p6 #11 c1 r5
+item_301,deda,word,people,identical,deda*,deda*,,p6 #11 c1 r6,p6 #11 c1 r6
+item_302,dete,word,people,lexical,dete,"dijete, djeca",,p6 #11 c1 r7,p6 #11 c1 r7
+item_303,devojcica,word,people,lexical,"devojčica, seka","djevojčica, seka, curica",,p6 #11 c1 r8,p6 #11 c1 r8
+item_304,doktor,word,people,reflex,"doktor, lekar","doktor, ljekar",lekar/ljekar,p6 #11 c1 r9,p6 #11 c1 r9
+item_305,drug,word,people,identical,"drug, drugarica","drug, drugarica",,p6 #11 c2 r1,p6 #11 c2 r1
+item_306,gost,word,people,identical,gost,gost,,p6 #11 c2 r2,p6 #11 c2 r2
+item_307,kum,word,people,identical,"kum, kuma","kum, kuma",,p6 #11 c2 r3,p6 #11 c2 r3
+item_308,mama,word,people,identical,mama*,mama*,,p6 #11 c2 r4,p6 #11 c2 r4
+item_309,sestra,word,people,identical,"sestra, seka","sestra, seka",,p6 #11 c2 r5,p6 #11 c2 r5
+item_310,tata,word,people,identical,tata*,tata*,,p6 #11 c2 r6,p6 #11 c2 r6
+item_311,tetka,word,people,identical,"tetka, teta","tetka, teta",,p6 #11 c2 r7,p6 #11 c2 r7
+item_312,ujak,word,people,lexical,"ujak, stric","ujak, stric, tetak",,p6 #11 c2 r8,p6 #11 c2 r8
+item_313,vaspitacica,word,people,identical,"vaspitačica, teta","vaspitačica, teta",,p6 #11 c2 r9,p6 #11 c2 r9
+item_314,vestica,word,people,reflex,"veštica, baba-roga","vještica, baba-roga",veštica/vještica,p6 #11 c3 r1,p6 #11 c3 r1
+item_315,zena,word,people,identical,"žena, teta","žena, teta",,p6 #11 c3 r2,p6 #11 c3 r2
+item_316,da,word,games_routines,identical,Da!,Da!,,p6 #12 c1 r1,p6 #12 c1 r1
+item_317,pa_pa,word,games_routines,identical,Pa-pa!,Pa-pa!,,p6 #12 c1 r2,p6 #12 c1 r2
+item_318,hvala,word,games_routines,identical,Hvala!,Hvala!,,p6 #12 c1 r3,p6 #12 c1 r3
+item_319,laku_noc,word,games_routines,identical,Laku noć!,Laku noć!,,p6 #12 c1 r4,p6 #12 c1 r4
+item_320,zdravo_cao,word,games_routines,identical,Zdravo! Ćao!,Zdravo! Ćao!,,p6 #12 c1 r5,p6 #12 c1 r5
+item_321,word,word,games_routines,identical,(H)ajde!,(H)ajde!,,p6 #12 c1 r6,p6 #12 c1 r6
+item_322,ne,word,games_routines,identical,Ne!,Ne!,,p6 #12 c1 r7,p6 #12 c1 r7
+item_323,bravo_super,word,games_routines,identical,Bravo! Super!,Bravo! Super!,,p6 #12 c1 r8,p6 #12 c1 r8
+item_324,halo,word,games_routines,identical,Halo! (na telefonu),Halo! (na telefonu),,p6 #12 c2 r1,p6 #12 c2 r1
+item_325,izvoli,word,games_routines,identical,Izvoli!,Izvoli!,,p6 #12 c2 r2,p6 #12 c2 r2
+item_326,nazdravlje_pis_maco,word,games_routines,identical,Nazdravlje! Pis maco!,Nazdravlje! Pis maco!,,p6 #12 c2 r3,p6 #12 c2 r3
+item_327,molim,word,games_routines,identical,Molim (te)!,Molim (te)!,,p6 #12 c2 r4,p6 #12 c2 r4
+item_328,pst,word,games_routines,identical,Pst!,Pst!,,p6 #12 c2 r5,p6 #12 c2 r5
+item_329,gotovo,word,games_routines,identical,Gotovo!,Gotovo!,,p6 #12 c2 r6,p6 #12 c2 r6
+item_330,cekaj,word,games_routines,identical,Čekaj!,Čekaj!,,p6 #12 c2 r7,p6 #12 c2 r7
+item_331,rucak_jedem_gladan,word,games_routines,reflex,Ručak! Jedem! Gladan(a)!,Ručak!Jedem! Gladan(a)!,,p6 #12 c3 r1,p6 #12 c3 r1
+item_332,kupanje_kupam,word,games_routines,identical,Kupanje! Kupam!,Kupanje! Kupam!,,p6 #12 c3 r2,p6 #12 c3 r2
+item_333,spavanje_krevet,word,games_routines,identical,Spavanje! Krevet!,Spavanje! Krevet!,,p6 #12 c3 r3,p6 #12 c3 r3
+item_334,napolje_u_setnju,word,games_routines,identical,Napolje! U šetnju!,Napolje! U šetnju!,,p6 #12 c3 r4,p6 #12 c3 r4
+item_335,kupimo_u_radnju,word,games_routines,identical,Kupimo! U radnju!,Kupimo! U radnju!,,p6 #12 c3 r5,p6 #12 c3 r5
+item_336,tasi_tasi_tanana,word,games_routines,identical,Taši-taši tanana!,Taši-taši tanana!,,p7 #12 c1 r1,p7 #12 c1 r1
+item_337,gde_gde_je_ba,word,games_routines,lexical,Gde? Gde je? Ba! (igra skrivanja),Gdje? Gde je! Ba! (igra skrivanja),,p7 #12 c1 r2,p7 #12 c1 r2
+item_338,djiha_djiha,word,games_routines,identical,Điha-điha!,Điha-điha!,,p7 #12 c1 r3,p7 #12 c1 r3
+item_339,pasti,word,action_words,identical,pasti (Pade! Pao! Palo!),pasti (Pade! Pao! Palo!),,p7 #13 r1,p7 #13 r1
+item_340,baciti,word,action_words,identical,baciti (Baci! Bacio!),baciti (Baci! Bacio!),,p7 #13 r2,p7 #13 r2
+item_341,bezati,word,action_words,reflex,bežati (Beži!),bježati (Bježi!),bežati/bježati Beži/Bježi,p7 #13 r3,p7 #13 r3
+item_342,dati,word,action_words,identical,dati (Daj! Daj mi! Dam!),dati (Daj! Daj mi! Dam!),,p7 #13 r4,p7 #13 r4
+item_343,citati,word,action_words,identical,čitati (Čita! Čitaj!),čitati (Čita! Čitaj!),,p7 #13 r5,p7 #13 r5
+item_344,nemati,word,action_words,identical,nemati (Nema!),nemati (Nema!),,p7 #13 r6,p7 #13 r6
+item_345,spavati,word,action_words,identical,spavati (Spavam. Spavaj. Spava.),spavati (Spavam. Spavaj. Spava.),,p7 #13 r7,p7 #13 r7
+item_346,bojati_se,word,action_words,identical,"bojati se, plašiti se (boji, plaši)","bojati se, plašiti se (boji, plaši)",,p8 #13 c1 r1,p8 #13 c1 r1
+item_347,brati,word,action_words,identical,"brati, ubrati (bere, ubrao)","brati, ubrati (bere, ubrao)",,p8 #13 c1 r2,p8 #13 c1 r2
+item_348,brisati,word,action_words,identical,brisati (briše),brisati (briše),,p8 #13 c1 r3,p8 #13 c1 r3
+item_349,crtati,word,action_words,identical,crtati (crta),crtati (crta),,p8 #13 c1 r4,p8 #13 c1 r4
+item_350,cekati,word,action_words,identical,"čekati (čeka, čekaj)","čekati (čeka, čekaj)",,p8 #13 c1 r5,p8 #13 c1 r5
+item_351,dirati,word,action_words,identical,"dirati (dira, ne diraj)","dirati (dira, ne diraj)",,p8 #13 c1 r6,p8 #13 c1 r6
+item_352,doci,word,action_words,identical,"doći (dođi, dođe)","doći (dođi, dođe)",,p8 #13 c1 r7,p8 #13 c1 r7
+item_353,doneti,word,action_words,reflex,doneti (donese),donijeti (donese),doneti/donijeti,p8 #13 c1 r8,p8 #13 c1 r8
+item_354,gledati,word,action_words,identical,"gledati (gleda, gledaj)","gledati (gleda, gledaj)",,p8 #13 c1 r9,p8 #13 c1 r9
+item_355,hodati,word,action_words,identical,hodati (hoda),hodati (hoda),,p8 #13 c1 r10,p8 #13 c1 r10
+item_356,ici,word,action_words,identical,"ići (ide, idem)","ići (ide, idem)",,p8 #13 c1 r11,p8 #13 c1 r11
+item_357,igrati,word,action_words,lexical,igrati (se) (igra /se),igrati (se) (igra (se)),,p8 #13 c1 r12,p8 #13 c1 r12
+item_358,imati,word,action_words,identical,imati (ima),imati (ima),,p8 #13 c1 r13,p8 #13 c1 r13
+item_359,izaci,word,action_words,identical,"izaći (izađi, izađe)","izaći (izađi, izađe)",,p8 #13 c1 r14,p8 #13 c1 r14
+item_360,jesti,word,action_words,identical,jesti (jede),jesti (jede),,p8 #13 c1 r15,p8 #13 c1 r15
+item_361,kakiti,word,action_words,identical,kakiti (kaki),kakiti (kaki),,p8 #13 c1 r16,p8 #13 c1 r16
+item_362,kazati,word,action_words,identical,"kazati, reći, pričati (kaže, rek’o, priča)","kazati, reći, pričati (kaže, rek’o, priča)",,p8 #13 c1 r17,p8 #13 c1 r17
+item_363,kucati,word,action_words,identical,kucati (kuca),kucati (kuca),,p8 #13 c1 r18,p8 #13 c1 r18
+item_364,kupati,word,action_words,identical,kupati (kupa),kupati (kupa),,p8 #13 c1 r19,p8 #13 c1 r19
+item_365,kupiti,word,action_words,identical,kupiti (kupi),kupiti (kupi),,p8 #13 c1 r20,p8 #13 c1 r20
+item_366,leci,word,action_words,identical,"leći, ležati (lezi, leži, legne)","leći, ležati (lezi, leži, legne)",,p8 #13 c1 r21,p8 #13 c1 r21
+item_367,ljuljati_se,word,action_words,identical,ljuljati se (ljulja),ljuljati se (ljulja),,p8 #13 c1 r22,p8 #13 c1 r22
+item_368,ljubiti,word,action_words,identical,"ljubiti, poljubiti (ljubi)","ljubiti, poljubiti (ljubi)",,p8 #13 c1 r23,p8 #13 c1 r23
+item_369,maziti,word,action_words,identical,maziti (mazi),maziti (mazi),,p8 #13 c2 r1,p8 #13 c2 r1
+item_370,naci,word,action_words,identical,"naći (nađi, naš’o)","naći (nađi, naš’o)",,p8 #13 c2 r2,p8 #13 c2 r2
+item_371,nositi,word,action_words,identical,nositi (nosi),nositi (nosi),,p8 #13 c2 r3,p8 #13 c2 r3
+item_372,odneti,word,action_words,reflex,odneti (odnese),odnijeti (odnese),odneti/odnijeti,p8 #13 c2 r4,p8 #13 c2 r4
+item_373,ostaviti,word,action_words,identical,ostaviti (ostavi),ostaviti (ostavi),,p8 #13 c2 r5,p8 #13 c2 r5
+item_374,otvoriti,word,action_words,identical,otvoriti (otvori),otvoriti (otvori),,p8 #13 c2 r6,p8 #13 c2 r6
+item_375,paziti,word,action_words,identical,paziti (pazi),paziti (pazi),,p8 #13 c2 r7,p8 #13 c2 r7
+item_376,pevati,word,action_words,reflex,pevati (peva),pjevati (peva),pevati/pjevati,p8 #13 c2 r8,p8 #13 c2 r8
+item_377,pisati,word,action_words,identical,"pisati (piše, pisao)","pisati (piše, pisao)",,p8 #13 c2 r9,p8 #13 c2 r9
+item_378,piskiti,word,action_words,identical,piškiti (piški),piškiti (piški),,p8 #13 c2 r10,p8 #13 c2 r10
+item_379,piti,word,action_words,identical,"piti, popiti (pije, popio)","piti, popiti (pije, popio)",,p8 #13 c2 r11,p8 #13 c2 r11
+item_380,pokazati,word,action_words,identical,pokazati (pokaži),pokazati (pokaži),,p8 #13 c2 r12,p8 #13 c2 r12
+item_381,popeti_se,word,action_words,identical,"popeti se (popne, popni)","popeti se (popne, popni)",,p8 #13 c2 r13,p8 #13 c2 r13
+item_382,popraviti,word,action_words,identical,popraviti (popravi),popraviti (popravi),,p8 #13 c2 r14,p8 #13 c2 r14
+item_383,prati,word,action_words,identical,prati (pere),prati (pere),,p8 #13 c2 r15,p8 #13 c2 r15
+item_384,prosuti,word,action_words,identical,"prosuti (prospe, pros’o)","prosuti (prospe, pros’o)",,p8 #13 c2 r16,p8 #13 c2 r16
+item_385,raditi,word,action_words,identical,raditi (radi),raditi (radi),,p8 #13 c2 r17,p8 #13 c2 r17
+item_386,rucati,word,action_words,identical,ručati (ruča),ručati (ruča),,p8 #13 c2 r18,p8 #13 c2 r18
+item_387,sedeti,word,action_words,lexical,"sedeti (sedi, sede)","sjediti (sjedi, sjede)",,p8 #13 c2 r19,p8 #13 c2 r19
+item_388,sipati,word,action_words,identical,"sipati (sipa, sipaj)","sipati (sipa, sipaj)",,p8 #13 c2 r20,p8 #13 c2 r20
+item_389,sici,word,action_words,identical,"sići (siđe, siđi)","sići (siđe, siđi)",,p8 #13 c2 r21,p8 #13 c2 r21
+item_390,sisati,word,action_words,identical,"sisati, sikiti (sisa, siki)","sisati, sikiti (sisa, siki)",,p8 #13 c2 r22,p8 #13 c2 r22
+item_391,skakati,word,action_words,identical,"skakati, skočiti (skoči)","skakati, skočiti (skoči)",,p8 #13 c2 r23,p8 #13 c2 r23
+item_392,skinuti,word,action_words,identical,"skinuti (skine, skini)","skinuti (skine, skini)",,p8 #13 c3 r1,p8 #13 c3 r1
+item_393,stati,word,action_words,identical,stati (stani),stati (stani),,p8 #13 c3 r2,p8 #13 c3 r2
+item_394,staviti,word,action_words,identical,staviti (stavi),staviti (stavi),,p8 #13 c3 r3,p8 #13 c3 r3
+item_395,setati,word,action_words,identical,šetati (se) (šeta),šetati (se) (šeta),,p8 #13 c3 r4,p8 #13 c3 r4
+item_396,traziti,word,action_words,identical,tražiti (traži),tražiti (traži),,p8 #13 c3 r5,p8 #13 c3 r5
+item_397,trcati,word,action_words,identical,trčati (trči),trčati (trči),,p8 #13 c3 r6,p8 #13 c3 r6
+item_398,uci,word,action_words,identical,"ući (uđi, uđe)","ući (uđi, uđe)",,p8 #13 c3 r7,p8 #13 c3 r7
+item_399,udariti,word,action_words,identical,udariti (udari),udariti (udari),,p8 #13 c3 r8,p8 #13 c3 r8
+item_400,ustati,word,action_words,identical,ustati (ustani),ustati (ustani),,p8 #13 c3 r9,p8 #13 c3 r9
+item_401,uzeti,word,action_words,identical,"uzeti (uzmi, uzme)","uzeti (uzmi, uzme)",,p8 #13 c3 r10,p8 #13 c3 r10
+item_402,videti,word,action_words,reflex,videti (vidi),vidjeti (vidi),videti/vidjeti,p8 #13 c3 r11,p8 #13 c3 r11
+item_403,voleti,word,action_words,reflex,voleti (voli),voljeti (voli),voleti/voljeti,p8 #13 c3 r12,p8 #13 c3 r12
+item_404,voziti,word,action_words,identical,voziti (vozi),voziti (vozi),,p8 #13 c3 r13,p8 #13 c3 r13
+item_405,vuci,word,action_words,identical,"vući (vuče, vuk’o)","vući (vuče, vuk’o)",,p8 #13 c3 r14,p8 #13 c3 r14
+item_406,zatvoriti,word,action_words,identical,zatvoriti (zatvori),zatvoriti (zatvori),,p8 #13 c3 r15,p8 #13 c3 r15
+item_407,znati,word,action_words,identical,"znati (zna, znam)","znati (zna, znam)",,p8 #13 c3 r16,p8 #13 c3 r16
+item_408,beo,word,descriptive_words,lexical,beo,bijel,,p9 #14 c1 r1,p9 #14 c1 r1
+item_409,bolestan,word,descriptive_words,identical,bolestan,bolestan,,p9 #14 c1 r2,p9 #14 c1 r2
+item_410,bos,word,descriptive_words,identical,bos,bos,,p9 #14 c1 r3,p9 #14 c1 r3
+item_411,brz,word,descriptive_words,identical,"brz, brzo","brz, brzo",,p9 #14 c1 r4,p9 #14 c1 r4
+item_412,cist,word,descriptive_words,identical,"čist, čisto","čist, čisto",,p9 #14 c1 r5,p9 #14 c1 r5
+item_413,crven,word,descriptive_words,identical,crven,crven,,p9 #14 c1 r6,p9 #14 c1 r6
+item_414,dobar,word,descriptive_words,identical,"dobar, dobro","dobar, dobro",,p9 #14 c1 r7,p9 #14 c1 r7
+item_415,drag,word,descriptive_words,identical,drag,drag,,p9 #14 c1 r8,p9 #14 c1 r8
+item_416,fin,word,descriptive_words,identical,"fin, fino","fin, fino",,p9 #14 c1 r9,p9 #14 c1 r9
+item_417,gladan,word,descriptive_words,identical,gladan,gladan,,p9 #14 c1 r10,p9 #14 c1 r10
+item_418,go,word,descriptive_words,identical,go,go,,p9 #14 c1 r11,p9 #14 c1 r11
+item_419,hladan,word,descriptive_words,identical,"hladan, hladno","hladan, hladno",,p9 #14 c1 r12,p9 #14 c1 r12
+item_420,jak,word,descriptive_words,identical,"jak, jako","jak, jako",,p9 #14 c1 r13,p9 #14 c1 r13
+item_421,lep,word,descriptive_words,reflex,lep,lijep,lep/lijep,p9 #14 c1 r14,p9 #14 c1 r14
+item_422,ljut,word,descriptive_words,identical,ljut,ljut,,p9 #14 c1 r15,p9 #14 c1 r15
+item_423,los,word,descriptive_words,identical,loš,loš,,p9 #14 c1 r16,p9 #14 c1 r16
+item_424,mali,word,descriptive_words,identical,mali,mali,,p9 #14 c1 r17,p9 #14 c1 r17
+item_425,mekan,word,descriptive_words,identical,"mekan, mek","mekan, mek",,p9 #14 c1 r18,p9 #14 c1 r18
+item_426,miran,word,descriptive_words,identical,miran,miran,,p9 #14 c2 r1,p9 #14 c2 r1
+item_427,mokar,word,descriptive_words,identical,mokar,mokar,,p9 #14 c2 r2,p9 #14 c2 r2
+item_428,mrak,word,descriptive_words,identical,mrak,mrak,,p9 #14 c2 r3,p9 #14 c2 r3
+item_429,nevaljao,word,descriptive_words,lexical,"nevaljao, bezobrazan","nevaljao, bezobrazan, zločest",,p9 #14 c2 r4,p9 #14 c2 r4
+item_430,ovako,word,descriptive_words,identical,ovako,ovako,,p9 #14 c2 r5,p9 #14 c2 r5
+item_431,plav,word,descriptive_words,identical,plav,plav,,p9 #14 c2 r6,p9 #14 c2 r6
+item_432,pokvaren,word,descriptive_words,identical,"pokvaren (ne radi, slomljen)","pokvaren (ne radi, slomljen)",,p9 #14 c2 r7,p9 #14 c2 r7
+item_433,polako,word,descriptive_words,identical,polako,polako,,p9 #14 c2 r8,p9 #14 c2 r8
+item_434,prazan,word,descriptive_words,identical,prazan,prazan,,p9 #14 c2 r9,p9 #14 c2 r9
+item_435,prljav,word,descriptive_words,identical,prljav,prljav,,p9 #14 c2 r10,p9 #14 c2 r10
+item_436,ruzan,word,descriptive_words,identical,ružan,ružan,,p9 #14 c2 r11,p9 #14 c2 r11
+item_437,sladak,word,descriptive_words,identical,sladak,sladak,,p9 #14 c2 r12,p9 #14 c2 r12
+item_438,smesan,word,descriptive_words,reflex,smešan,smiješan,smešan/smiješan,p9 #14 c2 r13,p9 #14 c2 r13
+item_439,srecan,word,descriptive_words,identical,srećan,srećan,,p9 #14 c2 r14,p9 #14 c2 r14
+item_440,star,word,descriptive_words,identical,star,star,,p9 #14 c2 r15,p9 #14 c2 r15
+item_441,strasan,word,descriptive_words,identical,strašan,strašan,,p9 #14 c2 r16,p9 #14 c2 r16
+item_442,suv,word,descriptive_words,identical,suv,suv,,p9 #14 c2 r17,p9 #14 c2 r17
+item_443,tako,word,descriptive_words,identical,tako,tako,,p9 #14 c2 r18,p9 #14 c2 r18
+item_444,tesko,word,descriptive_words,identical,teško,teško,,p9 #14 c3 r1,p9 #14 c3 r1
+item_445,topao,word,descriptive_words,identical,"topao, toplo","topao, toplo",,p9 #14 c3 r2,p9 #14 c3 r2
+item_446,tuzan,word,descriptive_words,identical,tužan,tužan,,p9 #14 c3 r3,p9 #14 c3 r3
+item_447,umoran,word,descriptive_words,identical,umoran,umoran,,p9 #14 c3 r4,p9 #14 c3 r4
+item_448,veliki,word,descriptive_words,identical,veliki,veliki,,p9 #14 c3 r5,p9 #14 c3 r5
+item_449,vruce,word,descriptive_words,identical,"vruće, vruć","vruće, vruć",,p9 #14 c3 r6,p9 #14 c3 r6
+item_450,zedan,word,descriptive_words,identical,žedan,žedan,,p9 #14 c3 r7,p9 #14 c3 r7
+item_451,zima,word,descriptive_words,identical,zima,zima,,p9 #14 c3 r8,p9 #14 c3 r8
+item_452,znojav,word,descriptive_words,identical,"znojav, oznojen","znojav, oznojen",,p9 #14 c3 r9,p9 #14 c3 r9
+item_453,daleko,word,locations,identical,daleko,daleko,,p9 #15 c1 r1,p9 #15 c1 r1
+item_454,dole,word,locations,reflex,dole,dolje,dole/dolje,p9 #15 c1 r2,p9 #15 c1 r2
+item_455,gore,word,locations,identical,gore,gore,,p9 #15 c1 r3,p9 #15 c1 r3
+item_456,napolje,word,locations,identical,"napolje, vani","napolje, vani",,p9 #15 c1 r4,p9 #15 c1 r4
+item_457,okolo,word,locations,identical,okolo,okolo,,p9 #15 c2 r1,p9 #15 c2 r1
+item_458,ovde,word,locations,reflex,ovde,ovdje,ovde/ovdje,p9 #15 c2 r2,p9 #15 c2 r2
+item_459,tamo,word,locations,identical,tamo,tamo,,p9 #15 c2 r3,p9 #15 c2 r3
+item_460,tu,word,locations,identical,tu,tu,,p9 #15 c2 r4,p9 #15 c2 r4
+item_461,unutra,word,locations,identical,unutra,unutra,,p9 #15 c3 r1,p9 #15 c3 r1
+item_462,dan,word,time_words,identical,dan,dan,,p9 #16 c1 r1,p9 #16 c1 r1
+item_463,posle,word,time_words,reflex,"posle, kasnije","poslije, kasnije",posle/poslije,p9 #16 c1 r2,p9 #16 c1 r2
+item_464,ujutro,word,time_words,identical,ujutro,ujutro,,p9 #16 c1 r3,p9 #16 c1 r3
+item_465,noc,word,time_words,identical,noć,noć,,p9 #16 c1 r4,p9 #16 c1 r4
+item_466,sad,word,time_words,identical,sad,sad,,p9 #16 c1 r5,p9 #16 c1 r5
+item_467,danas,word,time_words,identical,danas,danas,,p9 #16 c2 r1,p9 #16 c2 r1
+item_468,sutra,word,time_words,identical,sutra,sutra,,p9 #16 c2 r2,p9 #16 c2 r2
+item_469,veceras,word,time_words,identical,večeras,večeras,,p9 #16 c2 r3,p9 #16 c2 r3
+item_470,opet,word,time_words,identical,"opet, ponovo","opet, ponovo",,p9 #16 c2 r4,p9 #16 c2 r4
+item_471,juce,word,time_words,identical,juče,juče,,p9 #16 c2 r5,p9 #16 c2 r5
+item_472,odmah,word,time_words,identical,odmah,odmah,,p9 #16 c3 r1,p9 #16 c3 r1
+item_473,nikad,word,time_words,identical,nikad,nikad,,p9 #16 c3 r2,p9 #16 c3 r2
+item_474,svi,word,quantifiers,identical,"svi, sve","svi, sve",,p9 #17 c1 r1,p9 #17 c1 r1
+item_475,jos,word,quantifiers,identical,još,još,,p9 #17 c1 r2,p9 #17 c1 r2
+item_476,nema,word,quantifiers,identical,nema,nema,,p9 #17 c1 r3,p9 #17 c1 r3
+item_477,nista,word,quantifiers,identical,ništa,ništa,,p9 #17 c1 r4,p9 #17 c1 r4
+item_478,isto,word,quantifiers,identical,isto,isto,,p9 #17 c2 r1,p9 #17 c2 r1
+item_479,malo,word,quantifiers,identical,malo,malo,,p9 #17 c2 r2,p9 #17 c2 r2
+item_480,jedan,word,quantifiers,identical,jedan,jedan,,p9 #17 c2 r3,p9 #17 c2 r3
+item_481,puno,word,quantifiers,identical,"puno, mnogo","puno, mnogo",,p9 #17 c2 r4,p9 #17 c2 r4
+item_482,dosta,word,quantifiers,identical,dosta,dosta,,p9 #17 c3 r1,p9 #17 c3 r1
+item_483,vise,word,quantifiers,identical,više,više,,p9 #17 c3 r2,p9 #17 c3 r2
+item_484,ja,word,pronouns,identical,ja,ja,,p10 #18 c1 r1,p10 #18 c1 r1
+item_485,ti,word,pronouns,identical,ti,ti,,p10 #18 c1 r2,p10 #18 c1 r2
+item_486,to,word,pronouns,identical,to,to,,p10 #18 c1 r3,p10 #18 c1 r3
+item_487,on,word,pronouns,identical,"on, ona","on, ona",,p10 #18 c1 r4,p10 #18 c1 r4
+item_488,ovo,word,pronouns,identical,ovo,ovo,,p10 #18 c1 r5,p10 #18 c1 r5
+item_489,ono,word,pronouns,identical,ono,ono,,p10 #18 c1 r6,p10 #18 c1 r6
+item_490,mene,word,pronouns,identical,mene (me),mene (me),,p10 #18 c2 r1,p10 #18 c2 r1
+item_491,meni,word,pronouns,identical,meni (mi),meni (mi),,p10 #18 c2 r2,p10 #18 c2 r2
+item_492,tebe,word,pronouns,identical,tebe (te),tebe (te),,p10 #18 c2 r3,p10 #18 c2 r3
+item_493,tebi,word,pronouns,identical,tebi (ti),tebi (ti),,p10 #18 c2 r4,p10 #18 c2 r4
+item_494,moj,word,pronouns,identical,"moj, moja, moje","moj, moja, moje",,p10 #18 c3 r1,p10 #18 c3 r1
+item_495,tvoj,word,pronouns,identical,"tvoj, tvoja, tvoje","tvoj, tvoja, tvoje",,p10 #18 c3 r2,p10 #18 c3 r2
+item_496,njen,word,pronouns,identical,"njen, njegov","njen, njegov",,p10 #18 c3 r3,p10 #18 c3 r3
+item_497,drugi,word,pronouns,identical,"drugi, drugo","drugi, drugo",,p10 #18 c3 r4,p10 #18 c3 r4
+item_498,ciji,word,question_words,identical,čiji,čiji,,p10 #19 c1 r1,p10 #19 c1 r1
+item_499,gde,word,question_words,reflex,gde,gdje,gde/gdje,p10 #19 c1 r2,p10 #19 c1 r2
+item_500,kada_question_words,word,question_words,identical,kada,kada,,p10 #19 c1 r3,p10 #19 c1 r3
+item_501,kako,word,question_words,identical,kako,kako,,p10 #19 c2 r1,p10 #19 c2 r1
+item_502,koliko,word,question_words,identical,koliko,koliko,,p10 #19 c2 r2,p10 #19 c2 r2
+item_503,sta,word,question_words,identical,šta,šta,,p10 #19 c2 r3,p10 #19 c2 r3
+item_504,zasto,word,question_words,identical,zašto,zašto,,p10 #19 c3 r1,p10 #19 c3 r1
+item_505,kod_mame_kod_tebe_kod_dede,word,prepositions,identical,Kod mame. Kod tebe. Kod dede.,Kod mame. Kod tebe. Kod dede.,,p10 #20a c1 r1,p10 #20a c1 r1
+item_506,u_sobi_u_kutiji,word,prepositions,identical,U sobi. U kutiji.,U sobi. U kutiji.,,p10 #20a c1 r2,p10 #20a c1 r2
+item_507,na_sto_na_pod,word,prepositions,identical,Na sto. Na pod.,Na sto. Na pod.,,p10 #20a c1 r3,p10 #20a c1 r3
+item_508,sa_bakom_sa_mamom,word,prepositions,identical,Sa bakom. Sa mamom.,Sa bakom. Sa mamom.,,p10 #20a c1 r4,p10 #20a c1 r4
+item_509,za_batu_za_mamu,word,prepositions,identical,Za batu. Za mamu.,Za batu. Za mamu.,,p10 #20a c1 r5,p10 #20a c1 r5
+item_510,iza,word,prepositions,identical,iza,iza,,p10 #20b c1 r1,p10 #20b c1 r1
+item_511,oko_prepositions,word,prepositions,identical,oko,oko,,p10 #20b c1 r2,p10 #20b c1 r2
+item_512,o,word,prepositions,identical,o,o,,p10 #20b c1 r3,p10 #20b c1 r3
+item_513,pod_prepositions,word,prepositions,identical,"pod, ispod","pod, ispod",,p10 #20b c2 r1,p10 #20b c2 r1
+item_514,pred,word,prepositions,identical,"pred, ispred","pred, ispred",,p10 #20b c2 r2,p10 #20b c2 r2
+item_515,preko,word,prepositions,identical,preko,preko,,p10 #20b c2 r3,p10 #20b c2 r3
+item_516,nad,word,prepositions,identical,"nad, iznad","nad, iznad",,p10 #20b c3 r1,p10 #20b c3 r1
+item_517,gestures_first_01,gestures,gestures_first,identical,"Kada želi da mu se nešto da, pruža ruku i otvara i zatvara dlan.","Kada želi da mu se nešto da, pruža ruku i otvara i zatvara dlan.",,p11 A.1,p11 A.1
+item_518,gestures_first_02,gestures,gestures_first,identical,"Pokazuje Vama (ili nekoj drugoj osobi) predmet koji drži u ruci u značenju ""Vidi šta imam"".","Pokazuje Vama (ili nekoj drugoj osobi) predmet koji drži u ruci u značenju ""Vidi šta imam"".",,p11 A.2,p11 A.2
+item_519,gestures_first_03,gestures,gestures_first,reflex,"Pokazuje rukom ili prstom ka zanimljivom objektu ( ili osobi, događaju).","Pokazuje rukom ili prstom ka zanimljivom objektu (ili osobi, događaju).",,p11 A.3,p11 A.3
+item_520,gestures_first_04,gestures,gestures_first,identical,Pruža neki predmet Vama (ili nekoj drugoj osobi).,Pruža neki predmet Vama (ili nekoj drugoj osobi).,,p11 A.4,p11 A.4
+item_521,gestures_first_05,gestures,gestures_first,identical,Maše pa-pa kada neko odlazi.,Maše pa-pa kada neko odlazi.,,p11 A.5,p11 A.5
+item_522,gestures_first_06,gestures,gestures_first,identical,Podiže ruke kada želi da ga neko uzme.,Podiže ruke kada želi da ga neko uzme.,,p11 A.6,p11 A.6
+item_523,gestures_first_07,gestures,gestures_first,identical,Odmahuje glavom u značenju „ne“.,Odmahuje glavom u značenju „ne“.,,p11 A.7,p11 A.7
+item_524,gestures_first_08,gestures,gestures_first,identical,Klima glavom u značenju „da“.,Klima glavom u značenju „da“.,,p11 A.8,p11 A.8
+item_525,gestures_first_09,gestures,gestures_first,identical,Stavlja prst na usta u značenju „tiše!“.,Stavlja prst na usta u značenju „tiše!“.,,p11 A.9,p11 A.9
+item_526,gestures_first_10,gestures,gestures_first,identical,Šalje poljubac u daljinu.,Šalje poljubac u daljinu.,,p11 A.10,p11 A.10
+item_527,gestures_first_11,gestures,gestures_first,identical,Mljacka da bi pokazao/-la da je jelo ukusno.,Mljacka da bi pokazao/-la da je jelo ukusno.,,p11 A.11,p11 A.11
+item_528,gestures_first_12,gestures,gestures_first,reflex,Pokazuje prazne dlanove ili sleže ramenima u značenju „nema“ i „nestalo“.,Pokazuje prazne dlanove ili sliježe ramenima u značenju „nema“ i „nestalo“.,sleže/sliježe,p11 A.12,p11 A.12
+item_529,gestures_word_01,gestures,gestures_word,identical,Pruža ruku ka željenom predmetu i kaže „Daj“.,Pruža ruku ka željenom predmetu i kaže „Daj“.,,p11 B.1,p11 B.1
+item_530,gestures_word_02,gestures,gestures_word,lexical,"Pruža Vam predmet i kaže „To“, „Ovo“ ili „Šta to?“.","Pruža Vam predmet i kaže „To“, „Ovo“ ili „Šta to“.",,p11 B.2,p11 B.2
+item_531,gestures_word_03,gestures,gestures_word,lexical,Pokazuje objekat i imenuje ga (npr. pokaže macu i kaže „Maca“),Pokazuje objekat i imenuje ga (npr. pokaže macu i kaže „Maca“).,,p11 B.3,p11 B.3
+item_532,gestures_word_04,gestures,gestures_word,identical,Pokazuje na predmet i imenuje osobu kojoj taj predmet pripada (npr. pokaže na tatine papuče i kaže „Tata“).,Pokazuje na predmet i imenuje osobu kojoj taj predmet pripada (npr. pokaže na tatine papuče i kaže „Tata“).,,p11 B.4,p11 B.4
+item_533,gestures_word_05,gestures,gestures_word,reflex,Pokazuje neko mesto ili udaljeni predmet i kaže „Tamo“.,Pokazuje neko mjesto ili udaljeni predmet i kaže „Tamo“.,mesto/mjesto,p11 B.5,p11 B.5
+item_534,gestures_word_06,gestures,gestures_word,reflex,Pokazuje prazne dlanove (ili sleže ramenima) i kaže „Nema“.,Pokazuje prazne dlanove (ili sliježe ramenima) i kaže „Nema“.,sleže/sliježe,p11 B.6,p11 B.6
+item_535,gestures_games_01,gestures,gestures_games,lexical,Igra se skrivanja/žmurke.,Igra se skrivanja/žmire.,,p11 C.1,p11 C.1
+item_536,gestures_games_02,gestures,gestures_games,identical,Igra se ringe ringe raja.,Igra se ringe ringe raja.,,p11 C.2,p11 C.2
+item_537,gestures_games_03,gestures,gestures_games,lexical,Igra se jurke (šuge).,Igra se ganje (šuge/ ledenog čiče).,,p11 C.3,p11 C.3
+item_538,gestures_games_04,gestures,gestures_games,reflex,Pokušava da recituje ili peva pesmicu.,Pokušava da recituje ili pjeva pjesmicu.,peva/pjeva pesmicu/pjesmicu,p11 C.4,p11 C.4
+item_539,gestures_games_05,gestures,gestures_games,identical,Igra ili cupka uz ritam i muziku.,Igra ili cupka uz ritam i muziku.,,p11 C.5,p11 C.5
+item_540,gestures_games_06,gestures,gestures_games,lexical,Gde zeka pije vodu?,Gdje zeko pije vodu?,,p11 C.6,p11 C.6
+item_541,gestures_games_07,gestures,gestures_games,reflex,"Gde je pametna glava (oko, nos, uvo)?","Gdje je pametna glava (oko, nos, uvo)?",Gde/Gdje,p11 C.7,p11 C.7
+item_542,gestures_objects_01,gestures,gestures_objects,identical,Jede kašikom ili viljuškom.,Jede kašikom ili viljuškom.,,p12 D.1,p12 D.1
+item_543,gestures_objects_02,gestures,gestures_objects,identical,Pije iz čaše koja sadrži tečnost.,Pije iz čaše koja sadrži tečnost.,,p12 D.2,p12 D.2
+item_544,gestures_objects_03,gestures,gestures_objects,identical,Češlja se.,Češlja se.,,p12 D.3,p12 D.3
+item_545,gestures_objects_04,gestures,gestures_objects,identical,Briše lice ili ruke peškirom.,Briše lice ili ruke peškirom.,,p12 D.4,p12 D.4
+item_546,gestures_objects_05,gestures,gestures_objects,identical,Stavlja kapu.,Stavlja kapu.,,p12 D.5,p12 D.5
+item_547,gestures_objects_06,gestures,gestures_objects,identical,Obuva cipelu ili čarapu.,Obuva cipelu ili čarapu.,,p12 D.6,p12 D.6
+item_548,gestures_objects_07,gestures,gestures_objects,identical,Uključuje TV daljinskim upravljačem.,Uključuje TV daljinskim upravljačem.,,p12 D.7,p12 D.7
+item_549,gestures_objects_08,gestures,gestures_objects,identical,Spušta glavu na jastuk i zatvara oči praveći se da spava.,Spušta glavu na jastuk i zatvara oči praveći se da spava.,,p12 D.8,p12 D.8
+item_550,gestures_objects_09,gestures,gestures_objects,lexical,Duva da bi pokazao/la da je nešto vruće.,Duva da bi pokazao/-la da je nešto vruće.,,p12 D.9,p12 D.9
+item_551,gestures_objects_10,gestures,gestures_objects,identical,Drži avion visoko i pokazuje kako leti.,Drži avion visoko i pokazuje kako leti.,,p12 D.10,p12 D.10
+item_552,gestures_objects_11,gestures,gestures_objects,identical,Stavlja telefon na uvo i „priča“.,Stavlja telefon na uvo i „priča“.,,p12 D.11,p12 D.11
+item_553,gestures_objects_12,gestures,gestures_objects,reflex,Miriše cveće.,Miriše cvijeće.,cveće/cvijeće,p12 D.12,p12 D.12
+item_554,gestures_objects_13,gestures,gestures_objects,identical,Gura ili vuče autić ili kamion.,Gura ili vuče autić ili kamion.,,p12 D.13,p12 D.13
+item_555,gestures_objects_14,gestures,gestures_objects,identical,Baca loptu.,Baca loptu.,,p12 D.14,p12 D.14
+item_556,gestures_objects_15,gestures,gestures_objects,identical,Sipa tečnost iz jedne posude u drugu.,Sipa tečnost iz jedne posude u drugu.,,p12 D.15,p12 D.15
+item_557,gestures_objects_16,gestures,gestures_objects,reflex,Kašikom meša nešto u čaši ili šerpi.,Kašikom miješa nešto u čaši ili šerpi.,meša/miješa,p12 D.16,p12 D.16
+item_558,gestures_parent_01,gestures,gestures_parent,identical,Stavlja lutku u krevet.,Stavlja lutku u krevet.,,p12 E.1,p12 E.1
+item_559,gestures_parent_02,gestures,gestures_parent,identical,Pokriva je ćebetom.,Pokriva je ćebetom.,,p12 E.2,p12 E.2
+item_560,gestures_parent_03,gestures,gestures_parent,identical,Hrani je iz flašice.,Hrani je iz flašice.,,p12 E.3,p12 E.3
+item_561,gestures_parent_04,gestures,gestures_parent,identical,Hrani je kašikom.,Hrani je kašikom.,,p12 E.4,p12 E.4
+item_562,gestures_parent_05,gestures,gestures_parent,identical,Češlja joj kosu.,Češlja joj kosu.,,p12 E.5,p12 E.5
+item_563,gestures_parent_06,gestures,gestures_parent,identical,Kupa je.,Kupa je.,,p12 E.6,p12 E.6
+item_564,gestures_parent_07,gestures,gestures_parent,identical,Gura je u kolicima.,Gura je u kolicima.,,p12 E.7,p12 E.7
+item_565,gestures_parent_08,gestures,gestures_parent,identical,Ljulja je.,Ljulja je.,,p12 E.8,p12 E.8
+item_566,gestures_parent_09,gestures,gestures_parent,identical,Ljubi je ili grli.,Ljubi je ili grli.,,p12 E.9,p12 E.9
+item_567,gestures_parent_10,gestures,gestures_parent,identical,Pokušava da joj obuje cipelu ili čarapu.,Pokušava da joj obuje cipelu ili čarapu.,,p12 E.10,p12 E.10
+item_568,gestures_parent_11,gestures,gestures_parent,identical,Briše lutkino lice ili ruke.,Briše lutkino lice ili ruke.,,p12 E.11,p12 E.11
+item_569,gestures_parent_12,gestures,gestures_parent,identical,Priča joj.,Priča joj.,,p12 E.12,p12 E.12
+item_570,gestures_parent_13,gestures,gestures_parent,identical,Pokušava da presvuče lutku ili da joj stavi pelenu.,Pokušava da presvuče lutku ili da joj stavi pelenu.,,p12 E.13,p12 E.13
+item_571,gestures_adult_01,gestures,gestures_adult,identical,„Čisti“ metlom.,„Čisti“ metlom.,,p12 F.1,p12 F.1
+item_572,gestures_adult_02,gestures,gestures_adult,identical,"Pokušava da stavi ključ u bravu, „zaključava“.","Pokušava da stavi ključ u bravu, „zaključava“.",,p12 F.2,p12 F.2
+item_573,gestures_adult_03,gestures,gestures_adult,identical,Udara „čekićem“.,Udara „čekićem“.,,p12 F.3,p12 F.3
+item_574,gestures_adult_04,gestures,gestures_adult,identical,Pokušava da koristi „nož“ (predmet koji liči na nož),Pokušava da koristi „nož“ (predmet koji liči na nož),,p12 F.4,p12 F.4
+item_575,gestures_adult_05,gestures,gestures_adult,identical,„Kuca“ na tastaturi kompjutera ili mobilnog telefona.,„Kuca“ na tastaturi kompjutera ili mobilnog telefona.,,p12 F.5,p12 F.5
+item_576,gestures_adult_06,gestures,gestures_adult,identical,"„Čita“ (otvara knjigu, lista je).","„Čita“ (otvara knjigu, lista je).",,p12 F.6,p12 F.6
+item_577,gestures_adult_07,gestures,gestures_adult,identical,„Usisava“ sobu.,„Usisava“ sobu.,,p12 F.7,p12 F.7
+item_578,gestures_adult_08,gestures,gestures_adult,identical,„Zaliva“ biljke.,„Zaliva“ biljke.,,p12 F.8,p12 F.8
+item_579,gestures_adult_09,gestures,gestures_adult,identical,"Pokušava da svira na „muzičkom instrumentu“ (npr. klavir, bubanj, frula, truba).","Pokušava da svira na „muzičkom instrumentu“ (npr. klavir, bubanj, frula, truba).",,p12 F.9,p12 F.9
+item_580,gestures_adult_10,gestures,gestures_adult,identical,„Vozi“ kola tako što vrti volan.,„Vozi“ kola tako što vrti volan.,,p12 F.10,p12 F.10
+item_581,gestures_adult_11,gestures,gestures_adult,lexical,„Pere“ sudove.,„Pere“ suđe.,,p13 F.11,p13 F.11
+item_582,gestures_adult_12,gestures,gestures_adult,lexical,„Briše“ krpom ili sunđerom.,„Briše“ krpom ili spužvicom.,,p13 F.12,p13 F.12
+item_583,gestures_adult_13,gestures,gestures_adult,identical,Pokušava da „piše“ olovkom.,Pokušava da „piše“ olovkom.,,p13 F.13,p13 F.13
+item_584,gestures_adult_14,gestures,gestures_adult,identical,„Kopa“ lopaticom.,„Kopa“ lopaticom.,,p13 F.14,p13 F.14
+item_585,gestures_adult_15,gestures,gestures_adult,lexical,Stavlja naočare.,„Stavlja“ naočale.,,p13 F.15,p13 F.15
+item_586,gestures_substitution_01,gestures,gestures_substitution,lexical,"Dete ponekad tokom igre koristi neki predmet umesto nekog drugog tako što ga upotrebi na nov način. Na primer, kockicu prinosi medi na usta kao da je hrana, ili stavlja činiju na glavu kao da je kapa. Da li ste primetili da Vaše dete pravi takve zamene?","Dijete ponekad tokom igre koristi neki predmet umjesto nekog drugog tako što ga upotrijebi na nov način. Na primjer, kockicu prinosi na medina usta kao da je hrana, ili stavlja zdjelu na glavu kao da je kapa. Da li ste primijetili da Vaše dijete pravi takve zamjene?",,p13 G,p13 G
+item_587,gestures_examples_01,gestures_examples,gestures_examples,identical,,,,p13,p13
+item_588,other_examples_01,other_examples,other_examples,identical,,,,p13,p13

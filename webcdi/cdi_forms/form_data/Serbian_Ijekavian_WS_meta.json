@@ -1,0 +1,305 @@
+{
+ "parts": [
+  {
+   "id": 1,
+   "title": "PRVI DIO: RIJEČI KOJE DJECA KORISTE",
+   "types": [
+    {
+     "id": "word",
+     "type": "checkbox",
+     "title": "A. DJEČJI RJEČNIK",
+     "text": "Djeca razumiju mnogo više riječi nego što mogu da kažu. Pri tome se međusobno razlikuju prema broju riječi koje razumiju i koriste. U narednom periodu, većinu ovih riječi pronaći ćete i kod Vašeg djeteta. U ovom trenutku smo posebno zainteresovani za riječi koje Vaše dijete govori. Molimo Vas da pročitate spisak koji slijedi i obilježite one riječi koje ste čuli da Vaše dijete kaže.\n\nUkoliko Vaše dijete izgovara riječ na malo drugačiji način (npr. kaže jabu umjesto jabuka ili jota umjesto lopta), obilježite odgovarajuću kućicu i u tom slučaju, jer smatramo da je tu riječ dijete usvojilo. Isto tako, ukoliko Vaše dijete neku riječ koristi na malo drugačiji način, npr. kaže maca za sve četvoronožne životinje, obilježite odgovarajuću kućicu uz riječ maca, jer i u tom slučaju smatramo da je dijete usvojilo riječ.\n\nVAŽNA NAPOMENA: Ukoliko se u Vašoj kući umjesto navedene riječi koristi neka druga riječ, slobodno označite navedenu riječ. Na primjer, označite baka ako kažete nana, ili pas ako kažete ker ili av-av.",
+     "sections": [
+      {
+       "id": "sounds",
+       "title": "1. GLASOVI ŽIVOTINJA I UZVICI",
+       "text": "",
+       "page": 1
+      },
+      {
+       "id": "animals",
+       "title": "2. ŽIVOTINJE (prave ili igračke)",
+       "text": "",
+       "page": 2
+      },
+      {
+       "id": "vehicles",
+       "title": "3. VOZILA (prava ili igračke)",
+       "text": "",
+       "page": 3
+      },
+      {
+       "id": "toys",
+       "title": "4. IGRAČKE I IGRE",
+       "text": "",
+       "page": 4
+      },
+      {
+       "id": "food_drink",
+       "title": "5. HRANA I PIĆE",
+       "text": "",
+       "page": 5
+      },
+      {
+       "id": "clothing",
+       "title": "6. ODJEĆA",
+       "text": "",
+       "page": 6
+      },
+      {
+       "id": "body_parts",
+       "title": "7. DIJELOVI TIJELA",
+       "text": "* bilo koja riječ koja se koristi u porodici da označi polni organ, npr. piša, koka i sl.",
+       "page": 7
+      },
+      {
+       "id": "household",
+       "title": "8. MALI KUĆNI PREDMETI",
+       "text": "",
+       "page": 8
+      },
+      {
+       "id": "furniture_rooms",
+       "title": "9. PROSTORIJE I NAMJEŠTAJ",
+       "text": "",
+       "page": 9
+      },
+      {
+       "id": "outside",
+       "title": "10. PREDMETI I PROSTOR IZVAN KUĆE",
+       "text": "",
+       "page": 10
+      },
+      {
+       "id": "places",
+       "title": "11. MJESTA GDJE SE MOŽE IĆI",
+       "text": "* ili riječ koja se upotrebljava u porodici",
+       "page": 11
+      },
+      {
+       "id": "people",
+       "title": "12. OSOBE",
+       "text": "* ili riječ koja se upotrebljava u porodici",
+       "page": 12
+      },
+      {
+       "id": "games_routines",
+       "title": "13. KOMUNIKACIJA, SVAKODNEVNE RADNJE, IGRE",
+       "text": "U ovom dijelu upitnika data su tri tipa situacija u kojima djeca spontano govore (svakodnevne radnje, igre, komunikacijski izrazi). Molimo Vas da označite koje od ovih iskaza čujete kod svog djeteta (nije neophodno da iskazi budu doslovce isti kao ponuđeni):",
+       "page": 13
+      },
+      {
+       "id": "action_words",
+       "title": "14. RADNJE, STANJA, ZBIVANJA (GLAGOLI)",
+       "text": "U ovom dijelu upitnika interesuje nas upotreba glagola, tj. riječi koje se odnose na radnje, stanja, zbivanja. U priloženim primjerima provjerite da li Vaše dijete koristi glagole i koji su to glagoli.\n\nU priloženoj tabeli naći ćete još glagola. Ukoliko mislite da Vaše dijete koristi još neki, molimo Vas da to označite. U zagradama su glagoli dati u onim oblicima u kojima ćete ih lakše prepoznati.",
+       "page": 14
+      },
+      {
+       "id": "descriptive_words",
+       "title": "15. OPISNE RIJEČI",
+       "text": "",
+       "page": 15
+      },
+      {
+       "id": "locations",
+       "title": "16. OZNAKE MJESTA",
+       "text": "",
+       "page": 16
+      },
+      {
+       "id": "time_words",
+       "title": "17. RIJEČI O VREMENU",
+       "text": "",
+       "page": 17
+      },
+      {
+       "id": "quantifiers",
+       "title": "18. RIJEČI KOJE OZNAČAVAJU KOLIČINU",
+       "text": "",
+       "page": 18
+      },
+      {
+       "id": "question_words",
+       "title": "19. UPITNE RIJEČI",
+       "text": "Kada želi da Vas nešto pita, da li Vaše dijete koristi upitne riječi kao što su npr. šta ili gdje? U ponuđenoj tabeli označite one riječi koje Vaše dijete koristi.",
+       "page": 19
+      },
+      {
+       "id": "connecting_words",
+       "title": "20. VEZNICI",
+       "text": "Kada Vaše dijete želi da iskaže neku složeniju misao, da li povezuje dijelove iskaza uz pomoć veznika? Na primjer, Doći će mama i bato ; Ti si veliki, a ja sam mali ; Nije bato, nego seka. Obilježite one veznike koje Vaše dijete koristi.",
+       "page": 20
+      }
+     ]
+    },
+    {
+     "id": "usage",
+     "type": "radiobutton",
+     "title": "B. KAKO DJECA UPOTREBLJAVAJU RIJEČI",
+     "page": 21,
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "DRUGI DIO: USVAJANJE GRAMATIKE",
+   "types": [
+    {
+     "id": "ending",
+     "type": "radiobutton",
+     "title": "1. KRAJEVI RIJEČI",
+     "page": 22,
+     "text": "U ovom dijelu upitnika želimo da saznamo da li je Vaše dijete počelo da usvaja gramatiku maternjeg jezika. Obratite pažnju na to kako se Vaše dijete služi riječima i da li koristi gramatičke oznake i riječi."
+    },
+    {
+     "id": "plural",
+     "type": "radiobutton",
+     "title": "2. MNOŽINA IMENICA",
+     "page": 23,
+     "text": ""
+    },
+    {
+     "id": "plural_word",
+     "type": "checkbox",
+     "title": "",
+     "page": 24,
+     "text": "3. Označite da li Vaše dijete koristi i sljedeće riječi kada govori u množini:"
+    },
+    {
+     "id": "pronoun_usage",
+     "type": "radiobutton",
+     "title": "3. ZAMJENICE",
+     "page": 25,
+     "text": "U jeziku, umjesto imena neke osobe ili naziva predmeta, možemo koristiti riječi koje se zovu zamjenice. Na primjer: ja, ti, on, ona, ono, mi, vi, oni i slično. Da li Vaše dijete koristi takve riječi?"
+    },
+    {
+     "id": "pronoun_word",
+     "type": "checkbox",
+     "title": "",
+     "sections": [
+      {
+       "id": "pronouns",
+       "title": "",
+       "text": "Da li Vaše dijete koristi još ovakvih riječi (zamjenica)? U ponuđenoj tabeli pronađite one zamjenice kojima se dijete služi.",
+       "page": 26
+      },
+      {
+       "id": "pronoun_forms",
+       "title": "",
+       "text": "Da li je Vaše dijete počelo da koristi zamjenice u još nekim oblicima? Na primjer:",
+       "page": 27
+      }
+     ]
+    },
+    {
+     "id": "cases",
+     "type": "radiobutton",
+     "title": "",
+     "sections": [
+      {
+       "id": "cases_unusual",
+       "title": "4. PADEŽI, PRIJEDLOZI I OZNAKE MJESTA",
+       "text": "PADEŽI Padeži su važan dio gramatike srpskog jezika i djeca ih u početku obilježavaju na neobičan način. Da li Vaše dijete u svom govoru koristi padeže na neobičan način? Na primjer, da li kaže:",
+       "page": 28
+      },
+      {
+       "id": "cases",
+       "title": "",
+       "text": "Vremenom djeca počinju da koriste padeže na pravilan način. U pitanjima koja slijede provjerite da li je Vaše dijete ušlo u tu fazu. Na primjer, kada pitate dijete:",
+       "page": 29
+      }
+     ]
+    },
+    {
+     "id": "preposition_use",
+     "type": "radiobutton",
+     "title": "PRIJEDLOZI I OZNAKE MJESTA",
+     "page": 30,
+     "text": "Da li uz padeže Vaše dijete koristi i riječi koje označavaju odnos među objektima, tj. prijedloge? Na primjer, da li bi na pravilan način odgovorilo na dolje postavljena pitanja:"
+    },
+    {
+     "id": "preposition_word",
+     "type": "checkbox",
+     "title": "JOŠ PRIJEDLOGA",
+     "page": 31,
+     "text": "Da li Vaše dijete koristi još ovakvih riječi (prijedloga)? Pronađite ih među prijedlozima u ponuđenoj tabeli."
+    },
+    {
+     "id": "helping_verb",
+     "type": "checkbox",
+     "title": "5. POMOĆNI GLAGOLI I ODRIČNI OBLICI GLAGOLA",
+     "page": 32,
+     "text": "Ranije smo Vas pitali o tome koje glagole Vaše dijete koristi. U srpskom jeziku služimo se i takozvanim pomoćnim glagolima i odričnim oblicima glagola. Označite koje riječi koristi Vaše dijete oslanjajući se na primjere ponuđene u tabeli."
+    },
+    {
+     "id": "verb_form",
+     "type": "radiobutton",
+     "title": "",
+     "sections": [
+      {
+       "id": "person",
+       "title": "6. OSTALI OBLICI GLAGOLA: LICE I VRIJEME",
+       "text": "6a. LICE\n\nU jeziku možemo razlikovati ko obavlja neku aktivnost, na primjer čitam, čitaš, čita, čitamo, čitate, čitaju. Da li se u govoru Vašeg djeteta može razlikovati ko obavlja neku aktivnost? Na primjer:",
+       "page": 33
+      },
+      {
+       "id": "past_future",
+       "title": "6b. PROŠLO I BUDUĆE VRIJEME",
+       "text": "",
+       "page": 34
+      },
+      {
+       "id": "present",
+       "title": "6c. SADAŠNJE VRIJEME",
+       "text": "Kada govorimo o tome šta neke osobe rade, glagoli se završavaju različitim nastavcima: -u, -ju ili -e. Na primjer: kažu, gledaju, sjede.",
+       "page": 35
+      }
+     ]
+    },
+    {
+     "id": "overgeneralization",
+     "type": "radiobutton",
+     "title": "7. “RIJEČI SA GREŠKOM” (UOPŠTAVANJA)",
+     "page": 36,
+     "text": "Djeca često drugačije označavaju završetak riječi, npr. Oni skačeju po krevetu, To su pasulji, Spavaju mali zecovi. Takve “greške” su tipične za djecu i u stvari pokazuju da njihov jezički razvoj dobro napreduje.\n\nMolimo Vas da među navedenim “riječima sa greškom” označite da li ih koristi Vaše dijete. U zagradi je naveden standardni oblik te riječi."
+    },
+    {
+     "id": "overgeneralization_examples",
+     "type": "textbox",
+     "title": "",
+     "page": 37,
+     "text": "Molimo Vas da se prisjetite da li Vaše dijete koristi još neke “riječi sa greškom” koje nismo ovdje naveli. Zapišite ih na ovom mjestu:"
+    },
+    {
+     "id": "combination_examples",
+     "type": "textbox",
+     "title": "8. DUŽINA ISKAZA",
+     "page": 38,
+     "text": "Napišite tri najduže rečenice koje ste nedavno čuli od svog djeteta."
+    },
+    {
+     "id": "complexity",
+     "type": "radiobutton",
+     "title": "9. SLOŽENOST",
+     "page": 39,
+     "text": "U ovom poglavlju opisujemo situacije u kojima se vidi da djeca raspolažu iskazima različite složenosti. Molimo Vas da pročitate opise situacija i da pokušate da odredite kakve iskaze izgovara Vaše dijete, tj. koliko su oni složeni.\n\nRazmotrite to na sljedećim primjerima:"
+    },
+    {
+     "id": "sentence_examples",
+     "type": "textbox",
+     "title": "",
+     "page": 40,
+     "text": "Ako možete da se sjetite još nekih rečenica koje su tipične za Vaše dijete, molimo Vas da ih napišete."
+    },
+    {
+     "id": "other_examples",
+     "type": "textbox",
+     "title": "",
+     "page": 41,
+     "text": "OSTALE NAPOMENE:"
+    }
+   ]
+  }
+ ]
+}

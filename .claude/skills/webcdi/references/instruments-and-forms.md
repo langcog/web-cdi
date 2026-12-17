@@ -44,7 +44,13 @@ noted.
    types → sections with titles, instruction `text`, `type`
    (checkbox/radiobutton/textbox), optional section `footnote`, and explicit
    `"page"` numbers. Reordering sections requires renumbering pages.
-   `cdi_items.html` hides empty part/type titles.
+   `cdi_items.html` hides empty part/type titles. Instruction text keeps
+   line breaks (`\n\n` = new paragraph). A section may carry a `group`
+   (`id`, `title`, `text`): a heading and instructions shared by several
+   sections, repeated on each (Serbian WG: GRAMATIČKE REČI over 18-20).
+   On the item page each instruction box opens the first time its text is
+   shown and stays collapsed on later pages that repeat it (localStorage,
+   per administration).
 4. **Scoring JSON** and **benchmark CSV** — see `scoring-and-cat.md`.
 5. **Background questionnaire** — see below.
 6. **Graphs** shown to parents after completion: add the instrument to

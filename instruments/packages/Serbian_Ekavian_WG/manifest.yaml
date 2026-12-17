@@ -1,0 +1,191 @@
+instrument:
+  language: Serbian Ekavian
+  form: WG
+  verbose_name: Serbian (Ekavian) Reči I Gestovi
+  family: Serbian Long
+  min_age: 8
+  max_age: 18
+  script: latin
+  demographics:
+  - Serbian_Ekavian_Split.json
+sources:
+- path: Web-CDI Updates 2026/Ready to go/Serbian (Ekavian)/CDI I Serbian  PILOT 6A Ekavian 100515_FINAL.pdf
+  drive_id: 1Ir8v0kb0xqPe3Vzw1u4iea8zxRzR5ju1
+  role: form (PDF with text layer)
+  sha256: 75796b2d89d3701dc0d2c8b19740d8e238f9c0f29934d637ee3329db3915f114
+- path: Web-CDI Updates 2026/Ready to go/Serbian (Ekavian)/Andjelkovic et al 17 Empirically based
+    solutions for adaptation of CDI.pdf
+  drive_id: 1TgagnD_oqFhKKJaf5I9Zl0g79_8b6vU9
+  role: adaptation paper; Table 2 gives the per-category vocabulary counts the extractor checks
+  sha256: c60a4784eee9c24a2063f755c9fe166936450fd895a9546d3d1d30719ca61b9e
+- path: Web-CDI Updates 2026/Ready to go/Serbian (Ekavian)/Andjelkovic et al 23 Parents perspective
+    in the evaluation of parent report inventory.pdf
+  drive_id: 1SQL2UL49wWDlVb7X3Ct1RAAcc8A3KgZi
+  role: adaptation paper (parent focus groups and the revised version)
+  sha256: 85e1041fe898e8efafcd7277dc2db8548150bf4e073c25529cb059e5db4a58be
+provenance: Procena razvoja komunikacije kod dece starosti 8-18 meseci za srpski jezik (reči i gestovi),
+  Ekavian version (cover "Probna verzija 6A, Maj 2015"; final per the 2026-10-09 decision); Anđelković,
+  Ševa, Savić, Tutnjević. Extracted from the PDF's text layer by tools/extract_serbian.py.
+permissions: 'Covered: 2026-12-03 decision (Virginia, Mike, Cherrie) says all forms gave permission
+  as long as content is not changed. To confirm for both Serbian dialect versions.'
+citation: TODO
+norms: null
+decisions:
+- The cover says "Probna verzija" (pilot version); the forms are final (2026-10-09). Age range 8-18
+  months as printed on the cover.
+- 'Not extracted: p1 cover, p14 the paper background questionnaire (the background form is decided
+  separately), p15 pilot feedback questions ("which part was hardest..."), p16 thank-you note.'
+- Vocabulary categories keep the printed numbering and order. Category 20 (prepositions) is its own
+  category; English folds prepositions into locations. Category 12 includes its three printed subgroups
+  (communication phrases, daily routines, games).
+- Category 13 opens with a table of 7 verbs, each shown with a situation and the child's typical
+  utterance. Each item is "verb (utterance)", the same shape as the verbs that follow ("verb (forms)");
+  the situation is shown small under the
+  verb (<br /><small>), since it tells parents what to look for.
+- Starred words (baka*, mama*, polni organ*) keep the star and the footnote explaining it, minus
+  "(dopisati reč)". There is no write-in box, and the blank rows at the end of each table are not on
+  the web form; instruction_edits drops the wording that refers to them and to the paper's R/RiK
+  columns.
+- GRAMATIČKE REČI (printed before category 18) heads categories 18-20 on paper; it is a group
+  (heading + instructions shared by those sections), not part of the pronouns text.
+- Comma spacing is normalised (" ," and ",x" become ", ") for display.
+- Gestures A and B print NE / PONEKAD / ČESTO; they use a "no; sometimes; often" set labelled
+  "ne; ponekad; često" (the app's "not yet" set is "još ne", as WS prints). Scoring counts
+  sometimes/often, as English does; only the stored value of the first answer differs ("no").
+- Section B underlines the word part of each item (kaže „Daj“, imenuje ga, ...); item_markup
+  keeps it as <u>, since the B items otherwise read like the A gestures.
+- Section B of part II (POJAVA REČI UZ GEST, word with gesture) has no English counterpart; it is
+  scored on its own (gestures_word) and is not in the gesture totals.
+- 'Item names (export column headers): words are the Ekavian word in ASCII (č,ć→c, ž→z, š→s, đ→dj),
+  first variant only; other items are <category>_NN. Ijekavian items take the name of the Ekavian
+  item in the same position so both dialects line up. Not final until reviewed: names cannot change
+  once data is collected.'
+- 'Scoring (webcdi/cdi_forms/form_data/scoring/Serbian_WG_scoring.json, shared by both
+  dialects): the English WG scores, plus "Word with Gesture" (part II B, not in the gesture
+  totals) and "Substitution" (part II G, the one yes/no question, counting "yes"), as
+  Turkish WG scores its substitution question. The examples text boxes are not scored.'
+corrections:
+- source_ref: 'p6 #12 c3 r3'
+  from: S pavanje! Krevet!
+  to: Spavanje! Krevet!
+  reason: text layer splits the word (letter spacing); the page shows Spavanje
+- source_ref: 'p13 F.11'
+  from: “Pere“ sudove.
+  to: „Pere“ sudove.
+  reason: opening quote mark is the wrong kind (“ for „), unlike every other item
+- source_ref: 'p8 #13 c1 r12'
+  from: igrati (se) (igra /se)
+  to: igrati (se) (igra (se))
+  reason: stray slash in the printed form; the Ijekavian form prints (igra (se))
+item_markup:
+- source_ref: p11 B.1
+  underline: kaže „Daj“
+- source_ref: p11 B.2
+  underline: kaže „To“, „Ovo“ ili „Šta to?“
+- source_ref: p11 B.3
+  underline: imenuje ga
+- source_ref: p11 B.4
+  underline: imenuje osobu
+- source_ref: p11 B.5
+  underline: kaže „Tamo“
+- source_ref: p11 B.6
+  underline: kaže „Nema“
+instruction_edits:
+- id: phrases
+  from: Molimo Vas da u koloni *R označite
+  to: Molimo Vas da označite
+  reason: the web form has answer buttons, not paper columns
+- id: word
+  from: 'VAŽNA NAPOMENA: Ukoliko se u Vašoj okolini koristi neka druga reč, molimo Vas da dopišete tu
+    drugu reč (npr. nana pored baka, ili ker ili av-av pored pas).'
+  to: 'VAŽNA NAPOMENA: Ukoliko se u Vašoj okolini koristi neka druga reč, slobodno označite navedenu reč (npr. označite baka ako kažete nana, ili pas ako kažete ker ili av-av).'
+  reason: the web form has no write-in fields; the parent checks the listed word instead (team decision 2026-12-17)
+- id: word
+  from: obeležite prvu kolonu (razume R).
+  to: označite „razume“.
+  reason: the web form has answer buttons, not paper columns
+- id: word
+  from: obeležite drugu kolonu (razume i kaže RiK).
+  to: označite „razume i kaže“.
+  reason: the web form has answer buttons, not paper columns
+- id: word
+  from: '*R=Razume *RiK=Razume i kaže'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: word
+  from: NA KRAJU SVAKE TABELE MOŽETE NAĆI PRAZNA POLJA U KOJA MOŽETE UNETI JOŠ REČI KOJE VAŠE DETE RAZUME
+    I/ILI KAŽE, A KOJE OVDE NISU NAVEDENE.
+  to: ''
+  reason: the web form has no write-in fields
+- id: games_routines
+  from: ' (*R)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: games_routines
+  from: ' (*RiK)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: action_words
+  from: označite kolonu *R, a ukoliko razume i kaže označite kolonu *RiK.
+  to: označite „razume“, a ukoliko razume i kaže, označite „razume i kaže“.
+  reason: the web form has answer buttons, not paper columns
+- id: action_words
+  from: to označite u koloni *R, a ukoliko razume i kaže označite u koloni *RiK.
+  to: označite „razume“, a ukoliko razume i kaže, označite „razume i kaže“.
+  reason: the web form has answer buttons, not paper columns
+- id: pronouns
+  from: ' (*R)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: pronouns
+  from: ' (*RiK)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: question_words
+  from: ' (*R)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: question_words
+  from: ' (*RiK)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: prepositions
+  from: ' (*R)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: prepositions
+  from: ' (*RiK)'
+  to: ''
+  reason: the web form has answer buttons, not paper columns
+- id: body_parts
+  from: ' (dopisati reč)'
+  to: ''
+  reason: the web form has no write-in fields
+- id: people
+  from: ' (dopisati reč)'
+  to: ''
+  reason: the web form has no write-in fields
+paragraphs:
+- id: word
+  before: 'VAŽNA NAPOMENA:'
+- id: action_words
+  before: U priloženoj tabeli naći ćete još glagola
+- id: word
+  before: Ukoliko Vaše dete izgovara
+- id: word
+  before: Za reči koje Vaše dete razume, ali
+- id: pronouns
+  before: Da li Vaše dete razume i koristi takve
+groups:
+- id: grammatical_words
+  title: GRAMATIČKE REČI
+  sections:
+  - pronouns
+  - question_words
+  - prepositions
+  text_until: U jeziku umesto
+todo:
+- citation, permission details
+- background questionnaire and interface language (see STATUS.md questions)
+status: extracted
+review: []

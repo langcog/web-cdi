@@ -8,8 +8,10 @@ identical results; delete the cache to force fresh calls.
 
 import hashlib
 import json
+import time
 from pathlib import Path
 
+import httpx
 import yaml
 from google import genai
 from google.genai import types
@@ -46,20 +48,30 @@ def ask_json(task, prompt, schema, images=()):
         return hit["parsed"], hit["meta"]
 
     parts = [types.Part.from_bytes(data=b, mime_type=m) for b, m in images] + [prompt]
-    resp = client().models.generate_content(
-        model=model,
-        contents=parts,
-        config=types.GenerateContentConfig(
-            temperature=CONFIG["temperature"],
-            response_mime_type="application/json",
-            response_schema=schema,
-        ),
+    config = types.GenerateContentConfig(
+        temperature=CONFIG["temperature"],
+        response_mime_type="application/json",
+        response_schema=schema,
     )
-    parsed = json.loads(resp.text)
-    usage = resp.usage_metadata
+    # Streamed: a long response (a full page of items) otherwise leaves the connection
+    # silent for minutes, and the network resets it ("Connection reset by peer").
+    for attempt in range(3):
+        try:
+            text, last = "", None
+            for chunk in client().models.generate_content_stream(
+                    model=model, contents=parts, config=config):
+                text += chunk.text or ""
+                last = chunk
+            break
+        except httpx.TransportError:
+            if attempt == 2:
+                raise
+            time.sleep(5)
+    parsed = json.loads(text)
+    usage = last.usage_metadata
     meta = {
         "model": model,
-        "model_version": resp.model_version,
+        "model_version": last.model_version,
         "input_tokens": usage.prompt_token_count,
         "output_tokens": usage.candidates_token_count,
     }

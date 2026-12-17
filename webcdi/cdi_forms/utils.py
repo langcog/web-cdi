@@ -11,7 +11,8 @@ def get_demographic_filename(std):
         return os.path.realpath(
             PROJECT_ROOT
             + "/form_data/background_info/"
-            + std.instrument.language
+            # "Serbian Ekavian" -> Serbian_Ekavian_no_demographics.json
+            + std.instrument.language.replace(" ", "_")
             + "_no_demographics.json"
         )
     try:

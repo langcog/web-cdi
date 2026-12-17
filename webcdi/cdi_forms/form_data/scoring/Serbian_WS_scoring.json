@@ -1,0 +1,107 @@
+[
+    {
+        "title": "Total Produced",
+        "category": "word;pronoun_word;preposition_word;helping_verb",
+        "measure": "produces",
+        "order": 1
+    },
+    {
+        "title": "How Children Use Words",
+        "category": "usage",
+        "measure": "sometimes;often",
+        "order": 2
+    },
+    {
+        "title": "Word Endings",
+        "category": "ending",
+        "measure": "sometimes;often",
+        "order": 3
+    },
+    {
+        "title": "Plurals",
+        "category": "plural",
+        "measure": "sometimes;often",
+        "order": 4
+    },
+    {
+        "title": "Plural Words",
+        "category": "plural_word",
+        "measure": "produces",
+        "order": 5
+    },
+    {
+        "title": "Pronouns",
+        "category": "pronoun_word",
+        "measure": "produces",
+        "order": 6
+    },
+    {
+        "title": "Cases",
+        "category": "cases",
+        "measure": "sometimes;often",
+        "order": 7
+    },
+    {
+        "title": "Preposition Use",
+        "category": "preposition_use",
+        "measure": "sometimes;often",
+        "order": 8
+    },
+    {
+        "title": "Prepositions",
+        "category": "preposition_word",
+        "measure": "produces",
+        "order": 9
+    },
+    {
+        "title": "Helping Verbs",
+        "category": "helping_verb",
+        "measure": "produces",
+        "order": 10
+    },
+    {
+        "title": "Verb Forms",
+        "category": "verb_form",
+        "measure": "sometimes;often",
+        "order": 11
+    },
+    {
+        "title": "Overgeneralization",
+        "category": "overgeneralization",
+        "measure": "sometimes;often",
+        "order": 12
+    },
+    {
+        "title": "Complexity",
+        "category": "complexity",
+        "measure": "2;3;4;yes",
+        "order": 13
+    },
+    {
+        "title": "Combination Example 1",
+        "category": "combination_example1",
+        "measure": "complex",
+        "order": 14,
+        "kind": "list"
+    },
+    {
+        "title": "Combination Example 2",
+        "category": "combination_example2",
+        "measure": "complex",
+        "order": 15,
+        "kind": "list"
+    },
+    {
+        "title": "Combination Example 3",
+        "category": "combination_example3",
+        "measure": "complex",
+        "order": 16,
+        "kind": "list"
+    },
+    {
+        "title": "Pronoun Usage",
+        "category": "pronoun_usage",
+        "measure": "(b)",
+        "order": 17
+    }
+]
