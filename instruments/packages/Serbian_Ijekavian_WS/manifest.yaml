@@ -111,6 +111,33 @@ paragraphs:
   before: Molimo Vas da među navedenim
 - id: complexity
   before: Razmotrite to na sljedećim
+# the examples underline the helping verb (as printed); same words in both dialects
+item_markup:
+- source_ref: p13 5 c1 r1
+  underline: Neću
+- source_ref: p13 5 c1 r2
+  underline: Nemoj
+- source_ref: p13 5 c1 r3
+  underline: sam
+  within: Ja sam gladan
+- source_ref: p13 5 c1 r4
+  underline: Nisam
+- source_ref: p13 5 c1 r5
+  underline: Budi
+- source_ref: p13 5 c1 r6
+  underline: Bio
+  within: Bio sam kod
+- source_ref: p13 5 c1 r6
+  underline: Bio
+  within: ili Bio
+- source_ref: p13 5 c1 r7
+  underline: bih
+- source_ref: p13 5 c1 r8
+  underline: budem
+  within: Kada budem
+- source_ref: p13 5 c1 r9
+  underline: ću
+  within: Ići ću
 todo:
 - citation, permission details
 - background questionnaire and interface language (see STATUS.md questions)

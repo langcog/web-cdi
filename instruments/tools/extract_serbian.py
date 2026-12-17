@@ -731,13 +731,15 @@ def apply_item_markup(rows, markup):
     """Underline the parts of items the printed form underlines (manifest item_markup).
 
     Item text is shown as HTML (as the WS items' <b> already are); each span must occur
-    exactly once in its item."""
+    exactly once in its item, or, with `within`, exactly once in that longer text, which
+    must itself occur exactly once ("sam" in "Ja sam gladan", not in "sam, si, je")."""
     by_ref = {r["source_ref"]: r for r in rows}
     for m in markup or []:
         r = by_ref[m["source_ref"]]
-        assert r["definition"].count(m["underline"]) == 1, (
-            f"{m['source_ref']}: {m['underline']!r} must occur exactly once in {r['definition']!r}")
-        r["definition"] = r["definition"].replace(m["underline"], f"<u>{m['underline']}</u>")
+        span, ctx = m["underline"], m.get("within", m["underline"])
+        assert r["definition"].count(ctx) == 1 and ctx.count(span) == 1, (
+            f"{m['source_ref']}: {span!r} (within {ctx!r}) must occur exactly once in {r['definition']!r}")
+        r["definition"] = r["definition"].replace(ctx, ctx.replace(span, f"<u>{span}</u>"))
 
 
 def apply_groups(parts, groups):
