@@ -43,7 +43,7 @@ and Spanish Long + CAT forms require a paid Brookes Publishing code.
 |---|---|---|
 | GCP production | webcdi.org; Cloud Run `webcdi-production`, project `hs-langcog-webcdi-prod` | **live since 2026-11-19**; each merge to master deploys here after approval (mcfrank or mikabr) |
 | GCP staging | Cloud Run `webcdi-staging`, project `hs-langcog-webcdi` | merges to master deploy here automatically, before production; **public test site with synthetic data only** (since 2026-12-10) |
-| AWS `Webcdi-env-2` | — (DNS no longer points to it) | **retired, read-only** (writes stopped at the cutover); kept until decommissioning (#689, from about 2026-12-19) |
+| AWS `Webcdi-env-2` | — (DNS no longer points to it) | **retired**; being decommissioned (#689, approved 2026-12-17) |
 
 Details, operations and what needs Google Cloud roles:
 `references/deploy-and-ops.md`. **Never change AWS without Mike's

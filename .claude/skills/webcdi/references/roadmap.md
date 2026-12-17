@@ -7,14 +7,13 @@ The move to Google Cloud is done (2026-11-19). What's left is collected in
 
 | Item | Waiting on |
 |---|---|
-| Delete the AWS password secret and `load-from-aws` job in the production project | Mike's OK |
 | Account cleanup: about 5,300 accounts never created a group (#722) — mark inactive, never delete | Mike's OK on the criteria |
 | #802: groups with no background form get the built-in US form; mixed currency codes in income answers | decision (Mike / Virginia) |
 | Raise `HSTS_SECONDS` | a week without HTTPS problems (from about 2026-11-26) |
 | Budget alert on the production project | billing-account access |
 | Email jobs (Brookes monthly report, renewal reminders) | Virginia confirming the Brookes contact |
 | Japanese CAT item labels and background form translations | a native speaker |
-| AWS decommissioning (#689), then retire the Postmark stanford.edu sender signature | from about 2026-12-19; final export archived first (#671) |
+| Finish AWS decommissioning (#689), then retire the Postmark stanford.edu sender signature | Vic (approved 2026-12-17) |
 | Security baseline leftovers (#683): collaborator review, jscat lockfile, #449 | — |
 
 **Deferred code health** (start only when asked): #633 Bootstrap, #634 D3,

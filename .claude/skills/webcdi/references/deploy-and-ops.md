@@ -1,8 +1,8 @@
 # Deploy and operations
 
 **webcdi.org runs on Google Cloud since 2026-11-19** (cutover record:
-`deploy/cutover/README.md`; follow-ups #810). AWS is retired and read-only
-until decommissioning (#689, from about 2026-12-19). Infrastructure is code:
+`deploy/cutover/README.md`; follow-ups #810). AWS is retired; its
+decommissioning (#689) was approved on 2026-12-17 and is under way. Infrastructure is code:
 `deploy/terraform/` (OpenTofu), image `deploy/Dockerfile`, operations guide
 `deploy/README.md`.
 
@@ -17,10 +17,6 @@ until decommissioning (#689, from about 2026-12-19). Infrastructure is code:
 | Schedule | scoring every 10 min; email jobs **off** until Virginia confirms the Brookes contact | scoring; email jobs off |
 | Email | Postmark (live) | console backend (logged) |
 | Terraform state | `gs://hs-langcog-webcdi-prod-tfstate` | `gs://hs-langcog-webcdi-tfstate` |
-
-The production project also still holds `webcdi-production-aws-prod-db-password`
-and the `webcdi-production-load-from-aws` job used for the cutover copy;
-delete both when Mike agrees (#810).
 
 ## Deploys: merge to master
 
@@ -124,7 +120,7 @@ go to webcdi-contact@stanford.edu (forwards to Mike). Error emails can contain p
 issues, don't paste them. "[MESSAGE AUTH FAILURE]" mail is AWS sending as
 stanford.edu through SES; it stops when AWS is gone.
 
-## AWS (retired, read-only)
+## AWS (being decommissioned)
 
 Lab AWS account, us-west-2, managed by Vic. **No changes without Mike's
 explicit OK.** At the cutover the app's database role was made read-only
@@ -132,8 +128,14 @@ explicit OK.** At the cutover the app's database role was made read-only
 role doesn't own the database, so `ALTER DATABASE` fails). Rollback by DNS was
 possible only on the cutover night; now we fix forward. The password rotation
 can't complete while the role is read-only: expect failed-rotation notices.
-Decommissioning (#689) starts about 2026-12-19; don't delete the RDS
-database (`webcdiadmin`) until a final export is archived (#671).
+Mike approved decommissioning (#689) on 2026-12-17 and Vic is running it.
+Everything web-cdi on AWS goes: the Elastic Beanstalk environments (the CAT
+API included), the RDS databases and the AWS Backup selections. The final
+archive of the AWS-era database (`webcdiadmin`) is an encrypted RDS snapshot
+kept in the lab account; its name is recorded in #689. The webcdi.org domain
+registration and its Route 53 zone stay in the lab account. The cutover's AWS
+password secret and `load-from-aws` job in the production project were deleted
+on 2026-12-17 (#810).
 
 ## Common DB fixes (Django admin `/wcadmin/` or a one-off job)
 
