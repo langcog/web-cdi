@@ -1,7 +1,7 @@
 [
     {
         "title": "Total Produced",
-        "category": "word",
+        "category": "word;pronoun_word;preposition_word;helping_verb",
         "measure": "produces",
         "order": 1
     },
@@ -91,5 +91,11 @@
         "measure": "complex",
         "order": 15,
         "kind": "list"
+    },
+    {
+        "title": "Pronoun Usage",
+        "category": "pronoun_usage",
+        "measure": "(b)",
+        "order": 16
     }
 ]

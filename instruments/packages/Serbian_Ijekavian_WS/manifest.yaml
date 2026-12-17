@@ -56,8 +56,10 @@ decisions:
   Questions answered JOŠ NE / PONEKAD / ČESTO use "not yet; sometimes; often"; their
   printed numbers and letters (i., a., 1.) are dropped. The checklists in part II
   (plural words, pronouns, pronoun forms, prepositions, helping and negative verbs)
-  answer "produces", and are item types of their own (the 2017 paper counts them as
-  vocabulary; whether Words Produced includes them is a scoring decision). Helping
+  answer "produces", and are item types of their own (the 2017 paper counts them as vocabulary. As in English WS, whose word list
+  includes pronouns, prepositions and helping verbs, Total Produced counts the pronoun,
+  preposition and helping-verb checklists, 788 in all; plural words, which English
+  lacks, are scored on their own). Helping
   verbs are "forms (example)". The form prints 9 helping and negative verbs; the
   2017 paper's 12 describes an earlier version (all other counts match its Table 3).
 - The two pronoun questions (a/b) and the 14 complexity items (2 to 5 printed answers
@@ -71,6 +73,13 @@ decisions:
   ž→z, š→s, đ→dj), first variant only; other items are <category>_NN. Ijekavian items
   take the name of the Ekavian item in the same position so both dialects line up.
   Not final until reviewed: names cannot change once data is collected.'
+- 'Scoring (webcdi/cdi_forms/form_data/scoring/Serbian_WS_scoring.json, shared by both
+  dialects): Total Produced counts the word list plus the pronoun, preposition and
+  helping-verb checklists (788), as English WS counts those word types; each grammar
+  section has its own score. "Pronoun Usage" counts the "Zna da kaže ..." (knows how to
+  say it) answers to the two pronoun questions, 0-2, following French (Quebec) WS''s
+  pronoun_usage scores. The 14 complexity items are not scored yet (question for the
+  team); the text boxes are not scored.'
 corrections: []
 instruction_edits:
 - id: word

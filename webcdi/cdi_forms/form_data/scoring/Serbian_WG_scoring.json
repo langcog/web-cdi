@@ -88,5 +88,11 @@
         "category": "gestures_word",
         "measure": "sometimes;often",
         "order": 15
+    },
+    {
+        "title": "Substitution",
+        "category": "gestures_substitution",
+        "measure": "yes",
+        "order": 16
     }
 ]

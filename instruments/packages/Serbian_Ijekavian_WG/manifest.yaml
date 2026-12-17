@@ -61,6 +61,10 @@ decisions:
   first variant only; other items are <category>_NN. Ijekavian items take the name of the Ekavian
   item in the same position so both dialects line up. Not final until reviewed: names cannot change
   once data is collected.'
+- 'Scoring (webcdi/cdi_forms/form_data/scoring/Serbian_WG_scoring.json, shared by both
+  dialects): the English WG scores, plus "Word with Gesture" (part II B, not in the gesture
+  totals) and "Substitution" (part II G, the one yes/no question, counting "yes"), as
+  Turkish WG scores its substitution question. The examples text boxes are not scored.'
 corrections:
 - source_ref: 'p6 #12 c3 r3'
   from: S pavanje! Krevet!
