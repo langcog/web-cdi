@@ -453,13 +453,13 @@ item_451,suga_juri_me_pec,word,games_routines,produces,Šuga! Ganjaj me! Ledeni 
 item_452,gde_gde_je_ba,word,games_routines,produces,"Gdje? Gdje je? Ba! (igra skrivanja, žmire)",,,,p7 #13b c1 r5,,
 item_453,vozic,word,games_routines,produces,Vozić.,,,,p7 #13b c1 r6,,
 item_454,leti_leti,word,games_routines,produces,Leti-leti!,,,,p7 #13b c1 r7,,
-item_455,pasti,word,action_words,produces,pasti (Pade! Pao! Palo!),,,,p7 #14 r1,,situation printed beside it: Dijete je primijetilo da je neki predmet pao.
-item_456,baciti,word,action_words,produces,baciti (Baci! Bacio!),,,,p7 #14 r2,,situation printed beside it: Dijete je bacilo ili želi da baci loptu ili neki drugi predmet.
-item_457,bezati,word,action_words,produces,bježati (Bježi!),,,,p7 #14 r3,,"situation printed beside it: Želi da se neko od prisutnih udalji, ili da ga ne sprečava da nešto uradi."
-item_458,dati,word,action_words,produces,dati (Daj! Daj mi! Dam!),,,,p7 #14 r4,,"situation printed beside it: Pruža ruku ka nekom predmetu, želi da ga dohvati. Želi da nešto nekome da."
-item_459,citati,word,action_words,produces,čitati (Čita! Čitaj!),,,,p7 #14 r5,,situation printed beside it: Razgleda slikovnicu ili želi da mu neko čita.
-item_460,nemati,word,action_words,produces,nemati (Nema!),,,,p7 #14 r6,,situation printed beside it: Pokazuje praznu kutiju u kojoj su prethodno stajale bombone.
-item_461,spavati,word,action_words,produces,spavati (Spavam. Spavaj! Spava.),,,,p7 #14 r7,,situation printed beside it: Spušta glavu na jastuk kao da spava. Namješta lutku u krevetac i pokriva je.
+item_455,pasti,word,action_words,produces,pasti (Pade! Pao! Palo!)<br /><small>Dijete je primijetilo da je neki predmet pao.</small>,,,,p7 #14 r1,,
+item_456,baciti,word,action_words,produces,baciti (Baci! Bacio!)<br /><small>Dijete je bacilo ili želi da baci loptu ili neki drugi predmet.</small>,,,,p7 #14 r2,,
+item_457,bezati,word,action_words,produces,"bježati (Bježi!)<br /><small>Želi da se neko od prisutnih udalji, ili da ga ne sprečava da nešto uradi.</small>",,,,p7 #14 r3,,
+item_458,dati,word,action_words,produces,"dati (Daj! Daj mi! Dam!)<br /><small>Pruža ruku ka nekom predmetu, želi da ga dohvati. Želi da nešto nekome da.</small>",,,,p7 #14 r4,,
+item_459,citati,word,action_words,produces,čitati (Čita! Čitaj!)<br /><small>Razgleda slikovnicu ili želi da mu neko čita.</small>,,,,p7 #14 r5,,
+item_460,nemati,word,action_words,produces,nemati (Nema!)<br /><small>Pokazuje praznu kutiju u kojoj su prethodno stajale bombone.</small>,,,,p7 #14 r6,,
+item_461,spavati,word,action_words,produces,spavati (Spavam. Spavaj! Spava.)<br /><small>Spušta glavu na jastuk kao da spava. Namješta lutku u krevetac i pokriva je.</small>,,,,p7 #14 r7,,
 item_462,biti,word,action_words,produces,biti,,,,p8 #14 c1 r1,,
 item_463,bojati_se,word,action_words,produces,"bojati se, plašiti se (boji, plaši)",,,,p8 #14 c1 r2,,
 item_464,bojiti,word,action_words,produces,"bojiti, obojiti (boji, oboji)",,,,p8 #14 c1 r3,,

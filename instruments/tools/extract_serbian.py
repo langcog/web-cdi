@@ -559,7 +559,7 @@ PARSERS = {"questions": parse_questions, "grid": parse_grid, "rows": parse_rows,
 # ---------------------------------------------------------------- vocabulary
 
 def parse_verb_examples(page, lines, y0, y1, header, prefix, k):
-    """The situation | verb | child's example table: the verb and example are the item."""
+    """The situation | verb | child's example table: "verb (example)" with the situation under it."""
     # the columns' text starts left of their centred headings: split midway between headings
     h = {w["text"]: w for w in header["w"]}
     verb = h["GLAGOL"]
@@ -592,8 +592,10 @@ def parse_verb_examples(page, lines, y0, y1, header, prefix, k):
         if a not in rows:
             continue
         parts = {k: clean(join_words(sorted(v))) for k, v in rows[a].items()}
-        items.append({"ref": f"{prefix} r{r}", "text": f"{parts['verb']} ({parts['example']})",
-                      "note": f"situation printed beside it: {parts['situation']}"})
+        # the situation tells parents what to look for; shown small under the verb
+        items.append({"ref": f"{prefix} r{r}",
+                      "text": f"{parts['verb']} ({parts['example']})<br /><small>{parts['situation']}</small>",
+                      "note": ""})
     return items, stray
 
 

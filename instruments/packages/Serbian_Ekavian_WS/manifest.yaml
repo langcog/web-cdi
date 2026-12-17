@@ -45,7 +45,8 @@ decisions:
   13 includes its printed subgroups (communication phrases, daily routines, games).
 - Category 14 opens with a table of 7 verbs, each shown with a situation and the child's
   typical utterance. Each item is "verb (utterance)", the same shape as the verbs
-  that follow ("verb (forms)"); the situation is kept in the note column.
+  that follow ("verb (forms)"); the situation is shown small under the
+  verb (<br /><small>), since it tells parents what to look for.
 - Starred words (baka*, mama*, džamija*) keep the star and the footnote explaining it,
   minus "(dopisati reč)". There is no write-in box, and the blank rows at the end of
   each table are not on the web form; instruction_edits drops the wording that refers
