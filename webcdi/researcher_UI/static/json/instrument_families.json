@@ -51,10 +51,12 @@
 		"chargeable": 0
 	},	{
 		"name": "Turkish Long",
-		"chargeable": 0
+		"chargeable": 0,
+		"test_site_only": true
 	},
 	{
 		"name": "Serbian Long",
-		"chargeable": 0
+		"chargeable": 0,
+		"test_site_only": true
 	}
 ]

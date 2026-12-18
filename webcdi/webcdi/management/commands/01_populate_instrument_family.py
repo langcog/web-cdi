@@ -5,6 +5,8 @@ import string
 from django.conf import settings
 from django.core.management.base import BaseCommand
 
+from webcdi import instrument_data
+
 from researcher_UI.models import InstrumentFamily
 
 # Populates the ItemInfo and ItemMap models with data from instrument definition files.
@@ -16,14 +18,7 @@ class Command(BaseCommand):
 
     def handle(self, *args, **options):
         PROJECT_ROOT = settings.BASE_DIR
-        families = json.load(
-            open(
-                os.path.realpath(
-                    PROJECT_ROOT + "/static/json/instrument_families.json"
-                ),
-                encoding="utf8",
-            )
-        )
+        families = instrument_data.instrument_families()
         var_safe = lambda s: "".join(
             [
                 c

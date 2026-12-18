@@ -64,6 +64,16 @@ transaction. The deploy reruns it on staging/production whenever files under
 or `cdi_forms/form_data/` change. Then grant researchers access to the
 instrument family in `/wcadmin/`.
 
+**Staging only until reviewed:** a family with `"test_site_only": true` in
+`instrument_families.json` (both copies) is loaded on staging and in
+development but skipped on production (`INCLUDE_TEST_SITE_ONLY_INSTRUMENTS` =
+`TEST_SITE or DEBUG`; `webcdi/instrument_data.py`), so researchers on
+webcdi.org can't pick it and production deploys stay safe to approve. Use it
+for instruments sent to native-speaker reviewers on staging (Turkish and
+Serbian, Dec 2026). To publish, remove the flag: the data change makes the next
+production deploy load the family. All loading commands must read the
+registries through `instrument_data`, not open the JSON files directly.
+
 Ignore `webcdi/adding_new_instrument.txt` (pre-2019 procedure with per-
 instrument models; obsolete).
 
